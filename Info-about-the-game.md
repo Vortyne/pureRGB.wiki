@@ -1,0 +1,21 @@
+[**List of TMs**](https://github.com/Vortyne/pureRGB/blob/master/constants/item_constants.asm#L176) 
+
+[**Locations of each TM**](https://github.com/Vortyne/pureRGB/blob/master/data/maps/items/tm_location_assignments.asm)
+
+[**Pokemon Base Stats and TM Learnsets**](https://github.com/Vortyne/pureRGB/tree/master/data/pokemon/base_stats) (select the pokemon's file of which you wish to see their learnset)
+
+[**Level Learnsets and Evolution Levels**](https://github.com/Vortyne/pureRGB/blob/master/data/pokemon/evos_moves.asm#L198) (search the name of the pokemon you want in the file)
+
+[**Move data**](https://github.com/Vortyne/pureRGB/blob/master/data/moves/moves.asm) (power, hit rate, effects, etc.)
+
+[**Wild Pokemon Locations**](https://github.com/Vortyne/pureRGB/tree/master/data/wild/maps) (select which area you want to see the data for)
+
+[**Pokemart Data**](https://github.com/Vortyne/pureRGB/tree/master/data/items/marts) (select the mart you want to see the data for)
+
+[**Item Locations**](https://github.com/Vortyne/pureRGB/blob/master/data/maps/items/item_location_assignments.asm)
+
+[**Hidden Item Locations**](https://github.com/Vortyne/pureRGB/blob/master/data/maps/items/hidden_item_location_assignments.asm)
+
+[**In-game trades**](https://github.com/Vortyne/pureRGB/blob/master/data/events/trades.asm)
+
+[**Game Corner Prizes**](https://github.com/Vortyne/pureRGB/blob/master/data/events/prizes.asm)
