@@ -27,3 +27,5 @@
 [**In-game trades**](https://github.com/Vortyne/pureRGB/blob/master/data/events/trades.asm)
 
 [**Game Corner Prizes**](https://github.com/Vortyne/pureRGB/blob/master/data/events/prizes.asm)
+
+[**List of Trainer Teams**](https://github.com/Vortyne/pureRGB/blob/master/data/trainers/parties.asm)
