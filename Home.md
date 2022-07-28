@@ -28,4 +28,4 @@
 
 [**Game Corner Prizes**](https://github.com/Vortyne/pureRGB/blob/master/data/events/prizes.asm)
 
-[**List of Trainer Teams**](https://github.com/Vortyne/pureRGB/blob/master/data/trainers/parties.asm)
+[**List of Trainer Teams**](https://github.com/Vortyne/pureRGB/blob/master/data/trainers/parties.asm) (search for the trainer class or gym leader to see their team)
