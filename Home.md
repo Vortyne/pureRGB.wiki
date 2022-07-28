@@ -1,4 +1,6 @@
-# Info About the Game
+# PureRGB Wiki
+
+## Info About the Game
 
 [**List of TMs**](https://github.com/Vortyne/pureRGB/blob/master/constants/item_constants.asm#L176) 
 
