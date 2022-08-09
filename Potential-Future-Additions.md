@@ -1,6 +1,6 @@
 ## 3.0 version planned possible features
 
-Increase disobedience threshold slightly. (brock disobedience threshold -> lvl 20, koga disobedience threshold -> 60)
+Increase disobedience threshold slightly. (brock disobedience threshold -> lvl 20, lt surge disobedience threshold -> 40, koga disobedience threshold -> 60)
 
 Panning sound effects to left / right based on attack animations during battle
 
