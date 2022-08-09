@@ -1,6 +1,10 @@
-## 3.0 version planned possible features
+## Next minor version
 
-Increase disobedience threshold slightly. (brock disobedience threshold -> lvl 20, lt surge disobedience threshold -> 40, koga disobedience threshold -> 60)
+Increase traded pokemon disobedience threshold slightly. (brock disobedience threshold -> lvl 20, lt surge disobedience threshold -> 40, koga disobedience threshold -> 60)
+
+"Get on bike" bell sound effect - but only when bike song is disabled
+
+## 3.0 version planned possible features
 
 Panning sound effects to left / right based on attack animations during battle
 
@@ -23,8 +27,6 @@ batteryless save version for flash cartridges
 stat down modifiers on AI have 25% percent chance to miss. Remove?
 
 optional full 151 menu sprites
-
-"Get on bike" bell sound effect - but only when bike song is disabled
  
 ## Add-on
 
