@@ -2,9 +2,9 @@
 
 Increase traded pokemon disobedience threshold slightly. (brock disobedience threshold -> lvl 20, lt surge disobedience threshold -> 40, koga disobedience threshold -> 60)
 
-"Get on bike" bell sound effect - but only when bike song is disabled
-
 ## 3.0 version planned possible features
+
+"Get on bike" bell sound effect - but only when bike song is disabled
 
 Panning sound effects to left / right based on attack animations during battle
 
