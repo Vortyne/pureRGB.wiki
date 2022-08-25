@@ -6,7 +6,10 @@
 
 Panning sound effects to left / right based on attack animations during battle
 
-"movedex" - new pokedex mode that lists attacks and their power/damage/etc. - perhaps only show moves that have been used or witnessed?
+"movedex" - new pokedex mode that lists attacks and their power/damage/etc. - perhaps only show moves that have been used or witnessed? 
+- given to you in viridian city by npc at school
+
+base stats show in pokedex for caught pokemon
 
 safari zone hq is useless - make something to make it less useless?
 
