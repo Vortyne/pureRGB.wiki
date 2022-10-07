@@ -22,6 +22,8 @@ Increase seadra's special a bit
 
 Increase machamp's bulk a bit and give it drain punch
 
+Increase seaking's attack a bit
+
 ## 3.0 version planned possible features
 
 Panning sound effects to left / right based on attack animations during battle
