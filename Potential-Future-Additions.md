@@ -12,6 +12,10 @@ Increase vileplume's bulk a bit
 
 Increase parasect's bulk a bit
 
+Increase hitmonlee's attack a bit
+
+Increase hitmonchan's attack / special a bit
+
 ## 3.0 version planned possible features
 
 Panning sound effects to left / right based on attack animations during battle
