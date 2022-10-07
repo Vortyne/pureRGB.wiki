@@ -20,6 +20,8 @@ Increase hitmonchan's attack / special a bit
 
 Increase seadra's special a bit
 
+Increase machamp's bulk a bit
+
 ## 3.0 version planned possible features
 
 Panning sound effects to left / right based on attack animations during battle
