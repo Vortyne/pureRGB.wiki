@@ -51,6 +51,8 @@ stat down modifiers on AI have 25% percent chance to miss. Remove?
 optional full 151 menu sprites
 
 learnsets / TM learnsets in pokedex?
+
+convert "caught ghost marowak" flag from wram property to event flag
  
 ## Add-on
 
