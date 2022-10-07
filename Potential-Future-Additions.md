@@ -6,6 +6,8 @@ Increase power of static snag a bit to make it a better option vs flash
 
 Give dewgong swift / withdraw to differentiate it from lapras a bit more
 
+Increase dewgong's speed a bit
+
 Increase muk's HP slightly
 
 Increase vileplume's bulk a bit
