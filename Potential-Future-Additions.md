@@ -24,6 +24,8 @@ Increase machamp's bulk a bit and give it drain punch
 
 Increase seaking's attack a bit
 
+convert "caught ghost marowak" flag from wram property to event flag
+
 ## 3.0 version planned possible features
 
 Panning sound effects to left / right based on attack animations during battle
@@ -46,13 +48,11 @@ pointless trainer tips in safari zone north
 
 batteryless save version for flash cartridges
 
-stat down modifiers on AI have 25% percent chance to miss. Remove?
+stat down modifiers used by AI have 25% percent chance to miss. Remove?
 
 optional full 151 menu sprites
 
 learnsets / TM learnsets in pokedex?
-
-convert "caught ghost marowak" flag from wram property to event flag
  
 ## Add-on
 
