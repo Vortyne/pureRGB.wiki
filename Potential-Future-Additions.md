@@ -20,7 +20,7 @@ Increase hitmonchan's attack / special a bit
 
 Increase seadra's special a bit
 
-Increase machamp's bulk a bit
+Increase machamp's bulk a bit and give it drain punch
 
 ## 3.0 version planned possible features
 
