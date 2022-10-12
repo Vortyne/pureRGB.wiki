@@ -3,6 +3,7 @@
 "Get on bike" bell sound effect - but only when bike song is disabled
 
 Add a -> or > character to the base charset so the type matchup options are easier to understand
+
 Add a + character option to the base charset so OGplus can be OG+
 
 ## 3.0 version planned possible features
