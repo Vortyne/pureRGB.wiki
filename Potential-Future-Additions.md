@@ -2,30 +2,6 @@
 
 "Get on bike" bell sound effect - but only when bike song is disabled
 
-Increase power of static snag a bit to make it a better option vs flash
-
-Give dewgong swift / withdraw to differentiate it from lapras a bit more
-
-Increase dewgong's speed a bit
-
-Increase muk's HP slightly
-
-Increase vileplume's bulk a bit
-
-Increase parasect's bulk a bit
-
-Increase hitmonlee's attack a bit
-
-Increase hitmonchan's attack / special a bit
-
-Increase seadra's special a bit
-
-Increase machamp's bulk a bit and give it drain punch
-
-Increase seaking's attack a bit
-
-convert "caught ghost marowak" flag from wram property to event flag
-
 ## 3.0 version planned possible features
 
 Panning sound effects to left / right based on attack animations during battle
