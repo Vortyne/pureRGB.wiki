@@ -33,6 +33,8 @@ stat down modifiers used by AI have 25% percent chance to miss. Remove? Remove a
 optional full 151 menu sprites
 
 learnsets / TM learnsets in pokedex?
+
+Fishing locations in pokedex?
  
 ## Add-on
 
