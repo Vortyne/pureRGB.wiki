@@ -4,6 +4,12 @@
 
 Add a -> or > character to the base charset so the type matchup options are easier to understand
 
+Two more pages of sprite options for various pokemon
+
+page number in options
+
+next/back buttons in options
+
 ## 3.0 version planned possible features
 
 Panning sound effects to left / right based on attack animations during battle
