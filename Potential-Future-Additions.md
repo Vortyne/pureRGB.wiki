@@ -1,20 +1,16 @@
-## Next minor version
+## Next version
 
-"Get on bike" bell sound effect - but only when bike song is disabled
+"movedex" - new pokedex mode that lists attacks and their power/damage/etc. - perhaps only show moves that have been used or witnessed? given to you in viridian city by npc at school
 
-Add a -> or > character to the base charset so the type matchup options are easier to understand
+learnsets / TM learnsets in pokedex?
 
-Two more pages of sprite options for various pokemon
-
-page number in options
-
-next/back buttons in options
+Fishing locations in pokedex?
 
 ## 3.0 version planned possible features
 
-Panning sound effects to left / right based on attack animations during battle
+"Get on bike" bell sound effect - but only when bike song is disabled
 
-"movedex" - new pokedex mode that lists attacks and their power/damage/etc. - perhaps only show moves that have been used or witnessed? given to you in viridian city by npc at school
+Panning sound effects to left / right based on attack animations during battle
 
 safari zone hq is useless - make something to make it less useless? Learnset unlocks?
 
@@ -33,12 +29,6 @@ batteryless save version for flash cartridges
 stat down modifiers used by AI have 25% percent chance to miss. Remove? Remove after a certain amount of badges earned?
 
 optional full 151 menu sprites
-
-Add a + character option to the base charset so OGplus can be OG+
-
-learnsets / TM learnsets in pokedex?
-
-Fishing locations in pokedex?
  
 ## Add-on
 
