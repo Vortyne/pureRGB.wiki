@@ -29,6 +29,12 @@ batteryless save version for flash cartridges
 stat down modifiers used by AI have 25% percent chance to miss. Remove? Remove after a certain amount of badges earned?
 
 optional full 151 menu sprites
+
+Places with empty houses:
+Cerulean City (2)
+Vermilion City (2)
+Celadon City (many)
+Saffron City (many, mostly office buildings though)
  
 ## Add-on?
 
