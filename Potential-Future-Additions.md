@@ -6,7 +6,7 @@ learnsets / TM learnsets in pokedex?
 
 Fishing locations in pokedex?
 
-## 3.0 version planned possible features
+## Later version planned possible features
 
 "Get on bike" bell sound effect - but only when bike song is disabled
 
@@ -30,6 +30,6 @@ stat down modifiers used by AI have 25% percent chance to miss. Remove? Remove a
 
 optional full 151 menu sprites
  
-## Add-on
+## Add-on?
 
 Moltres dungeon (unfinished content from the beta code, allows moltres to be obtained earlier, like when articuno/zapdos can be obtained, maybe placed in route 21?)
