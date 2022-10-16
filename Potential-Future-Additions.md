@@ -29,6 +29,12 @@ batteryless save version for flash cartridges
 stat down modifiers used by AI have 25% percent chance to miss. Remove? Remove after a certain amount of badges earned?
 
 optional full 151 menu sprites
+ 
+## Add-on?
+
+Moltres dungeon (unfinished content from the beta code, allows moltres to be obtained earlier, like when articuno/zapdos can be obtained, maybe placed in route 21?)
+
+## Notes
 
 Places with empty houses:
 
@@ -39,7 +45,4 @@ Vermilion City (2)
 Celadon City (many)
 
 Saffron City (many, mostly office buildings though)
- 
-## Add-on?
 
-Moltres dungeon (unfinished content from the beta code, allows moltres to be obtained earlier, like when articuno/zapdos can be obtained, maybe placed in route 21?)
