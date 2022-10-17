@@ -2,8 +2,6 @@
 
 "movedex" - new pokedex mode that lists attacks and their power/damage/etc. - perhaps only show moves that have been used or witnessed? given to you in viridian city by npc at school
 
-learnsets / TM learnsets in pokedex?
-
 Fishing locations in pokedex?
 
 ## Later version planned possible features
@@ -31,6 +29,8 @@ stat down modifiers used by AI have 25% percent chance to miss. Remove? Remove a
 optional full 151 menu sprites
 
 Giovanni unused theme
+
+learnsets / TM learnsets in pokedex?
  
 ## Add-on?
 
