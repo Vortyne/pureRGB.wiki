@@ -48,3 +48,6 @@ Celadon City (many)
 
 Saffron City (many, mostly office buildings though)
 
+## Known issues
+
+When low health alarm is active (even if not playing the sound) menu selection ding sound is cut off when opening the item menu
