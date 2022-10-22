@@ -1,7 +1,5 @@
 ## Next version
 
-Improvements to spiral inward animation code
-
 "movedex" - new pokedex mode that lists attacks and their power/damage/etc. - perhaps only show moves that have been used or witnessed? given to you in viridian city by npc at school
 
 Fishing locations in pokedex?
