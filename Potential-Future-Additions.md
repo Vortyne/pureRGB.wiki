@@ -1,5 +1,7 @@
 ## Next version
 
+Improve Static Snag animation
+
 Use flagaction for checking flag arrays
 
 "movedex" - new pokedex mode that lists attacks and their power/damage/etc. - perhaps only show moves that have been used or witnessed? given to you in viridian city by npc at school
