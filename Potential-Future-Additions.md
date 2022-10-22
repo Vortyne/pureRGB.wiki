@@ -50,4 +50,4 @@ Saffron City (many, mostly office buildings though)
 
 ## Known issues
 
-all are fixed at the moment
+When leech seed is used by the opponent it doesn't proc on the first turn
