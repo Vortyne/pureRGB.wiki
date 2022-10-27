@@ -6,6 +6,8 @@ Use flagaction for checking flag arrays
 
 Fishing locations in pokedex?
 
+Spaceworld 1997 Proto Soldier trainer class in surge's gym
+
 ## Later version planned possible features
 
 "Get on bike" bell sound effect - but only when bike song is disabled
