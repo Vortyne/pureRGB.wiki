@@ -4,6 +4,8 @@ Use flagaction for checking flag arrays
 
 "movedex" - new pokedex mode that lists attacks and their power/damage/etc. - perhaps only show moves that have been used or witnessed? given to you in viridian city by npc at school
 
+Group sprites into optimized folder + make page to view all game sprites
+
 Fishing locations in pokedex?
 
 Spaceworld 1997 Proto Soldier trainer class in surge's gym
