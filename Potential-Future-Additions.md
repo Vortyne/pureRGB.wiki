@@ -12,6 +12,8 @@ Spaceworld 1997 Proto Soldier trainer class in surge's gym
 
 Typing guy in vermillion city.
 
+Better Tri Attack.
+
 ## Later version planned possible features
 
 "Get on bike" bell sound effect - but only when bike song is disabled
