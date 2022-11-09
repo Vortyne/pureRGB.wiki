@@ -14,6 +14,8 @@ Typing guy in vermillion city.
 
 Better Tri Attack.
 
+Back sprite in pokedex.
+
 ## Later version planned possible features
 
 "Get on bike" bell sound effect - but only when bike song is disabled
