@@ -16,6 +16,10 @@ Better Tri Attack.
 
 Back sprite in pokedex.
 
+Allow left / right pokemon changes from data screen of pokedex
+
+Allow left / right pokemon changes from status screen
+
 ## Later version planned possible features
 
 Seafoam islands use the unused tileset stuff from the cave tileset that were originally intended for seafoam.
