@@ -12,8 +12,6 @@ Spaceworld 1997 Proto Soldier trainer class in surge's gym
 
 Typing guy in vermillion city.
 
-Better Tri Attack.
-
 Back sprite in pokedex.
 
 Allow left / right pokemon changes from data screen of pokedex
