@@ -1,7 +1,5 @@
 ## Next version
 
-Use flagaction for checking flag arrays
-
 Group sprites into optimized folder + make page to view all game sprites
 
 Fishing locations in pokedex?
@@ -9,10 +7,6 @@ Fishing locations in pokedex?
 Spaceworld 1997 Proto Soldier trainer class in surge's gym
 
 Typing guy in vermillion city.
-
-Back sprite in pokedex.
-
-Allow left / right pokemon changes from data screen of pokedex
 
 Allow left / right pokemon changes from status screen
 
