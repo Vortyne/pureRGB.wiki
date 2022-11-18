@@ -12,6 +12,8 @@ Allow left / right pokemon changes from status screen
 
 ## Later version planned possible features
 
+Improve Mist, Haze, and Teleport (in battle)
+
 "Get on bike" bell sound effect - but only when bike song is disabled
 
 Panning sound effects to left / right based on attack animations during battle
