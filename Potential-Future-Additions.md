@@ -12,6 +12,8 @@ Allow left / right pokemon changes from status screen
 
 ## Later version planned possible features
 
+TM Text in items page has better text box and gets hidden when needed
+
 Improve Mist, Haze, and Teleport (in battle)
 
 "Get on bike" bell sound effect - but only when bike song is disabled
