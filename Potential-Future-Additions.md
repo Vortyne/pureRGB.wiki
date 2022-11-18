@@ -10,8 +10,6 @@ Typing guy in vermillion city.
 
 Allow left / right pokemon changes from status screen
 
-Seafoam islands use the unused tileset stuff from the cave tileset that were originally intended for seafoam.
-
 ## Later version planned possible features
 
 "Get on bike" bell sound effect - but only when bike song is disabled
