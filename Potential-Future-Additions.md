@@ -6,8 +6,6 @@ Spaceworld 1997 Proto Soldier trainer class in surge's gym
 
 Typing guy in vermillion city.
 
-Allow left / right pokemon changes from status screen
-
 ## Later version planned possible features
 
 TM Text in items page has better text box and gets hidden when needed
