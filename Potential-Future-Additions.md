@@ -1,7 +1,5 @@
 ## Next version
 
-Group sprites into optimized folder + make page to view all game sprites
-
 Fishing locations in pokedex?
 
 Spaceworld 1997 Proto Soldier trainer class in surge's gym
