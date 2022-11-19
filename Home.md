@@ -8,6 +8,8 @@
 
 [**Locations of each TM**](https://github.com/Vortyne/pureRGB/blob/master/data/maps/items/tm_location_assignments.asm)
 
+[**Pokemon In-Game Sprites Gallery**](https://github.com/Vortyne/pureRGB/blob/master/gfx/SPRITES.md)
+
 [**Pokemon Base Stats and TM Learnsets**](https://github.com/Vortyne/pureRGB/tree/master/data/pokemon/base_stats) (select the pokemon's file of which you wish to see their learnset)
 
 [**Pokemon Base Stats Comparison to Original**](https://docs.google.com/spreadsheets/d/1d7rXMKMQbmX_OV3Xz230vJZRo9O3Eq-e/edit?usp=sharing&ouid=101758891070768755158&rtpof=true&sd=true)
