@@ -13,7 +13,7 @@ TM Text in items page has better text box and gets hidden when needed
 Improve Mist, Haze, and Teleport (in battle)
 ideas:
 
--haze entirely blocks psychic attacks
+-haze entirely blocks psychic attacks to the user
 
 -teleport acts like fly/dig?
 
