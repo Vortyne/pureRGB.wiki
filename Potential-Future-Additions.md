@@ -6,6 +6,8 @@ Spaceworld 1997 Proto Soldier trainer class in surge's gym
 
 ## Later version planned possible features
 
+Use original textbox drawing function
+
 Typing guy in vermillion city.
 
 TM Text in items page has better text box and gets hidden when needed
