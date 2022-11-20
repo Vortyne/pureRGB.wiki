@@ -4,9 +4,9 @@ Fishing locations in pokedex?
 
 Spaceworld 1997 Proto Soldier trainer class in surge's gym
 
-Typing guy in vermillion city.
-
 ## Later version planned possible features
+
+Typing guy in vermillion city.
 
 TM Text in items page has better text box and gets hidden when needed
 
