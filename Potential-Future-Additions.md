@@ -1,7 +1,5 @@
 ## Next version
 
-Fishing locations in pokedex?
-
 Spaceworld 1997 Proto Soldier trainer class in surge's gym
 
 ## Later version planned possible features
