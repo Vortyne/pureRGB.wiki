@@ -15,7 +15,7 @@ ideas:
 
 -haze entirely blocks psychic attacks to the user
 
--teleport acts like fly/dig?
+-teleport acts like fly/dig when used by the player / opponents in trainer battles?
 
 -mist?
 
