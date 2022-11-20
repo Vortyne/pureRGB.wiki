@@ -11,6 +11,10 @@ Typing guy in vermillion city.
 TM Text in items page has better text box and gets hidden when needed
 
 Improve Mist, Haze, and Teleport (in battle)
+ideas:
+-haze entirely blocks psychic attacks
+-teleport acts like fly/dig?
+-mist?
 
 "Get on bike" bell sound effect - but only when bike song is disabled
 
