@@ -38,7 +38,7 @@ pointless trainer tips in safari zone north
 
 stat down modifiers used by AI have 25% percent chance to miss. Remove? Remove after a certain amount of badges earned?
 
-optional full 151 menu sprites
+optional full 151 menu sprites (not really feasible due to the implications of needing to put those sprites in the pokemon that appear in the overworld as well)
 
 Giovanni unused theme
 
