@@ -24,7 +24,7 @@ ideas:
 
 Panning sound effects to left / right based on attack animations during battle
 
-safari zone hq is useless - make something to make it less useless? Learnset unlocks?
+safari zone hq is useless - make something to make it less useless? 
 
 Improve/Lengthen Safari Zone Music
 
