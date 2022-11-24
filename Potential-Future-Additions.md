@@ -1,6 +1,6 @@
 ## Next version
 
-Fix Mimic visual glitch when selecting move
+Original game bug: Fix Mimic visual glitch when selecting move
 
 
 ## Later version planned possible features
