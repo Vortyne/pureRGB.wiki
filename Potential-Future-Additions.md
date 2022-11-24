@@ -5,6 +5,8 @@ Fix Mimic visual glitch when selecting move
 
 ## Later version planned possible features
 
+Checking status page while opponent is a substitute or minimized fucks up its visuals
+
 Defrosting can use a glitch move after
 
 CloseTextDisplayNoSpriteUpdate unintentionally was used
