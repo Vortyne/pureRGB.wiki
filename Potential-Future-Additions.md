@@ -5,6 +5,8 @@ Fix Mimic visual glitch when selecting move
 
 ## Later version planned possible features
 
+CloseTextDisplayNoSpriteUpdate unintentionally was used
+
 Use original textbox drawing function
 
 Typing guy in vermillion city.
