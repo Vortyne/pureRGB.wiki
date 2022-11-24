@@ -5,6 +5,8 @@ Fix Mimic visual glitch when selecting move
 
 ## Later version planned possible features
 
+Defrosting can use a glitch move after
+
 CloseTextDisplayNoSpriteUpdate unintentionally was used
 
 Use original textbox drawing function
