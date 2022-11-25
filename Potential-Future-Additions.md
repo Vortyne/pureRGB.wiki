@@ -28,13 +28,7 @@ ideas:
 
 "Get on bike" bell sound effect - but only when bike song is disabled
 
-Panning sound effects to left / right based on attack animations during battle
-
 safari zone hq is useless - make something to make it less useless? 
-
-Improve/Lengthen Safari Zone Music
-
-Add new seafoam islands music?
 
 Add in cut beta content: Ribbon/Bow
 
@@ -47,6 +41,14 @@ stat down modifiers used by AI have 25% percent chance to miss. Remove? Remove a
 optional full 151 menu sprites (not really feasible due to the implications of needing to put those sprites in the pokemon that appear in the overworld as well)
 
 Giovanni unused theme
+
+### Audio stuff (need more tools to make these)
+
+Panning sound effects to left / right based on attack animations during battle
+
+Improve/Lengthen Safari Zone Music
+
+Add new seafoam islands music?
  
 ## Add-on?
 
