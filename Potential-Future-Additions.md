@@ -42,6 +42,8 @@ optional full 151 menu sprites (not really feasible due to the implications of n
 
 Giovanni unused theme
 
+Additional game corner games other than slots (ones that are actually fun)
+
 ### Audio stuff (need more tools to make these)
 
 Panning sound effects to left / right based on attack animations during battle
