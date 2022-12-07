@@ -44,6 +44,8 @@ Giovanni unused theme
 
 Additional game corner games other than slots (ones that are actually fun)
 
+Option: encounter rate increase
+
 ### Audio stuff (need more tools to make these)
 
 Panning sound effects to left / right based on attack animations during battle
