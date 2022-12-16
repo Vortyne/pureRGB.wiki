@@ -2,6 +2,15 @@
 
 Original game bug: Fix Mimic visual glitch when selecting move
 
+Original game sort-of-bug: Booting up a TM, cancelling, booting up another can rarely cause the game to crash
+https://github.com/jojobear13/shinpokered/commit/5d397e4634f968f6fa78f680f79272dade3b75eb
+https://github.com/jojobear13/shinpokered/commit/7d35c10f18d19424e93cb94f9c6ca3ff2b69b240
+https://github.com/jojobear13/shinpokered/commit/e7c635a758ff370ba94c09827dd7a2de961f2d80
+
+"Update sprites at DelayFrame to fix wobbly sprites even more" 
+https://github.com/dannye/pokered-gbc/commit/4ffd5a27f6292948aaa8f6807326edc51ef6ea53
+
+
 
 ## Later version planned possible features
 
