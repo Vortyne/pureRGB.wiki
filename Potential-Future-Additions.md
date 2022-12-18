@@ -9,6 +9,7 @@ https://github.com/jojobear13/shinpokered/commit/e7c635a758ff370ba94c09827dd7a2d
 
 "Update sprites at DelayFrame to fix wobbly sprites even more" 
 https://github.com/dannye/pokered-gbc/commit/4ffd5a27f6292948aaa8f6807326edc51ef6ea53
+https://discord.com/channels/442462691542695948/442462691542695957/1053543430082543646
 
 
 
