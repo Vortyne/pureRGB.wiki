@@ -15,6 +15,8 @@ https://discord.com/channels/442462691542695948/442462691542695957/1053543430082
 
 ## Later version planned possible features
 
+Alt palette pikachu is blue - someone trades you a blue pikachu named PIKABLU
+
 Original game bug: Checking status page while opponent is a substitute or minimized fucks up its visuals
 
 Original game bug: Defrosting can use a glitch move after
