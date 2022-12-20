@@ -15,7 +15,7 @@ https://discord.com/channels/442462691542695948/442462691542695957/1053543430082
 
 ## Later version planned possible features
 
-Alt palette pikachu is blue - someone trades you a blue pikachu named PIKABLU
+Alt palette pikachu is blue - someone trades you a blue pikachu named PIKABLU in bill's outer garden (post game thing)
 
 Original game bug: Checking status page while opponent is a substitute or minimized fucks up its visuals
 
