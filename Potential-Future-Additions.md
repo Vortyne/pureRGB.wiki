@@ -65,6 +65,8 @@ Panning sound effects to left / right based on attack animations during battle
 Improve/Lengthen Safari Zone Music
 
 Add new seafoam islands music?
+
+Armored mewtwo somehow?
  
 ## Add-on?
 
