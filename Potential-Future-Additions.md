@@ -66,7 +66,7 @@ Improve/Lengthen Safari Zone Music
 
 Add new seafoam islands music?
 
-Armored mewtwo somehow? underneath cinnabar mansion after elite four.
+Armored mewtwo modification somehow? underneath cinnabar mansion after elite four.
 
 
  
