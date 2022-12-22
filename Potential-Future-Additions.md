@@ -9,23 +9,26 @@ https://github.com/jojobear13/shinpokered/commit/e7c635a758ff370ba94c09827dd7a2d
 https://github.com/dannye/pokered-gbc/commit/4ffd5a27f6292948aaa8f6807326edc51ef6ea53
 https://discord.com/channels/442462691542695948/442462691542695957/1053543430082543646
 
+Original game bug: Defrosting can use a glitch move after
+
+Original game bug: Checking status page while opponent is a substitute or minimized fucks up its visuals
+
+TM Text in items page has better text box and gets hidden when needed
+
+Use original textbox drawing function
+
+stat down modifiers used by AI have 25% percent chance to miss. Remove? Remove after a certain amount of badges earned?
 
 
 ## Later version planned possible features
 
 Alt palette pikachu is blue - someone trades you a blue pikachu named PIKABLU in bill's outer garden (post game thing)
 
-Original game bug: Checking status page while opponent is a substitute or minimized fucks up its visuals
-
-Original game bug: Defrosting can use a glitch move after
-
-CloseTextDisplayNoSpriteUpdate unintentionally was used
-
-Use original textbox drawing function
+Armored mewtwo modification somehow? underneath cinnabar mansion after elite four.
 
 Typing guy in vermillion city.
 
-TM Text in items page has better text box and gets hidden when needed
+CloseTextDisplayNoSpriteUpdate unintentionally was used
 
 Improve Mist, Haze, and Teleport (in battle)
 ideas:
@@ -46,8 +49,6 @@ eric and sara not pointless NPCs
 
 pointless trainer tips in safari zone north
 
-stat down modifiers used by AI have 25% percent chance to miss. Remove? Remove after a certain amount of badges earned?
-
 optional full 151 menu sprites (not really feasible due to the implications of needing to put those sprites in the pokemon that appear in the overworld as well)
 
 Giovanni unused theme
@@ -63,10 +64,6 @@ Panning sound effects to left / right based on attack animations during battle
 Improve/Lengthen Safari Zone Music
 
 Add new seafoam islands music?
-
-Armored mewtwo modification somehow? underneath cinnabar mansion after elite four.
-
-
  
 ## Add-on?
 
