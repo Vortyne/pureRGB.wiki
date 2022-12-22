@@ -5,10 +5,6 @@ https://github.com/jojobear13/shinpokered/commit/5d397e4634f968f6fa78f680f79272d
 https://github.com/jojobear13/shinpokered/commit/7d35c10f18d19424e93cb94f9c6ca3ff2b69b240
 https://github.com/jojobear13/shinpokered/commit/e7c635a758ff370ba94c09827dd7a2de961f2d80
 
-"Update sprites at DelayFrame to fix wobbly sprites even more" 
-https://github.com/dannye/pokered-gbc/commit/4ffd5a27f6292948aaa8f6807326edc51ef6ea53
-https://discord.com/channels/442462691542695948/442462691542695957/1053543430082543646
-
 Original game bug: Defrosting can use a glitch move after
 
 Original game bug: Checking status page while opponent is a substitute or minimized fucks up its visuals
