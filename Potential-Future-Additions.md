@@ -1,7 +1,5 @@
 ## Next version
 
-Original game bug: Defrosting can use a glitch move after
-
 Original game bug: Checking status page while opponent is a substitute or minimized fucks up its visuals
 
 update TM name screenshot
