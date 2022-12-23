@@ -1,10 +1,5 @@
 ## Next version
 
-Original game sort-of-bug: Booting up a TM, cancelling, booting up another can rarely cause the game to crash
-https://github.com/jojobear13/shinpokered/commit/5d397e4634f968f6fa78f680f79272dade3b75eb
-https://github.com/jojobear13/shinpokered/commit/7d35c10f18d19424e93cb94f9c6ca3ff2b69b240
-https://github.com/jojobear13/shinpokered/commit/e7c635a758ff370ba94c09827dd7a2de961f2d80
-
 Original game bug: Defrosting can use a glitch move after
 
 Original game bug: Checking status page while opponent is a substitute or minimized fucks up its visuals
@@ -13,6 +8,11 @@ update TM name screenshot
 
 
 ## Later version planned possible features
+
+Original game sort-of-bug: Booting up a TM, cancelling, booting up another can rarely cause the game to crash
+https://github.com/jojobear13/shinpokered/commit/5d397e4634f968f6fa78f680f79272dade3b75eb
+https://github.com/jojobear13/shinpokered/commit/7d35c10f18d19424e93cb94f9c6ca3ff2b69b240
+https://github.com/jojobear13/shinpokered/commit/e7c635a758ff370ba94c09827dd7a2de961f2d80
 
 Alt palette pikachu is blue - someone trades you a blue pikachu named PIKABLU in bill's outer garden (post game thing)
 
