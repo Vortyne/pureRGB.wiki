@@ -9,8 +9,6 @@ Original game bug: Defrosting can use a glitch move after
 
 Original game bug: Checking status page while opponent is a substitute or minimized fucks up its visuals
 
-stat down modifiers used by AI have 25% percent chance to miss. Remove? Remove after a certain amount of badges earned?
-
 update TM name screenshot
 
 
