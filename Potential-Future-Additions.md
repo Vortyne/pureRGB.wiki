@@ -4,6 +4,8 @@ Original game bug: Checking status page while opponent is a substitute or minimi
 
 update TM name screenshot
 
+haze animation
+
 
 ## Later version planned possible features
 
@@ -20,10 +22,8 @@ Typing guy in vermillion city.
 
 CloseTextDisplayNoSpriteUpdate unintentionally was used
 
-Improve Mist, Haze, and Teleport (in battle)
+Improve Mist, and Teleport (in battle)
 ideas:
-
--haze entirely blocks psychic attacks to the user
 
 -teleport acts like fly/dig when used by the player / opponents in trainer battles?
 
