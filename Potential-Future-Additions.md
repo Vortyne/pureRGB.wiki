@@ -4,8 +4,10 @@ Original game bug: Checking status page while opponent is a substitute or minimi
 
 update TM name screenshot
 
-haze animation
+Improve Haze/Mist in battle
 
+haze animation improvement
+mist animation improvement
 
 ## Later version planned possible features
 
@@ -22,12 +24,7 @@ Typing guy in vermillion city.
 
 CloseTextDisplayNoSpriteUpdate unintentionally was used
 
-Improve Mist, and Teleport (in battle)
-ideas:
-
--teleport acts like fly/dig when used by the player / opponents in trainer battles?
-
--mist?
+Improve Teleport (in battle) somehow
 
 "Get on bike" bell sound effect - but only when bike song is disabled
 
