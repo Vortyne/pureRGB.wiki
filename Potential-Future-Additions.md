@@ -1,7 +1,5 @@
 ## Next version
 
-update TM name screenshot
-
 ## Later version planned possible features
 
 Alt palette pikachu is blue - someone trades you a blue pikachu named PIKABLU in bill's outer garden (post game thing)
