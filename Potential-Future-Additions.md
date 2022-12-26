@@ -32,6 +32,8 @@ Additional game corner games other than slots (ones that are actually fun)
 
 Option: encounter rate increase
 
+Original game bug: Checking status page while opponent is a substitute or minimized fucks up its visuals???
+
 ### Audio stuff (need more tools to make these)
 
 Panning sound effects to left / right based on attack animations during battle
@@ -39,8 +41,6 @@ Panning sound effects to left / right based on attack animations during battle
 Improve/Lengthen Safari Zone Music
 
 Add new seafoam islands music?
-
-Original game bug: Checking status page while opponent is a substitute or minimized fucks up its visuals???
  
 ## Add-on?
 
