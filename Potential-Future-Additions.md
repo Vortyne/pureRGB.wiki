@@ -4,9 +4,6 @@ Original game bug: Checking status page while opponent is a substitute or minimi
 
 update TM name screenshot
 
-haze animation improvement
-mist animation improvement
-
 ## Later version planned possible features
 
 Alt palette pikachu is blue - someone trades you a blue pikachu named PIKABLU in bill's outer garden (post game thing)
