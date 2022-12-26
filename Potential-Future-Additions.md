@@ -1,7 +1,5 @@
 ## Next version
 
-Original game bug: Checking status page while opponent is a substitute or minimized fucks up its visuals
-
 update TM name screenshot
 
 ## Later version planned possible features
@@ -41,6 +39,8 @@ Panning sound effects to left / right based on attack animations during battle
 Improve/Lengthen Safari Zone Music
 
 Add new seafoam islands music?
+
+Original game bug: Checking status page while opponent is a substitute or minimized fucks up its visuals???
  
 ## Add-on?
 
