@@ -12,8 +12,6 @@ CloseTextDisplayNoSpriteUpdate unintentionally was used
 
 Improve Teleport (in battle) somehow
 
-"Get on bike" bell sound effect - but only when bike song is disabled
-
 safari zone hq is useless - make something to make it less useless? 
 
 Add in cut beta content: Ribbon/Bow
@@ -33,6 +31,8 @@ Option: encounter rate increase
 Original game bug: Checking status page while opponent is a substitute or minimized fucks up its visuals???
 
 ### Audio stuff (need more tools to make these)
+
+"Get on bike" bell sound effect - but only when bike song is disabled
 
 Panning sound effects to left / right based on attack animations during battle
 
