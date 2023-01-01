@@ -1,18 +1,14 @@
 ## Next version
 
-## Later version planned possible features
-
 Alt palette pikachu is blue - someone trades you a blue pikachu named PIKABLU in bill's outer garden (post game thing)
 
 Armored mewtwo modification somehow? underneath cinnabar mansion after elite four.
 
 Typing guy in vermillion city.
 
-CloseTextDisplayNoSpriteUpdate unintentionally was used
+safari zone hq is useless - make something to make it less useless? 
 
 Improve Teleport (in battle) somehow
-
-safari zone hq is useless - make something to make it less useless? 
 
 Add in cut beta content: Ribbon/Bow
 
@@ -20,9 +16,11 @@ eric and sara not pointless NPCs
 
 pointless trainer tips in safari zone north
 
-optional full 151 menu sprites (not really feasible due to the implications of needing to put those sprites in the pokemon that appear in the overworld as well)
+## Later version planned possible features
 
-Giovanni unused theme
+CloseTextDisplayNoSpriteUpdate unintentionally was used
+
+optional full 151 menu sprites (not really feasible due to the implications of needing to put those sprites in the pokemon that appear in the overworld as well)
 
 Additional game corner games other than slots (ones that are actually fun)
 
@@ -31,6 +29,8 @@ Option: encounter rate increase
 Original game bug: Checking status page while opponent is a substitute or minimized fucks up its visuals???
 
 ### Audio stuff (need more tools to make these)
+
+Giovanni unused theme
 
 "Get on bike" bell sound effect - but only when bike song is disabled
 
