@@ -46,6 +46,8 @@ Improve/Lengthen Safari Zone Music
 
 Add new seafoam islands music?
 
+Trainers come to challenge you (the champ) in post game, have to enter your own new room in the pokemon league
+
 ## Notes
 
 Places with empty houses:
