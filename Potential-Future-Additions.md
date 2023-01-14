@@ -34,6 +34,8 @@ Original game bug: Checking status page while opponent is a substitute or minimi
 
 Moltres dungeon (unfinished content from the beta code, allows moltres to be obtained earlier, like when articuno/zapdos can be obtained, maybe placed in route 21?)
 
+Trainers come to challenge you (the champ) in post game, have to enter your own new room in the pokemon league
+
 ### Audio stuff (need more tools to make these)
 
 Giovanni unused theme
@@ -45,8 +47,6 @@ Panning sound effects to left / right based on attack animations during battle
 Improve/Lengthen Safari Zone Music
 
 Add new seafoam islands music?
-
-Trainers come to challenge you (the champ) in post game, have to enter your own new room in the pokemon league
 
 ## Notes
 
