@@ -16,6 +16,10 @@ eric and sara not pointless NPCs
 
 pointless trainer tips in safari zone north
 
+Erika and Lt Surge unique sprites in OG+ mode?
+
+Grandma outside of gym 4 after beating erika?
+
 ## Later version planned possible features
 
 CloseTextDisplayNoSpriteUpdate unintentionally was used
