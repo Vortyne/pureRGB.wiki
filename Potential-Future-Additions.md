@@ -1,5 +1,7 @@
 ## Next version
 
+rst vectors
+
 Alt palette pikachu is blue - someone trades you a blue pikachu named PIKABLU in bill's outer garden (post game thing)
 
 Armored mewtwo modification somehow? underneath cinnabar mansion after elite four.
