@@ -22,6 +22,10 @@ Erika and Lt Surge unique sprites in OG+ mode?
 
 Grandma outside of gym 4 after beating erika?
 
+Surf is remembered until map load
+
+Fly on holding select?
+
 ## Later version planned possible features
 
 CloseTextDisplayNoSpriteUpdate unintentionally was used
