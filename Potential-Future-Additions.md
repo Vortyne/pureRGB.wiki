@@ -26,6 +26,8 @@ Surf is remembered until map load
 
 Fly on holding select?
 
+Learnsets in pokedex?
+
 ## Later version planned possible features
 
 CloseTextDisplayNoSpriteUpdate unintentionally was used
