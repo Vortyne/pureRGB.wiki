@@ -28,6 +28,8 @@ Fly on holding select?
 
 Learnsets in pokedex?
 
+Can call home on the phone in celadon mart 1F
+
 ## Later version planned possible features
 
 CloseTextDisplayNoSpriteUpdate unintentionally was used
