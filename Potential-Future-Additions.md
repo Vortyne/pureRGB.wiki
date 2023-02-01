@@ -30,6 +30,8 @@ Learnsets in pokedex?
 
 Can call home on the phone in celadon mart 1F
 
+Falling through hole visual glitch
+
 ## Later version planned possible features
 
 CloseTextDisplayNoSpriteUpdate unintentionally was used
