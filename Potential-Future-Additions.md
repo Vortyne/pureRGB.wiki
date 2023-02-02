@@ -32,6 +32,8 @@ Can call home on the phone in celadon mart 1F
 
 Falling through hole visual glitch
 
+7 options per page on options pages (cloyster sprite toggle?)
+
 ## Later version planned possible features
 
 CloseTextDisplayNoSpriteUpdate unintentionally was used
