@@ -32,7 +32,7 @@ Can call home on the phone in celadon mart 1F
 
 Falling through hole visual glitch
 
-7 options per page on options pages (cloyster sprite toggle?)
+7 options per page on options pages (cloyster sprite toggle?) press A to enter sprite customize options
 
 Box dialog displays numbers for how many pokemon in each box
 Catch pokemon dialog says how much space is left in the box
