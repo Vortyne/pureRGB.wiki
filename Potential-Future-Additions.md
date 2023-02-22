@@ -41,8 +41,6 @@ Catch pokemon dialog says how much space is left in the box
 
 CloseTextDisplayNoSpriteUpdate unintentionally was used
 
-optional full 151 menu sprites (not really feasible due to the implications of needing to put those sprites in the pokemon that appear in the overworld as well)
-
 Additional game corner games other than slots (ones that are actually fun)
 
 Option: encounter rate increase
