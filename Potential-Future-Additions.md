@@ -6,6 +6,8 @@ Box dialog displays numbers for how many pokemon in each box
 
 7 options per page on options pages (cloyster sprite toggle?) press A to enter sprite customize options
 
+Tweak remaining front/back sprites
+
 Falling through hole visual glitch
 
 Can call home on the phone in celadon mart 1F
