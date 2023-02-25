@@ -33,6 +33,8 @@ Grandma outside of gym 4 after beating erika?
 
 Fly on holding select?
 
+Giovanni unused theme
+
 ## Later version planned possible features
 
 CloseTextDisplayNoSpriteUpdate unintentionally was used
@@ -49,15 +51,15 @@ Trainers come to challenge you (the champ) in post game, have to enter your own 
 
 ### Audio stuff (need more tools to make these)
 
-Giovanni unused theme
-
 "Get on bike" bell sound effect - but only when bike song is disabled
-
-Panning sound effects to left / right based on attack animations during battle
 
 Improve/Lengthen Safari Zone Music
 
 Add new seafoam islands music?
+
+Finish beta diglett's cave music
+
+Panning sound effects to left / right based on attack animations during battle
 
 ## Notes
 
