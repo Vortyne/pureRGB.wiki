@@ -1,39 +1,37 @@
 ## Next version
 
-Alt palette pikachu is blue - someone trades you a blue pikachu named PIKABLU in bill's outer garden (post game thing) - there are two people watching the ocean - it randomizes every time you enter the map for fun, and can have some rare encounters.
+Box dialog displays numbers for how many pokemon in each box
+Catch pokemon dialog says how much space is left in the box
 
-Armored mewtwo modification somehow? underneath cinnabar mansion after elite four.
+7 options per page on options pages (cloyster sprite toggle?) press A to enter sprite customize options
 
-Typing guy in vermillion city.
+Falling through hole visual glitch
 
-safari zone hq is useless - make something to make it less useless? 
+Can call home on the phone in celadon mart 1F
+
+Surf is remembered until map load
 
 Improve Teleport (in battle) somehow
 
 Add in cut beta content: Ribbon/Bow
 
-eric and sara not pointless NPCs
+Alt palette pikachu is blue - someone trades you a blue pikachu named PIKABLU in bill's outer garden (post game thing) - there are two people watching the ocean - it randomizes every time you enter the map for fun, and can have some rare encounters.
 
-pointless trainer tips in safari zone north
-
-Erika and Lt Surge unique sprites in OG+ mode?
-
-Grandma outside of gym 4 after beating erika?
-
-Surf is remembered until map load
-
-Fly on holding select?
+Armored mewtwo modification somehow? underneath cinnabar mansion after elite four.
 
 Learnsets in pokedex?
 
-Can call home on the phone in celadon mart 1F
+eric and sara not pointless NPCs
 
-Falling through hole visual glitch
+safari zone hq is useless - make something to make it less useless? 
 
-7 options per page on options pages (cloyster sprite toggle?) press A to enter sprite customize options
+Typing guy in vermillion city.
 
-Box dialog displays numbers for how many pokemon in each box
-Catch pokemon dialog says how much space is left in the box
+pointless trainer tips in safari zone north
+
+Grandma outside of gym 4 after beating erika?
+
+Fly on holding select?
 
 ## Later version planned possible features
 
