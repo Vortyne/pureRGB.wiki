@@ -22,6 +22,8 @@ Alt palette pikachu is blue - someone trades you a blue pikachu named PIKABLU in
 
 Armored mewtwo modification somehow? underneath cinnabar mansion after elite four.
 
+Trainers come to challenge you (the champ) in post game, have to enter your own new room in the pokemon league
+
 Learnsets in pokedex?
 
 eric and sara not pointless NPCs
@@ -50,8 +52,6 @@ Original game bug: Checking status page while opponent is a substitute or minimi
 
 Moltres dungeon (unfinished content from the beta code, allows moltres to be obtained earlier, like when articuno/zapdos can be obtained, maybe placed in route 21?)
 
-Trainers come to challenge you (the champ) in post game, have to enter your own new room in the pokemon league
-
 ### Audio stuff (need more tools to make these)
 
 "Get on bike" bell sound effect - but only when bike song is disabled
@@ -63,6 +63,8 @@ Add new seafoam islands music?
 Finish beta diglett's cave music
 
 Panning sound effects to left / right based on attack animations during battle
+
+In Champion battle room you can choose unique songs to play during the battle
 
 ## Notes
 
