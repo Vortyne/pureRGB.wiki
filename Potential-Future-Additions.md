@@ -1,7 +1,7 @@
 ## Next version
 
-Box dialog displays numbers for how many pokemon in each box
 Catch pokemon dialog says how much space is left in the box
+Box dialog displays numbers for how many pokemon in each box
 
 7 options per page on options pages (cloyster sprite toggle?) press A to enter sprite customize options
 
