@@ -1,9 +1,5 @@
 ## Next version
 
-Catch pokemon dialog says how much space is left in the box
-
-Box dialog displays numbers for how many pokemon in each box
-
 Have to press START to confirm releasing a pokemon. (helps avoid accidental releases)
 
 7 options per page on options pages (cloyster sprite toggle?) press A to enter sprite customize options
