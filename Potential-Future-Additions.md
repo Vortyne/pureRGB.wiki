@@ -1,7 +1,5 @@
 ## Next version
 
-Have to press START to confirm releasing a pokemon. (helps avoid accidental releases)
-
 7 options per page on options pages (cloyster sprite toggle?) press A to enter sprite customize options
 
 Tweak remaining front/back sprites
