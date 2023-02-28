@@ -1,7 +1,5 @@
 ## Next version
 
-7 options per page on options pages (cloyster sprite toggle?) press A to enter sprite customize options
-
 Tweak remaining front/back sprites
 
 Falling through hole visual glitch
@@ -35,6 +33,8 @@ Grandma outside of gym 4 after beating erika?
 Fly on holding select?
 
 Giovanni unused theme
+
+Add new alt front sprites to gallery page / features page
 
 Crediting
 
