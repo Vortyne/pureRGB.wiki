@@ -1,7 +1,5 @@
 ## Next version
 
-Falling through hole visual glitch
-
 Can call home on the phone in celadon mart 1F
 
 Surf is remembered until map load
