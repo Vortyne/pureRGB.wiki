@@ -10,7 +10,7 @@ Add in cut beta content: Ribbon/Bow
 
 Alt palette pikachu is blue - someone trades you a blue pikachu named PIKABLU in bill's outer garden (post game thing) - there are two people watching the ocean - it randomizes every time you enter the map for fun, and can have some rare encounters.
 
-Armored mewtwo modification somehow? underneath cinnabar mansion after elite four.
+Armored mewtwo modification somehow? underneath cinnabar mansion after elite four. (Guarded by soldiers/Chief?)
 
 Trainers come to challenge you (the champ) in post game, have to enter your own new room in the pokemon league
 
