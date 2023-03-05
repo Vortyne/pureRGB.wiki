@@ -58,7 +58,7 @@ Finish beta diglett's cave music
 
 Panning sound effects to left / right based on attack animations during battle
 
-In Champion battle room you can choose unique songs to play during the battle
+In Champion battle room you can choose unique songs to play during the battle?
 
 ## Notes
 
