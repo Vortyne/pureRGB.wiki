@@ -1,8 +1,8 @@
 ## Next version
 
-Can call home on the phone in celadon mart 1F
-
 Wall TOWN MAPs crash the game
+
+Can call home on the phone in celadon mart 1F
 
 Surf is remembered until map load
 
