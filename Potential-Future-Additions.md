@@ -26,8 +26,6 @@ pointless trainer tips in safari zone north
 
 Grandma outside of gym 4 after beating erika?
 
-Fly on holding select?
-
 Giovanni unused theme
 
 Add new alt front sprites to gallery page / features page
