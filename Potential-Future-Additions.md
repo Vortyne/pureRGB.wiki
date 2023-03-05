@@ -2,6 +2,8 @@
 
 Can call home on the phone in celadon mart 1F
 
+Wall TOWN MAPs crash the game
+
 Surf is remembered until map load
 
 Improve Teleport (in battle) somehow
