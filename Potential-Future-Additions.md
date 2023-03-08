@@ -12,8 +12,6 @@ Haunter but with gengar's stats item?
 
 Trainers come to challenge you (the champ) in post game, have to enter your own new room in the pokemon league
 
-Learnsets in pokedex?
-
 eric and sara not pointless NPCs
 
 safari zone hq is useless - make something to make it less useless? 
@@ -29,6 +27,10 @@ Giovanni unused theme
 Add new alt front sprites to gallery page / features page
 
 Crediting
+
+## Verion after that
+
+Learnsets in pokedex?
 
 ## Later version planned possible features
 
