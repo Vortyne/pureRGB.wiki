@@ -2,8 +2,6 @@
 
 Improve teleport - in battle, it forces a switch out, and gains 25% HP when used
 
-Add in cut beta content: Ribbon/Bow
-
 Alt palette pikachu is blue - someone trades you a blue pikachu named PIKABLU in bill's outer garden (post game thing) - there are two people watching the ocean - it randomizes every time you enter the map for fun, and can have some rare encounters.
 
 Armored mewtwo modification somehow? underneath cinnabar mansion after elite four. (Guarded by soldiers/Chief?)
@@ -12,15 +10,7 @@ Haunter but with gengar's stats item?
 
 Trainers come to challenge you (the champ) in post game, have to enter your own new room in the pokemon league
 
-eric and sara not pointless NPCs
-
-safari zone hq is useless - make something to make it less useless? 
-
 Typing guy in vermillion city.
-
-pointless trainer tips in safari zone north
-
-Grandma outside of gym 4 after beating erika?
 
 Giovanni unused theme
 
@@ -31,6 +21,16 @@ Crediting
 ## Verion after that
 
 Learnsets in pokedex?
+
+eric and sara not pointless NPCs
+
+safari zone hq is useless - make something to make it less useless? 
+
+pointless trainer tips in safari zone north
+
+Grandma outside of gym 4 after beating erika?
+
+Add in cut beta content: Ribbon/Bow
 
 ## Later version planned possible features
 
