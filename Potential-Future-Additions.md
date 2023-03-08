@@ -1,7 +1,5 @@
 ## Next version
 
-Improve Teleport (in battle) somehow
-
 Add in cut beta content: Ribbon/Bow
 
 Alt palette pikachu is blue - someone trades you a blue pikachu named PIKABLU in bill's outer garden (post game thing) - there are two people watching the ocean - it randomizes every time you enter the map for fun, and can have some rare encounters.
