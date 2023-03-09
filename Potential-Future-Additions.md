@@ -16,7 +16,7 @@ Add new alt front sprites to gallery page / features page
 
 Crediting
 
-## Verion after that
+## Version after that
 
 Learnsets in pokedex?
 
