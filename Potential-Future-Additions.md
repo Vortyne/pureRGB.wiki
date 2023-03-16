@@ -6,8 +6,6 @@ Armored mewtwo modification somehow? underneath cinnabar mansion after elite fou
 
 Haunter but with gengar's stats item?
 
-Trainers come to challenge you (the champ) in post game, have to enter your own new room in the pokemon league
-
 Typing guy in vermillion city.
 
 Giovanni unused theme
@@ -17,6 +15,8 @@ Add new alt front sprites to gallery page / features page
 Crediting
 
 ## Version after that
+
+Trainers come to challenge you (the champ) in post game, have to enter your own new room in the pokemon league
 
 Learnsets in pokedex?
 
