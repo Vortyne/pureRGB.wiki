@@ -32,6 +32,8 @@ Add in cut beta content: Ribbon/Bow
 
 ## Later version planned possible features
 
+Moltres dungeon (unfinished content from the beta code, allows moltres to be obtained earlier, like when articuno/zapdos can be obtained, maybe placed in route 21?)
+
 CloseTextDisplayNoSpriteUpdate unintentionally was used
 
 Additional game corner games other than slots (ones that are actually fun)
@@ -39,8 +41,6 @@ Additional game corner games other than slots (ones that are actually fun)
 Option: encounter rate increase
 
 Original game bug: Checking status page while opponent is a substitute or minimized fucks up its visuals???
-
-Moltres dungeon (unfinished content from the beta code, allows moltres to be obtained earlier, like when articuno/zapdos can be obtained, maybe placed in route 21?)
 
 ### Audio stuff (need more tools to make these)
 
