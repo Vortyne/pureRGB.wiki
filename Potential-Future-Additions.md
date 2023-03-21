@@ -14,6 +14,8 @@ Crediting
 
 ## Version after that
 
+White flashing on changing map fix from shinpokered
+
 Trainers come to challenge you (the champ) in post game, have to enter your own new room in the pokemon league
 
 Learnsets in pokedex?
