@@ -14,7 +14,7 @@ Crediting
 
 ## Version after that
 
-Function that will prevent deleting HMs depending on where you are if it will softlock you
+Function that will prevent deleting HMs depending on where you are if it will softlock you (very sophisticated check which checks your bag for items that can get you out of it)
 
 Typing guy in vermillion city.
 
