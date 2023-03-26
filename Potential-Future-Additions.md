@@ -14,6 +14,8 @@ Crediting
 
 ## Version after that
 
+Function that will prevent deleting HMs depending on where you are if it will softlock you
+
 Typing guy in vermillion city.
 
 White flashing on changing map fix from shinpokered
