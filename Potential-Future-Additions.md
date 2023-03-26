@@ -6,8 +6,6 @@ Changing color setting sometimes freezes game
 
 Haunter but with gengar's stats item?
 
-Typing guy in vermillion city.
-
 Giovanni unused theme
 
 Add new alt front sprites to gallery page / features page
@@ -15,6 +13,8 @@ Add new alt front sprites to gallery page / features page
 Crediting
 
 ## Version after that
+
+Typing guy in vermillion city.
 
 White flashing on changing map fix from shinpokered
 
