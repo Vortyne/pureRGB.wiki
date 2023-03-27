@@ -1,7 +1,5 @@
 ## Next version
 
-Armored mewtwo modification somehow? underneath cinnabar mansion after elite four. (Guarded by soldiers/Chief?)
-
 Changing color setting sometimes freezes game
 
 Haunter but with gengar's stats item?
