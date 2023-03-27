@@ -1,7 +1,5 @@
 ## Next version
 
-Changing color setting sometimes freezes game
-
 Haunter but with gengar's stats item?
 
 Giovanni unused theme + Music option
