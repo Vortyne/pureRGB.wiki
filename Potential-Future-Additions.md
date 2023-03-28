@@ -1,10 +1,4 @@
-## Next version
-
-Add new alt front sprites to gallery page / features page
-
-Crediting
-
-## Version after that
+## Next Version
 
 Function that will prevent deleting HMs depending on where you are if it will softlock you (very sophisticated check which checks your bag for items that can get you out of it)
 
