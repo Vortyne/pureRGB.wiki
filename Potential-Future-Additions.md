@@ -1,7 +1,5 @@
 ## Next version
 
-Dragonite spaceworld sprite for the 2083209732987th time
-
 Add new alt front sprites to gallery page / features page
 
 Crediting
