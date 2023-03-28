@@ -60,4 +60,4 @@ Saffron City (many, mostly office buildings though)
 
 ## Known issues
 
-none at the moment
+Toggling MENU ICONS option can cause visual glitches before loading another map
