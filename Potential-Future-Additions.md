@@ -34,7 +34,7 @@ Original game bug: Checking status page while opponent is a substitute or minimi
 
 ### Audio stuff (need more tools to make these)
 
-"Get on bike" bell sound effect - but only when bike song is disabled
+"Get on bike" tiny sound effect - but only when bike song is disabled
 
 Improve/Lengthen Safari Zone Music
 
