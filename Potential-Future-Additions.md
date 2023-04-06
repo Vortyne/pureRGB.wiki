@@ -36,8 +36,6 @@ Additional game corner games other than slots (ones that are actually fun)
 
 Option: encounter rate increase
 
-Original game bug: Checking status page while opponent is a substitute or minimized fucks up its visuals???
-
 ### Audio stuff (need more tools to make these)
 
 "Get on bike" tiny sound effect - but only when bike song is disabled
