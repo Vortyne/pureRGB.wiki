@@ -1,5 +1,7 @@
 ## Next Version
 
+reduce barrage spread
+
 duck audio in secret lab
 
 fix bills garden screenshot
