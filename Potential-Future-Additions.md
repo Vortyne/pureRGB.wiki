@@ -36,6 +36,10 @@ Additional game corner games other than slots (ones that are actually fun)
 
 Option: encounter rate increase
 
+Sound test?
+
+"Trainer archives"?
+
 ### Audio stuff (need more tools to make these)
 
 "Get on bike" tiny sound effect - but only when bike song is disabled
