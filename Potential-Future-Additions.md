@@ -38,7 +38,7 @@ Option: encounter rate increase
 
 Sound test?
 
-"Trainer archives"?
+"Trainer archives"? - in one of the bigger buildings in saffron - sort of "library" with an archive of the trainer types the player has fought - includes fan club of trainers
 
 ### Audio stuff (need more tools to make these)
 
