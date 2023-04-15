@@ -28,6 +28,7 @@ Add in cut beta content: Ribbon/Bow
 
 Moltres dungeon (unfinished content from the beta code, allows moltres to be obtained earlier, like when articuno/zapdos can be obtained, maybe placed in route 21?)
 - beta hermit sprite?
+- beta "mysterious masked character" sprite?
 
 CloseTextDisplayNoSpriteUpdate unintentionally was used
 
@@ -38,6 +39,7 @@ Option: encounter rate increase
 Sound test?
 
 "Trainer archives"? - in one of the bigger buildings in saffron - sort of "library" with an archive of the trainer types the player has fought - includes fan club of trainers - can give trainers pointers?
+- beta pigtail girl sprite (add glasses?) (archive librarian or something?)
 - girl playing gameboy sprite
 - unused beta girl sprite?
 - beta fat guy sprite
