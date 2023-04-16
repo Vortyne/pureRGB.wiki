@@ -80,4 +80,4 @@ Saffron City (many, mostly office buildings though)
 
 ## Known issues
 
-When loading a save, if you load a save into a map that has togglable overworld sprites togglable with the ICONS option in the options, the game won't reload them dynamically until you load another map first. In other situations they will be reloaded properly.
+When loading a save, if you load a save into a map that has togglable overworld sprites togglable with the ICONS option in the options, if you change this option, the game won't reload them dynamically until you load another map first. In other situations they will be reloaded properly.
