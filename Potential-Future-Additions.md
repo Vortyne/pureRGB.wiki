@@ -46,6 +46,8 @@ Sound test?
 - unused beta black hair girl sprite?
 - unused beta youngster sprite?
 
+Ability to spruce up pallet town/your house/champ room? "Beautification project" or something, unlocked in vermilion, talking to specific people lets you add stuff to pallet town?
+
 ### Audio stuff (need more tools to make these)
 
 "Get on bike" tiny sound effect - but only when bike song is disabled
