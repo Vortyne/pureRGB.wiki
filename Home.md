@@ -4,7 +4,7 @@
 
 [**List of PureRGB Features / Bugfixes**](https://github.com/Vortyne/pureRGB/blob/master/FEATURES.md)
 
-[**List of TMs**](https://github.com/Vortyne/pureRGB/blob/master/constants/item_constants.asm#L176) 
+[**List of TMs**](https://github.com/Vortyne/pureRGB/blob/master/constants/item_constants.asm#L168) 
 
 [**Locations of each TM**](https://github.com/Vortyne/pureRGB/blob/master/data/maps/items/tm_location_assignments.asm)
 
