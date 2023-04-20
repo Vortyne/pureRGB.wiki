@@ -54,6 +54,8 @@ Ability to spruce up pallet town/your house/champ room? "Beautification project"
 
 ### Audio stuff (need more tools to make these)
 
+beta "healing" theme when resting at mom's house in pallet town
+
 "Get on bike" tiny sound effect - but only when bike song is disabled
 
 Improve/Lengthen Safari Zone Music
