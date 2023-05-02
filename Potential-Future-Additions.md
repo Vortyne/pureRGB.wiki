@@ -28,6 +28,8 @@ Grandma outside of gym 4 after beating erika?
 
 Add in cut beta content: Ribbon/Bow
 
+game asks to change pokemon when only 1 left and all others fainted on shift?
+
 ## Later version planned possible features
 
 Moltres dungeon (unfinished content from the beta code, allows moltres to be obtained earlier, like when articuno/zapdos can be obtained, maybe placed in route 21?)
