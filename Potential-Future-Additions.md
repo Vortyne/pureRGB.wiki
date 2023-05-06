@@ -30,6 +30,8 @@ Add in cut beta content: Ribbon/Bow
 
 game asks to change pokemon when only 1 left and all others fainted on shift?
 
+make play time hours able to go above 255
+
 ## Later version planned possible features
 
 Moltres dungeon (unfinished content from the beta code, allows moltres to be obtained earlier, like when articuno/zapdos can be obtained, maybe placed in route 21?)
