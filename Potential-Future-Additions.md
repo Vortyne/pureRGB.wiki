@@ -53,6 +53,8 @@ Sound test?
 - beta fat guy sprite
 - unused beta black hair girl sprite?
 - unused beta youngster sprite?
+- "adjusts glasses"
+- "paige"
 
 Ability to spruce up pallet town/your house/champ room? "Beautification project" or something, unlocked in vermilion, talking to specific people lets you add stuff to pallet town?
 
