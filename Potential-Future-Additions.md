@@ -32,6 +32,8 @@ game asks to change pokemon when only 1 left and all others fainted on shift?
 
 make play time hours able to go above 255
 
+beta "healing" theme when resting at mom's house in pallet town
+
 ## Later version planned possible features
 
 Moltres dungeon (unfinished content from the beta code, allows moltres to be obtained earlier, like when articuno/zapdos can be obtained, maybe placed in route 21?)
@@ -58,9 +60,7 @@ Sound test?
 
 Ability to spruce up pallet town/your house/champ room? "Beautification project" or something, unlocked in vermilion, talking to specific people lets you add stuff to pallet town?
 
-### Audio stuff (need more tools to make these)
-
-beta "healing" theme when resting at mom's house in pallet town
+### Audio stuff
 
 "Get on bike" tiny sound effect - but only when bike song is disabled
 
