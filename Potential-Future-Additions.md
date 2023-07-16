@@ -34,6 +34,8 @@ beta "healing" theme when resting at mom's house in pallet town
 
 special / physical / status marker in movedex?
 
+fix gus g fadeout jank
+
 ## Later version planned possible features
 
 Moltres dungeon (unfinished content from the beta code, allows moltres to be obtained earlier, like when articuno/zapdos can be obtained, maybe placed in route 21?)
