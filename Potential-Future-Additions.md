@@ -36,6 +36,8 @@ special / physical / status marker in movedex?
 
 fix gus g fadeout jank
 
+withdraw raises def + heals 1/3 health, growth raises special + heals 1/3 health
+
 ## Later version planned possible features
 
 Moltres dungeon (unfinished content from the beta code, allows moltres to be obtained earlier, like when articuno/zapdos can be obtained, maybe placed in route 21?)
