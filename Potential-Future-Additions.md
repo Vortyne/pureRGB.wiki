@@ -10,6 +10,8 @@ tweak tauros SW back sprite
 
 Function that will prevent deleting HMs depending on where you are if it will softlock you (very sophisticated check which checks your bag for items that can get you out of it)
 
+Increase fly overworld animation framerate
+
 Typing guy in vermillion city.
 
 White flashing on changing map fix from shinpokered
