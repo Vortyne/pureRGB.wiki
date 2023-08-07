@@ -8,8 +8,6 @@ tweak koffing SW back sprite
 
 tweak tauros SW back sprite
 
-Function that will prevent deleting HMs depending on where you are if it will softlock you (very sophisticated check which checks your bag for items that can get you out of it)
-
 Increase fly overworld animation framerate
 
 Allow autoskip of "trying to learn move but already has 4 moves" step
