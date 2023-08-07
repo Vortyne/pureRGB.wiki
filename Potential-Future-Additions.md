@@ -10,10 +10,6 @@ tweak tauros SW back sprite
 
 Increase fly overworld animation framerate
 
-Allow autoskip of "trying to learn move but already has 4 moves" step
-
-Don't show "abandon learning?" question part of learning move when not in battle
-
 Typing guy in vermillion city.
 
 White flashing on changing map fix from shinpokered
