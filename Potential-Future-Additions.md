@@ -10,7 +10,7 @@ tweak tauros SW back sprite
 
 Increase fly overworld animation framerate
 
-Typing guy in vermillion city.
+Typing guy in pokemon league (after first guard through doorway)
 
 White flashing on changing map fix from shinpokered
 
