@@ -16,6 +16,20 @@ White flashing on changing map fix from shinpokered
 
 Trainers come to challenge you (the champ) in post game, have to enter your own new room in the pokemon league
 
+game asks to change pokemon when only 1 left and all others fainted on shift?
+
+make play time hours able to go above 255?
+
+beta "healing" theme when resting at mom's house in pallet town
+
+special / physical / status marker in movedex?
+
+fix gus g fadeout jank
+
+withdraw raises def + heals 1/3 health, growth raises special + heals 1/3 health
+
+## Side Features (Probably will come along with other big changes in some way)
+
 eric and sara not pointless NPCs
 
 safari zone hq is useless - make something to make it less useless? 
@@ -25,18 +39,6 @@ pointless trainer tips in safari zone north
 Grandma outside of gym 4 after beating erika?
 
 Add in cut beta content: Ribbon/Bow
-
-game asks to change pokemon when only 1 left and all others fainted on shift?
-
-make play time hours able to go above 255
-
-beta "healing" theme when resting at mom's house in pallet town
-
-special / physical / status marker in movedex?
-
-fix gus g fadeout jank
-
-withdraw raises def + heals 1/3 health, growth raises special + heals 1/3 health
 
 ## Later version planned possible features
 
