@@ -4,8 +4,6 @@ reduce barrage spread
 
 fix bills garden screenshot
 
-using surf to get off surf onto land when facing right is bugged
-
 Deposit menu exits when you exit the "deposit" dialog or finish depositing a pokemon
 
 Withdraw menu exits when you exit the "withdraw" dialog or finish withdrawing a pokemon
