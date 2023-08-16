@@ -96,9 +96,9 @@ Cerulean City (2)
 
 Vermilion City (2)
 
-Celadon City (many)
+Celadon City (13)
 
-Saffron City (many, mostly office buildings though)
+Saffron City (16 accessible, 9 inaccessible)
 
 ## Known issues
 
