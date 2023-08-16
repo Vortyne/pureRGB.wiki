@@ -16,6 +16,8 @@ Deposit menu exits when you exit the "deposit" dialog or finish depositing a pok
 
 Withdraw menu exits when you exit the "withdraw" dialog or finish withdrawing a pokemon
 
+Random shinpokered bugfixes / enhancements
+
 White flashing on changing map fix from shinpokered
 
 Trainers come to challenge you (the champ) in post game, have to enter your own new room in the pokemon league
