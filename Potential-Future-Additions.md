@@ -4,10 +4,6 @@ reduce barrage spread
 
 fix bills garden screenshot
 
-tweak koffing SW back sprite
-
-tweak tauros SW back sprite
-
 Increase fly overworld animation framerate
 
 Elevator can go to the same floor and doesn't tell you you're there already
@@ -19,6 +15,12 @@ Withdraw menu exits when you exit the "withdraw" dialog or finish withdrawing a 
 Random shinpokered bugfixes / enhancements
 
 White flashing on changing map fix from shinpokered
+
+tweak koffing SW back sprite
+
+tweak tauros SW back sprite
+
+tweak mew SW back sprite
 
 Trainers come to challenge you (the champ) in post game, have to enter your own new room in the pokemon league
 
