@@ -10,7 +10,11 @@ tweak tauros SW back sprite
 
 Increase fly overworld animation framerate
 
-Typing guy in pokemon league (after first guard through doorway)
+Elevator can go to the same floor and doesn't tell you you're there already
+
+Deposit menu exits when you exit the "deposit" dialog or finish depositing a pokemon
+
+Withdraw menu exits when you exit the "withdraw" dialog or finish withdrawing a pokemon
 
 White flashing on changing map fix from shinpokered
 
