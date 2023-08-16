@@ -4,8 +4,6 @@ reduce barrage spread
 
 fix bills garden screenshot
 
-Increase fly overworld animation framerate
-
 Elevator can go to the same floor and doesn't tell you you're there already
 
 Deposit menu exits when you exit the "deposit" dialog or finish depositing a pokemon
