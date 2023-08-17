@@ -66,6 +66,8 @@ Sound test?
 
 Ability to spruce up pallet town/your house/champ room? "Beautification project" or something, unlocked in vermilion, talking to specific people lets you add stuff to pallet town?
 
+60fps fading? probably only possible on GBC
+
 ### Audio stuff
 
 "Get on bike" tiny sound effect - but only when bike song is disabled
