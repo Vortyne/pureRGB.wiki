@@ -4,10 +4,6 @@ reduce barrage spread
 
 fix bills garden screenshot
 
-Deposit menu exits when you exit the "deposit" dialog or finish depositing a pokemon
-
-Withdraw menu exits when you exit the "withdraw" dialog or finish withdrawing a pokemon
-
 Random shinpokered bugfixes / enhancements
 
 White flashing on changing map fix from shinpokered
