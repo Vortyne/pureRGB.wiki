@@ -4,8 +4,6 @@ reduce barrage spread
 
 fix bills garden screenshot
 
-Random shinpokered bugfixes / enhancements
-
 tweak koffing SW back sprite
 
 tweak tauros SW back sprite
