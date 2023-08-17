@@ -6,8 +6,6 @@ fix bills garden screenshot
 
 Random shinpokered bugfixes / enhancements
 
-White flashing on changing map fix from shinpokered
-
 tweak koffing SW back sprite
 
 tweak tauros SW back sprite
