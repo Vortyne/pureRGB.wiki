@@ -4,12 +4,6 @@ reduce barrage spread
 
 fix bills garden screenshot
 
-tweak koffing SW back sprite
-
-tweak tauros SW back sprite
-
-tweak mew SW back sprite
-
 Trainers come to challenge you (the champ) in post game, have to enter your own new room in the pokemon league
 
 game asks to change pokemon when only 1 left and all others fainted on shift?
