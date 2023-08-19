@@ -32,6 +32,8 @@ Add in cut beta content: Ribbon/Bow
 
 ## Later version planned possible features
 
+Tweak scyther back sprite (scythe visible somehow)
+
 Moltres dungeon (unfinished content from the beta code, allows moltres to be obtained earlier, like when articuno/zapdos can be obtained, maybe placed in route 21?)
 - beta hermit sprite?
 - beta "mysterious masked character" sprite?
