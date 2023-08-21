@@ -6,6 +6,8 @@ fix bills garden screenshot
 
 Trainers come to challenge you (the champ) in post game, have to enter your own new room in the pokemon league
 
+In Champion battle room you can choose unique songs to play during the battle
+
 game asks to change pokemon when only 1 left and all others fainted on shift?
 
 make play time hours able to go above 255?
@@ -31,6 +33,8 @@ pointless trainer tips in safari zone north
 Grandma outside of gym 4 after beating erika?
 
 Add in cut beta content: Ribbon/Bow
+
+"Get on bike" tiny sound effect - but only when bike song is disabled
 
 ## Later version planned possible features
 
@@ -66,8 +70,6 @@ Ability to spruce up pallet town/your house/champ room? "Beautification project"
 
 ### Audio stuff
 
-"Get on bike" tiny sound effect - but only when bike song is disabled
-
 Improve/Lengthen Safari Zone Music
 
 Add new seafoam islands music?
@@ -75,8 +77,6 @@ Add new seafoam islands music?
 Finish beta diglett's cave music
 
 Panning sound effects to left / right based on attack animations during battle
-
-In Champion battle room you can choose unique songs to play during the battle?
 
 ## Notes
 
