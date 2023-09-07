@@ -22,6 +22,8 @@ withdraw raises def + heals 1/3 health, growth raises special + heals 1/3 health
 
 bug in pokedex: going left or right after reaching 3rd page goes to the wrong pokemon
 
+NPC that buffs onix's stats so it's less useless but not impossible to beat on brock
+
 ## Side Features (Probably will come along with other big changes in some way)
 
 eric and sara not pointless NPCs
