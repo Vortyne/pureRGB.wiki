@@ -95,13 +95,21 @@ Saffron City (16 accessible, 9 inaccessible)
 Routes with not much in them of interest:
 
 Route 6
+
 Route 8 sort of
+
 Route 9
+
 Lower part of Route 10
+
 Route 13 sort of
+
 Route 14
+
 Route 15
+
 Route 18 sort of
+
 Route 19
 
 ## Known issues
