@@ -22,6 +22,8 @@ bug in pokedex: going left or right after reaching 3rd page goes to the wrong po
 
 NPC that buffs onix's stats so it's less useless but not impossible to beat on brock
 
+60fps fading? probably only possible on GBC
+
 ## Side Features (Probably will come along with other big changes in some way)
 
 eric and sara not pointless NPCs
@@ -65,8 +67,6 @@ Sound test?
 - "paige"
 
 Ability to spruce up pallet town/your house/champ room? "Beautification project" or something, unlocked in vermilion, talking to specific people lets you add stuff to pallet town?
-
-60fps fading? probably only possible on GBC
 
 ### Audio stuff
 
