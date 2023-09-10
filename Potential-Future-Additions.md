@@ -6,8 +6,6 @@ fix bills garden screenshot
 
 Trainers come to challenge you (the champ) in post game, have to enter your own new room in the pokemon league
 
-In Champion battle room you can choose unique songs to play during the battle
-
 game asks to change pokemon when only 1 left and all others fainted on shift?
 
 make play time hours able to go above 255?
