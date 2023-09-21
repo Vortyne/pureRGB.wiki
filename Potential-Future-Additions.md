@@ -42,8 +42,6 @@ Add in cut beta content: Ribbon/Bow
 
 ## Later version planned possible features
 
-Ghost type is a "dynamic" type, physical if your attack stat is higher, special if special stat is higher
-
 Dream eater does half damage if opponent is not asleep and doesn't heal the user?
 
 Tweak scyther back sprite (scythe visible somehow)
