@@ -24,6 +24,8 @@ NPC that buffs onix's stats so it's less useless but not impossible to beat on b
 
 60fps fading? probably only possible on GBC
 
+Ghost type = dynamic type (special if your special is higher, physical if your physical is higher)
+
 ## Side Features (Probably will come along with other big changes in some way)
 
 eric and sara not pointless NPCs
