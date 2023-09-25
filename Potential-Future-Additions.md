@@ -26,6 +26,8 @@ NPC that buffs onix's stats so it's less useless but not impossible to beat on b
 
 Ghost type = dynamic type (special if your special is higher, physical if your physical is higher)
 
+Battle victory guide on female trainers if OG+ music mode selected
+
 ## Side Features (Probably will come along with other big changes in some way)
 
 eric and sara not pointless NPCs
