@@ -44,6 +44,8 @@ Add in cut beta content: Ribbon/Bow
 
 ## Later version planned possible features
 
+"How do you respond" choices in Champ Arena
+
 Dream eater does half damage if opponent is not asleep and doesn't heal the user?
 
 Tweak scyther back sprite (scythe visible somehow)
