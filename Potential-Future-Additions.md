@@ -6,8 +6,6 @@ fix bills garden screenshot
 
 game asks to change pokemon when only 1 left and all others fainted on shift?
 
-make play time hours able to go above 255?
-
 beta "healing" theme when resting at mom's house in pallet town
 
 special / physical / status marker in movedex?
@@ -53,6 +51,8 @@ Moltres dungeon (unfinished content from the beta code, allows moltres to be obt
 - beta "mysterious masked character" sprite?
 
 CloseTextDisplayNoSpriteUpdate unintentionally was used
+
+make play time hours able to go above 255?
 
 Additional game corner games other than slots (ones that are actually fun)
 
