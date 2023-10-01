@@ -4,6 +4,10 @@ reduce barrage spread
 
 fix bills garden screenshot
 
+NPC that buffs onix's stats so it's less useless but not impossible to beat on brock
+
+Battle victory guide on female trainers if OG+ music mode selected
+
 game asks to change pokemon when only 1 left and all others fainted on shift?
 
 beta "healing" theme when resting at mom's house in pallet town
@@ -16,13 +20,9 @@ withdraw raises def + heals 1/3 health, growth raises special + heals 1/3 health
 
 bug in pokedex: going left or right after reaching 3rd page goes to the wrong pokemon
 
-NPC that buffs onix's stats so it's less useless but not impossible to beat on brock
-
 60fps fading? probably only possible on GBC
 
 Ghost type = dynamic type (special if your special is higher, physical if your physical is higher)
-
-Battle victory guide on female trainers if OG+ music mode selected
 
 ## Side Features (Probably will come along with other big changes in some way)
 
