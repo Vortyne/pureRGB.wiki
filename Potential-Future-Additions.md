@@ -4,7 +4,7 @@ reduce barrage spread
 
 fix bills garden screenshot
 
-NPC that buffs onix's stats so it's less useless but not impossible to beat on brock
+NPC that buffs onix's stats so it's less useless but not impossible to beat on brock (Route 8)
 
 Battle victory guide on female trainers if OG+ music mode selected
 
