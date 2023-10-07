@@ -74,6 +74,8 @@ Sound test?
 
 Ability to spruce up pallet town/your house/champ room? "Beautification project" or something, unlocked in vermilion, talking to specific people lets you add stuff to pallet town?
 
+WARP - ghost type move - HM alternative to FLY?
+
 ### Audio stuff
 
 Improve/Lengthen Safari Zone Music
