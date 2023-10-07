@@ -24,6 +24,8 @@ bug in pokedex: going left or right after reaching 3rd page goes to the wrong po
 
 Ghost type = dynamic type (special if your special is higher, physical if your physical is higher)
 
+After getting fly, DIG can be used to travel between towns too
+
 ## Side Features (Probably will come along with other big changes in some way)
 
 eric and sara not pointless NPCs
