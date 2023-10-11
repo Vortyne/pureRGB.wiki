@@ -28,6 +28,8 @@ After getting fly, DIG can be used to travel between towns too
 
 when withdrawing pokemon from 5 -> 6 it tells you "cant withdraw more" instead of just leaving
 
+unused porygon text
+
 ## Side Features (Probably will come along with other big changes in some way)
 
 eric and sara not pointless NPCs
