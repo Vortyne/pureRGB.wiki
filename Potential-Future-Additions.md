@@ -16,6 +16,8 @@ fix gus g fadeout jank
 
 withdraw raises def + heals 1/3 health, growth raises special + heals 1/3 health
 
+either weezing or muk get growth instead of recover
+
 bug in pokedex: going left or right after reaching 3rd page goes to the wrong pokemon
 
 60fps fading? probably only possible on GBC
