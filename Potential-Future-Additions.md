@@ -4,8 +4,6 @@ reduce barrage spread
 
 fix bills garden screenshot
 
-NPC that buffs onix's stats so it's less useless but not impossible to beat on brock (Route 8)
-
 Battle victory guide on female trainers if OG+ music mode selected
 
 game asks to change pokemon when only 1 left and all others fainted on shift?
@@ -25,6 +23,8 @@ bug in pokedex: going left or right after reaching 3rd page goes to the wrong po
 Ghost type = dynamic type (special if your special is higher, physical if your physical is higher)
 
 After getting fly, DIG can be used to travel between towns too
+
+when withdrawing pokemon from 5 -> 6 it tells you "cant withdraw more" instead of just leaving
 
 ## Side Features (Probably will come along with other big changes in some way)
 
