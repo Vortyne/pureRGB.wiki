@@ -48,6 +48,8 @@ Add in cut beta content: Ribbon/Bow
 
 Dream eater does half damage if opponent is not asleep and doesn't heal the user?
 
+Item that gives EXP to all pokemon, received when you catch all the pokemon? Finish movedex?
+
 Tweak scyther back sprite (scythe visible somehow)
 
 Moltres dungeon (unfinished content from the beta code, allows moltres to be obtained earlier, like when articuno/zapdos can be obtained, maybe placed in route 21?)
