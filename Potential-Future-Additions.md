@@ -4,8 +4,6 @@ reduce barrage spread
 
 fix bills garden screenshot
 
-fix gus g fadeout jank
-
 withdraw raises def + heals 1/3 health, growth raises special + heals 1/3 health
 
 either weezing or muk get growth instead of recover
