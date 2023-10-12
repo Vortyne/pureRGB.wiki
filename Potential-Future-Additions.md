@@ -4,8 +4,6 @@ reduce barrage spread
 
 fix bills garden screenshot
 
-beta "healing" theme when resting at mom's house in pallet town
-
 special / physical / status marker in movedex?
 
 fix gus g fadeout jank
