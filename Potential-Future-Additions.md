@@ -4,8 +4,6 @@ reduce barrage spread
 
 fix bills garden screenshot
 
-Battle victory guide on female trainers if OG+ music mode selected
-
 game asks to change pokemon when only 1 left and all others fainted on shift?
 
 beta "healing" theme when resting at mom's house in pallet town
