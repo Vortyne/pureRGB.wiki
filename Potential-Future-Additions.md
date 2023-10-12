@@ -4,8 +4,6 @@ reduce barrage spread
 
 fix bills garden screenshot
 
-bug in pokedex: going left or right after reaching 3rd page goes to the wrong pokemon
-
 fix gus g fadeout jank
 
 withdraw raises def + heals 1/3 health, growth raises special + heals 1/3 health
