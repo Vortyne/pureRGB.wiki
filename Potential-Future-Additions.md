@@ -4,6 +4,8 @@ reduce barrage spread
 
 fix bills garden screenshot
 
+increase nidorino / nidorina ear size in spaceworld back sprites
+
 After getting fly, DIG can be used to travel between towns too
 
 when withdrawing pokemon from 5 -> 6 it tells you "cant withdraw more" instead of just leaving
