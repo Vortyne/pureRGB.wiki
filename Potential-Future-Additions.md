@@ -4,8 +4,6 @@ reduce barrage spread
 
 fix bills garden screenshot
 
-60fps fading? probably only possible on GBC
-
 After getting fly, DIG can be used to travel between towns too
 
 when withdrawing pokemon from 5 -> 6 it tells you "cant withdraw more" instead of just leaving
