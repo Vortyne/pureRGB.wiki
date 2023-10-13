@@ -4,8 +4,6 @@ reduce barrage spread
 
 fix bills garden screenshot
 
-Ghost type = dynamic type (special if your special is higher, physical if your physical is higher)
-
 60fps fading? probably only possible on GBC
 
 After getting fly, DIG can be used to travel between towns too
@@ -19,8 +17,6 @@ unused porygon text
 eric and sara not pointless NPCs
 
 safari zone hq is useless - make something to make it less useless? 
-
-pointless trainer tips in safari zone north
 
 Grandma outside of gym 4 after beating erika?
 
