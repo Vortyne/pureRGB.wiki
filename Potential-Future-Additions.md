@@ -4,10 +4,6 @@ reduce barrage spread
 
 fix bills garden screenshot
 
-withdraw raises def + heals 1/3 health, growth raises special + heals 1/3 health
-
-either weezing or muk get growth instead of recover
-
 Ghost type = dynamic type (special if your special is higher, physical if your physical is higher)
 
 60fps fading? probably only possible on GBC
