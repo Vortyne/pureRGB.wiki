@@ -44,6 +44,8 @@ Additional game corner games other than slots (ones that are actually fun)
 
 Option: encounter rate increase
 
+Option: opponents have PP
+
 Learnsets in pokedex?
 
 Sound test?
