@@ -10,6 +10,8 @@ when withdrawing pokemon from 5 -> 6 it tells you "cant withdraw more" instead o
 
 unused porygon text
 
+Option: opponents have PP
+
 ## Side Features (Probably will come along with other big changes in some way)
 
 eric and sara not pointless NPCs
@@ -43,8 +45,6 @@ make play time hours able to go above 255?
 Additional game corner games other than slots (ones that are actually fun)
 
 Option: encounter rate increase
-
-Option: opponents have PP
 
 Learnsets in pokedex?
 
