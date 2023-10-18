@@ -1,7 +1,5 @@
 ## Next Version
 
-fix bills garden screenshot
-
 Option: opponents have PP
 
 ## Side Features (Probably will come along with other big changes in some way)
