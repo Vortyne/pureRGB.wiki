@@ -4,8 +4,6 @@ reduce barrage spread
 
 fix bills garden screenshot
 
-unused porygon text
-
 Option: opponents have PP
 
 ## Side Features (Probably will come along with other big changes in some way)
