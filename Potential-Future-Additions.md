@@ -4,8 +4,6 @@ reduce barrage spread
 
 fix bills garden screenshot
 
-when withdrawing pokemon from 5 -> 6 it tells you "cant withdraw more" instead of just leaving
-
 unused porygon text
 
 Option: opponents have PP
