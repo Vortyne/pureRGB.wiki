@@ -1,7 +1,5 @@
 ## Next Version
 
-reduce barrage spread
-
 fix bills garden screenshot
 
 Option: opponents have PP
