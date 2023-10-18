@@ -24,6 +24,8 @@ Add in cut beta content: Ribbon/Bow
 
 ## Later version planned possible features
 
+"View Pkmn" option in PC
+
 "How do you respond" choices in Champ Arena
 
 Dream eater does half damage if opponent is not asleep and doesn't heal the user?
