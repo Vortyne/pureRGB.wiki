@@ -16,6 +16,12 @@ Add in cut beta content: Ribbon/Bow
 
 "View Pkmn" option in PC
 
+Reward for completing pokedex
+
+Reward for completing movedex
+
+Reward for completing champ arena
+
 "How do you respond" choices in Champ Arena
 
 Dream eater does half damage if opponent is not asleep and doesn't heal the user?
