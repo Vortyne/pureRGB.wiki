@@ -2,6 +2,8 @@
 
 "Get on bike" tiny sound effect - but only when bike song is disabled
 
+Weird visual bug when scrolling trainers in champ arena battles
+
 ## Side Features (Probably will come along with other big changes in some way)
 
 eric and sara not pointless NPCs
