@@ -1,6 +1,6 @@
 ## Next Version
 
-Option: opponents have PP
+"Get on bike" tiny sound effect - but only when bike song is disabled
 
 ## Side Features (Probably will come along with other big changes in some way)
 
@@ -11,8 +11,6 @@ safari zone hq is useless - make something to make it less useless?
 Grandma outside of gym 4 after beating erika?
 
 Add in cut beta content: Ribbon/Bow
-
-"Get on bike" tiny sound effect - but only when bike song is disabled
 
 ## Later version planned possible features
 
