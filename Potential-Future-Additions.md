@@ -2,8 +2,6 @@
 
 "Get on bike" tiny sound effect - but only when bike song is disabled
 
-Weird visual bug when scrolling trainers in champ arena battles
-
 ## Side Features (Probably will come along with other big changes in some way)
 
 eric and sara not pointless NPCs
@@ -107,3 +105,5 @@ Route 19
 ## Known issues
 
 When loading a save, if you load a save into a map that has togglable overworld sprites togglable with the ICONS option in the options, if you change this option, the game won't reload them dynamically until you load another map first. In other situations they will be reloaded properly.
+
+Weird visual bug when scrolling trainers in champ arena battles
