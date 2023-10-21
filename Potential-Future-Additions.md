@@ -4,8 +4,6 @@
 
 Weird visual bug when scrolling trainers in champ arena battles
 
-Pokeflute in battle when drums playing
-
 ## Side Features (Probably will come along with other big changes in some way)
 
 eric and sara not pointless NPCs
