@@ -1,6 +1,6 @@
 ## Next Version
 
-"Get on bike" tiny sound effect - but only when bike song is disabled
+soon
 
 ## Side Features (Probably will come along with other big changes in some way)
 
