@@ -78,7 +78,7 @@ Cerulean City (2)
 
 Vermilion City (2)
 
-Celadon City (13)
+Celadon City (12)
 
 Saffron City (16 accessible, 9 inaccessible)
 
