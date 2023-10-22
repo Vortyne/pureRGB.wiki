@@ -1,19 +1,5 @@
 ## Next Version
 
-soon
-
-## Side Features (Probably will come along with other big changes in some way)
-
-eric and sara not pointless NPCs
-
-safari zone hq is useless - make something to make it less useless? 
-
-Grandma outside of gym 4 after beating erika?
-
-Add in cut beta content: Ribbon/Bow
-
-## Later version planned possible features
-
 "View Pkmn" option in PC
 
 Reward for completing pokedex
@@ -33,6 +19,18 @@ Tweak scyther back sprite (scythe visible somehow)
 Moltres dungeon (unfinished content from the beta code, allows moltres to be obtained earlier, like when articuno/zapdos can be obtained, maybe placed in route 21?)
 - beta hermit sprite?
 - beta "mysterious masked character" sprite?
+
+## Side Features (Probably will come along with other big changes in some way)
+
+eric and sara not pointless NPCs
+
+safari zone hq is useless - make something to make it less useless? 
+
+Grandma outside of gym 4 after beating erika?
+
+Add in cut beta content: Ribbon/Bow
+
+## Later version planned possible features
 
 CloseTextDisplayNoSpriteUpdate unintentionally was used
 
