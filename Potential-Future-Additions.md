@@ -86,8 +86,6 @@ Routes with not much in them of interest:
 
 Route 6
 
-Route 8 sort of
-
 Route 9
 
 Lower part of Route 10
