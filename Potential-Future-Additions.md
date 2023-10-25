@@ -20,6 +20,8 @@ Moltres dungeon (unfinished content from the beta code, allows moltres to be obt
 - beta hermit sprite?
 - beta "mysterious masked character" sprite?
 
+Fix arrow tile animations
+
 ## Side Features (Probably will come along with other big changes in some way)
 
 eric and sara not pointless NPCs
