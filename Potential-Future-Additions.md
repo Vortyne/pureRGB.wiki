@@ -64,7 +64,7 @@ WARP - ghost type move - HM alternative to FLY?
 
 Improve/Lengthen Safari Zone Music
 
-Add new seafoam islands music?
+Add new seafoam islands music? -> incorporates pinball seel theme "ocean wave drum sounds"
 
 Finish beta diglett's cave music
 
