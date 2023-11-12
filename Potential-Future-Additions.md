@@ -10,8 +10,6 @@ papers in warden's house needs text
 poster in cinnabar lab needs text
 garbage can in vermilion gym and bookcase text
 
-mr fuji reacts to capturing marowak
-
 can't dig on water
 can't dig on docks
 test escape rope/dig on water
@@ -37,6 +35,8 @@ fade routine messes up curse gengar animation
 ## Next Version
 
 "View Pkmn" option in PC
+
+Defeating giovanni in viridian gym results in a scene with ghost marowak if you have it with you - can go to catacombs to say goodbye to ghost marowak after.
 
 Reward for completing pokedex
 
