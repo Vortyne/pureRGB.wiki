@@ -1,3 +1,41 @@
+## Minor changes
+
+toolboxes in bike shop need text
+basket bike in bike shop needs text
+food in fishing guru's house needs text
+garbage bin in badge house needs text
+Other TVs in celadon mart needs text
+garbage can in fishing guru fuschia house needs text
+papers in warden's house needs text
+poster in cinnabar lab needs text
+garbage can in vermilion gym and bookcase text
+
+"door open" sound not happening on defeating elite four member and opening door
+
+mr fuji reacts to capturing marowak
+
+can't dig on water
+can't dig on docks
+test escape rope/dig on water
+
+prevent rage/submission from saying "nothing happened" when stat maxed or at 999
+
+AI doesn't use teleport at full health
+AI dangerousness checker compares speeds
+AI will prefer super effective moves more if they get STAB
+AI won't use mirror move if it will use dream eater and opponent is not asleep
+
+"blinding flash lights the area" animation
+
+rage animation needs "anger" mark
+bone animations need...a bone
+
+"conversion" converts to a type the opponent is weak to and uses a move
+
+messed up fade in when finishing onix subquest crap
+mewtwo transform fade messed up
+fade routine messes up curse gengar animation
+
 ## Next Version
 
 "View Pkmn" option in PC
