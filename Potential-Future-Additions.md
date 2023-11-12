@@ -10,8 +10,6 @@ papers in warden's house needs text
 poster in cinnabar lab needs text
 garbage can in vermilion gym and bookcase text
 
-"door open" sound not happening on defeating elite four member and opening door
-
 mr fuji reacts to capturing marowak
 
 can't dig on water
