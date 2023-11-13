@@ -12,8 +12,6 @@ garbage can in vermilion gym and bookcase text
 
 prevent rage/submission from saying "nothing happened" when stat maxed or at 999
 
-"blinding flash lights the area" animation
-
 messed up fade in when finishing onix subquest crap
 mewtwo transform fade messed up
 fade routine messes up curse gengar animation
