@@ -30,6 +30,8 @@ fade routine messes up curse gengar animation
 
 ## Next Version
 
+Strengthen explosion + selfdestruct but make them always apply recoil even if move misses
+
 "View Pkmn" option in PC
 
 Defeating giovanni in viridian gym results in a scene with ghost marowak if you have it with you - can go to catacombs to say goodbye to ghost marowak after.
