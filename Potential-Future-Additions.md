@@ -14,11 +14,6 @@ prevent rage/submission from saying "nothing happened" when stat maxed or at 999
 
 "blinding flash lights the area" animation
 
-rage animation needs "anger" mark
-bone animations need...a bone
-
-"conversion" converts to a type the opponent is weak to and uses a move
-
 messed up fade in when finishing onix subquest crap
 mewtwo transform fade messed up
 fade routine messes up curse gengar animation
@@ -26,6 +21,11 @@ fade routine messes up curse gengar animation
 ## Next Version
 
 Strengthen explosion + selfdestruct but make them always apply recoil even if move misses
+
+"conversion" converts to a type the opponent is weak to and uses a move
+
+rage animation needs "anger" mark
+bone animations need...a bone
 
 "View Pkmn" option in PC
 
