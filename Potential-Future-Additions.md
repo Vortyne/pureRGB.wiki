@@ -10,10 +10,6 @@ papers in warden's house needs text
 poster in cinnabar lab needs text
 garbage can in vermilion gym and bookcase text
 
-can't dig on water
-can't dig on docks
-test escape rope/dig on water
-
 prevent rage/submission from saying "nothing happened" when stat maxed or at 999
 
 AI doesn't use teleport at full health
