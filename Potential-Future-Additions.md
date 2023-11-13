@@ -12,11 +12,6 @@ garbage can in vermilion gym and bookcase text
 
 prevent rage/submission from saying "nothing happened" when stat maxed or at 999
 
-AI doesn't use teleport at full health
-AI dangerousness checker compares speeds
-AI will prefer super effective moves more if they get STAB
-AI won't use mirror move if it will use dream eater and opponent is not asleep
-
 "blinding flash lights the area" animation
 
 rage animation needs "anger" mark
