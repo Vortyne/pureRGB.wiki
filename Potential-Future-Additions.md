@@ -47,6 +47,8 @@ Moltres dungeon (unfinished content from the beta code, allows moltres to be obt
 - beta hermit sprite?
 - beta "mysterious masked character" sprite?
 
+After helping the captain on SS Anne your SS ticket is removed and he says he'll tell the crew to always let you aboard for your good deed.
+
 ## Side Features (Probably will come along with other big changes in some way)
 
 eric and sara not pointless NPCs
