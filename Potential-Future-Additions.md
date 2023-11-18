@@ -10,8 +10,6 @@ papers in warden's house needs text
 poster in cinnabar lab needs text
 garbage can in vermilion gym and bookcase text
 
-prevent rage/submission from saying "nothing happened" when stat maxed or at 999
-
 messed up fade in when finishing onix subquest crap
 mewtwo transform fade messed up
 fade routine messes up curse gengar animation
