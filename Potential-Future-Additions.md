@@ -1,7 +1,5 @@
 ## Minor changes
 
-toolboxes in bike shop need text
-basket bike in bike shop needs text
 food in fishing guru's house needs text
 garbage bin in badge house needs text
 Other TVs in celadon mart needs text
