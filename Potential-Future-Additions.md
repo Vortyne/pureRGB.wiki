@@ -1,8 +1,6 @@
 ## Minor changes
 
-poster in cinnabar lab needs text
-garbage can in vermilion gym and bookcase text
-posted and documents in fuchsia gathering house
+poster and documents in fuchsia gathering house
 
 ## Next Version
 
