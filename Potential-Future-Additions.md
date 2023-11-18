@@ -1,7 +1,5 @@
 ## Minor changes
 
-garbage can in fishing guru fuschia house needs text
-papers in warden's house needs text
 poster in cinnabar lab needs text
 garbage can in vermilion gym and bookcase text
 
