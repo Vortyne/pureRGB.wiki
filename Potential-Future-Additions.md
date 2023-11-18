@@ -10,10 +10,6 @@ papers in warden's house needs text
 poster in cinnabar lab needs text
 garbage can in vermilion gym and bookcase text
 
-messed up fade in when finishing onix subquest crap
-mewtwo transform fade messed up
-fade routine messes up curse gengar animation
-
 ## Next Version
 
 Strengthen explosion + selfdestruct but make them always apply recoil even if move misses
@@ -22,6 +18,10 @@ Strengthen explosion + selfdestruct but make them always apply recoil even if mo
 
 rage animation needs "anger" mark
 bone animations need...a bone
+
+messed up fade in when finishing onix subquest crap
+mewtwo transform fade messed up
+fade routine messes up curse gengar animation
 
 "View Pkmn" option in PC
 
