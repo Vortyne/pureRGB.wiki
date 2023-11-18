@@ -1,7 +1,5 @@
 ## Minor changes
 
-garbage bin in badge house needs text
-Other TVs in celadon mart needs text
 garbage can in fishing guru fuschia house needs text
 papers in warden's house needs text
 poster in cinnabar lab needs text
