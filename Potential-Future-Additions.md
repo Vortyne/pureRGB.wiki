@@ -1,7 +1,3 @@
-## Minor changes
-
-poster and documents in fuchsia gathering house
-
 ## Next Version
 
 Strengthen explosion + selfdestruct but make them always apply recoil even if move misses
