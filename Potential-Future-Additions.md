@@ -7,6 +7,8 @@ Strengthen explosion + selfdestruct but make them always apply recoil even if mo
 rage animation needs "anger" mark
 bone animations need...a bone
 
+bone club needs to be slightly more useful possibly
+
 messed up fade in when finishing onix subquest crap
 mewtwo transform fade messed up
 fade routine messes up curse gengar animation
