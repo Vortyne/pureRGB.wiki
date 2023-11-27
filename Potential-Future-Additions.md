@@ -39,6 +39,8 @@ Moltres dungeon (unfinished content from the beta code, allows moltres to be obt
 - beta hermit sprite?
 - beta "mysterious masked character" sprite?
 
+NPC that can buff farfetch'd?
+
 ## Side Features (Probably will come along with other big changes in some way)
 
 eric and sara not pointless NPCs
