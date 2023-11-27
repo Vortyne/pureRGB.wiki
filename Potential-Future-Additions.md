@@ -2,7 +2,7 @@
 
 Change route 23 to have more varied pokemon but have better exp yield on all of them instead of just chanseys (hardcoded)
 
-Strengthen explosion + selfdestruct but make them always apply recoil even if move misses
+Strengthen explosion + selfdestruct but make them always apply recoil even if move misses? Make it do 250 bp at low health?
 
 "conversion" converts to a type the opponent is weak to and uses a move
 
