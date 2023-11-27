@@ -1,5 +1,7 @@
 ## Next Version
 
+After helping the captain on SS Anne your SS ticket is removed and he says he'll tell the crew to always let you aboard for your good deed.
+
 Change route 23 to have more varied pokemon but have better exp yield on all of them instead of just chanseys (hardcoded)
 
 Strengthen explosion + selfdestruct but make them always apply recoil even if move misses? Make it do 250 bp at low health?
@@ -36,8 +38,6 @@ Tweak scyther back sprite (scythe visible somehow)
 Moltres dungeon (unfinished content from the beta code, allows moltres to be obtained earlier, like when articuno/zapdos can be obtained, maybe placed in route 21?)
 - beta hermit sprite?
 - beta "mysterious masked character" sprite?
-
-After helping the captain on SS Anne your SS ticket is removed and he says he'll tell the crew to always let you aboard for your good deed.
 
 ## Side Features (Probably will come along with other big changes in some way)
 
