@@ -79,6 +79,8 @@ Ability to spruce up pallet town/your house/champ room? "Beautification project"
 
 WARP - ghost type move - HM alternative to FLY?
 
+Level 100 trainer at very end.
+
 ### Audio stuff
 
 Improve/Lengthen Safari Zone Music
