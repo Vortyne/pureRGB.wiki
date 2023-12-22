@@ -1,5 +1,7 @@
 ## Next Version
 
+Itemfinder can detect hidden coins in game corner
+
 After helping the captain on SS Anne your SS ticket is removed and he says he'll tell the crew to always let you aboard for your good deed.
 
 Change route 23 to have more varied pokemon but have better exp yield on all of them instead of just chanseys (hardcoded)
