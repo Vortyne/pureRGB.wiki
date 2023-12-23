@@ -1,5 +1,7 @@
 ## Next Version
 
+Cerulean rocket reappearing???
+
 Itemfinder can detect hidden coins in game corner
 
 Sort movedex alphabetically?
