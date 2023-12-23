@@ -2,6 +2,8 @@
 
 Cerulean rocket reappearing???
 
+Rare screwed up sprites in battle glitch
+
 Itemfinder can detect hidden coins in game corner
 
 Sort movedex alphabetically?
