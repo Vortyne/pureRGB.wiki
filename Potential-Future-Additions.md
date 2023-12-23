@@ -1,5 +1,7 @@
 ## Next Version
 
+Using swift on pokemon that resists it trainer AI
+
 Itemfinder can detect hidden coins in game corner
 
 Sort movedex alphabetically?
