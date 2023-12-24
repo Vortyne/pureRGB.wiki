@@ -1,5 +1,7 @@
 ## Next Version
 
+NPC that can buff dragonair to have similar stats to dragonite (special stat swapped with attack stat, lower attack stat) -> npc and player train at bottom floor of seafoam
+
 Using swift on pokemon that resists it trainer AI
 
 Itemfinder can detect hidden coins in game corner
@@ -12,7 +14,7 @@ Change route 23 to have more varied pokemon but have better exp yield on all of 
 
 Strengthen explosion + selfdestruct but make them always apply recoil even if move misses? Make it do 250 bp at low health?
 
-"conversion" converts to a type the opponent is weak to and uses a move
+"conversion" has 5 PP, when activated 2 modes can be chosen (offense or defense), defense boosts special by 2 stages, offense uses an attack that is always super effective against the opponent (chosen from lookup table)
 
 rage animation needs "anger" mark
 bone animations need...a bone
