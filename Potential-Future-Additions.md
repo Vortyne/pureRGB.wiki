@@ -51,6 +51,8 @@ Moltres dungeon (unfinished content from the beta code, allows moltres to be obt
 
 NPC that can buff farfetch'd?
 
+Event that can make magneton immune to ground (magnets were powered up!)
+
 ## Side Features (Probably will come along with other big changes in some way)
 
 eric and sara not pointless NPCs
