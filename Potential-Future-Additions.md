@@ -53,6 +53,8 @@ NPC that can buff farfetch'd?
 
 Event that can make magneton immune to ground (magnets were powered up!)
 
+Event that can make weezing immune to ground (weezing was filled with super light gases!)
+
 ## Side Features (Probably will come along with other big changes in some way)
 
 eric and sara not pointless NPCs
