@@ -2,7 +2,7 @@
 
 Raise bonemerang speed lower chance
 
-NPC that can buff dragonair to have similar stats to dragonite (special stat swapped with attack stat, lower attack stat) -> npc and player train at bottom floor of seafoam
+NPC that can buff dragonair to have similar stats to dragonite (special stat swapped with attack stat, lower attack stat) -> npc and player train at bottom floor of seafoam (+eric and sara not pointless NPCs)
 
 Using swift on pokemon that resists it trainer AI
 
@@ -57,8 +57,6 @@ Event that can make magneton immune to ground (magnets were powered up!)
 Event that can make weezing immune to ground (weezing was filled with super light gases!)
 
 ## Side Features (Probably will come along with other big changes in some way)
-
-eric and sara not pointless NPCs
 
 safari zone hq is useless - make something to make it less useless? 
 
