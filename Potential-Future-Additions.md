@@ -56,6 +56,8 @@ Power plant extra stuff:
 Event that can make magneton immune to ground (magnets were powered up!)
 Event that can make weezing immune to ground (weezing was filled with super light gases!)
 
+Sort movedex alphabetically
+
 ## Side Features (Probably will come along with other big changes in some way)
 
 safari zone hq is useless - make something to make it less useless? 
