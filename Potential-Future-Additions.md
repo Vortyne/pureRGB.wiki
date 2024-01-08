@@ -2,6 +2,8 @@
 
 Poison sting -> 2x or 3x power when used by beedrill
 
+Defense Curl protects against super effective attacks
+
 Improve doubleslap
 
 Pay day spread increase?
