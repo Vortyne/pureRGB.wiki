@@ -1,6 +1,18 @@
 ## Next Version
 
-Raise bonemerang speed lower chance
+Improve doubleslap
+
+Pay day spread increase?
+
+Sharpen + status combo on some pokemon?
+
+Differentiate minimize / double team?
+
+Make firewall more useful?
+
+Make acid armor more useful?
+
+Raise bonemerang speed lower chance or damage
 
 NPC that can buff dragonair to have similar stats to dragonite (special stat swapped with attack stat, lower attack stat) -> npc and player train at bottom floor of seafoam (+eric and sara not pointless NPCs)
 
