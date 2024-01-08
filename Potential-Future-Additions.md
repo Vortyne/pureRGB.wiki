@@ -1,5 +1,7 @@
 ## Next Version
 
+Poison sting -> 2x or 3x power when used by beedrill
+
 Improve doubleslap
 
 Pay day spread increase?
