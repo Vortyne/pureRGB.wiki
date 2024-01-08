@@ -4,6 +4,8 @@ Improve doubleslap
 
 Pay day spread increase?
 
+Improve sonicboom -> ghost type move?
+
 Sharpen + status combo on some pokemon?
 
 Differentiate minimize / double team?
