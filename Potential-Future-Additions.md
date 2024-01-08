@@ -14,7 +14,7 @@ After helping the captain on SS Anne your SS ticket is removed and he says he'll
 
 Change route 23 to have more varied pokemon but have better exp yield on all of them instead of just chanseys (hardcoded)
 
-Strengthen explosion + selfdestruct but make them always apply recoil even if move misses? Make it do 250 bp at low health?
+Strengthen explosion + selfdestruct but make them always apply recoil even if move misses? Make it do original behaviour at low health.
 
 "conversion" has 5 PP, when activated 2 modes can be chosen (offense or defense), defense boosts special by 2 stages, offense uses an attack that is always super effective against the opponent (chosen from lookup table)
 
