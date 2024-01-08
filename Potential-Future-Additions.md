@@ -2,7 +2,7 @@
 
 Poison sting -> 2x or 3x power when used by beedrill
 
-Defense Curl protects against super effective attacks (Squirtle learns at higher level)
+Defense Curl protects against super effective attacks (Squirtle/geodude learns at higher level)
 
 Improve doubleslap
 
