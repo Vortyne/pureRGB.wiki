@@ -67,7 +67,7 @@ Moltres dungeon (unfinished content from the beta code, allows moltres to be obt
 - beta hermit sprite?
 - beta "mysterious masked character" sprite?
 
-NPC that can buff farfetch'd?
+NPC that can buff farfetch'd/wigglytuff/lickitung. They can get stab on every type of attack. Makes them a bit more unique.
 
 Power plant extra stuff:
 
