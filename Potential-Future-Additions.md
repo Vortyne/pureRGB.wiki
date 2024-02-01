@@ -8,7 +8,7 @@ Improve doubleslap
 
 Pay day spread increase?
 
-Improve sonicboom -> ghost type move?
+Improve sonicboom -> ghost type move? -> Priority ghost type move 55 pow?
 
 Sharpen + status combo on some pokemon?
 
@@ -47,7 +47,7 @@ fade routine messes up curse gengar animation
 
 "View Pkmn" option in PC
 
-Defeating giovanni in viridian gym results in a scene with ghost marowak if you have it with you - can go to catacombs to say goodbye to ghost marowak after.
+Defeating giovanni in viridian gym results in a scene with ghost marowak if you have it with you - can go to catacombs to say goodbye to ghost marowak after. Generates cubone at the same level. Learns sonicboom.
 
 Reward for completing pokedex
 
