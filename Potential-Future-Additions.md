@@ -1,5 +1,9 @@
 ## Next Version
 
+Moltres dungeon (unfinished content from the beta code, allows moltres to be obtained earlier, like when articuno/zapdos can be obtained, maybe placed in route 21?)
+- beta hermit sprite?
+- beta "mysterious masked character" sprite?
+
 Poison sting -> 2x or 3x power when used by beedrill
 
 Defense Curl protects against super effective attacks (Squirtle/geodude learns at higher level)
@@ -62,10 +66,6 @@ Dream eater does half damage if opponent is not asleep and doesn't heal the user
 Item that gives EXP to all pokemon, received when you catch all the pokemon? Finish movedex?
 
 Tweak scyther back sprite (scythe visible somehow)
-
-Moltres dungeon (unfinished content from the beta code, allows moltres to be obtained earlier, like when articuno/zapdos can be obtained, maybe placed in route 21?)
-- beta hermit sprite?
-- beta "mysterious masked character" sprite?
 
 NPC that can buff farfetch'd/wigglytuff/lickitung. They can get stab on every type of attack. Makes them a bit more unique.
 
