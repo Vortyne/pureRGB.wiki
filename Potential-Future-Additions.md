@@ -51,7 +51,7 @@ fade routine messes up curse gengar animation
 
 "View Pkmn" option in PC
 
-Defeating giovanni in viridian gym results in a scene with ghost marowak if you have it with you - can go to catacombs to say goodbye to ghost marowak after. Generates cubone at the same level. Learns sonicboom.
+Defeating giovanni in viridian gym results in a scene with ghost marowak if you have it with you - can go to catacombs to say goodbye to ghost marowak after. Generates cubone at the same level. Learns sonicboom. - Must fight haunter variant BLACK FOG in order to complete. High level, a lot slower but higher special stat and defenses. Can only be caught with hyper ball / master ball. Perhaps must fight a couple of ghost pokemon to reach end?
 
 Reward for completing pokedex
 
