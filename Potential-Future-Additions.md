@@ -68,6 +68,9 @@ Item that gives EXP to all pokemon, received when you catch all the pokemon? Fin
 Tweak scyther back sprite (scythe visible somehow)
 
 NPC that can buff farfetch'd/wigglytuff/lickitung. They can get stab on every type of attack. Makes them a bit more unique.
+Farfetch'd helps grow some crops.
+Lickitung helps keep bugs away by eating them.
+Wigglytuff ???
 
 Power plant extra stuff:
 
