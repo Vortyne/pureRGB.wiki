@@ -68,6 +68,7 @@ Item that gives EXP to all pokemon, received when you catch all the pokemon? Fin
 Tweak scyther back sprite (scythe visible somehow)
 
 NPC that can buff farfetch'd/wigglytuff/lickitung. They can get stab on every type of attack. Makes them a bit more unique.
+Cut content Island? (ocean to route 14 and vermilion city)
 Farfetch'd helps grow some crops.
 Lickitung helps keep bugs away by eating them.
 Wigglytuff ???
@@ -79,7 +80,6 @@ Event that can make weezing immune to ground (weezing was filled with super ligh
 
 Sort movedex alphabetically
 
-Cut content Island?
 
 ## Side Features (Probably will come along with other big changes in some way)
 
