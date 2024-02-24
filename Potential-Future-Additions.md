@@ -69,9 +69,10 @@ Tweak scyther back sprite (scythe visible somehow)
 
 NPC that can buff farfetch'd/wigglytuff/lickitung. They can get stab on every type of attack. Makes them a bit more unique.
 Cut content Island? (ocean to route 14 and vermilion city)
+-> old lady on island. messed up house. Her husband is gone. Wants you to play their music to people around the world. Uses unused trade theme. Starts with only one channel of it playing at low tempo. As you help her in multiple ways plays other channels of the track.
 Farfetch'd helps grow some crops.
-Lickitung helps keep bugs away by eating them.
-Wigglytuff ???
+Lickitung helps keep bugs away from flowers outside by eating them.
+Wigglytuff sings with her the second part of the song.
 
 Power plant extra stuff:
 
