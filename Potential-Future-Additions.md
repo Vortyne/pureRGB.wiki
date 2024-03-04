@@ -81,6 +81,8 @@ Event that can make weezing immune to ground (weezing was filled with super ligh
 
 Sort movedex alphabetically
 
+Give hints with key items when used
+
 
 ## Side Features (Probably will come along with other big changes in some way)
 
