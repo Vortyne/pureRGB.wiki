@@ -83,6 +83,10 @@ Sort movedex alphabetically
 
 Give hints with key items when used
 
+Lower music volume when nicknaming pokemon in battle
+
+Optionally play "won battle" music when caught pokemon?
+
 
 ## Side Features (Probably will come along with other big changes in some way)
 
@@ -91,10 +95,6 @@ safari zone hq is useless - make something to make it less useless?
 Grandma outside of gym 4 after beating erika?
 
 Add in cut beta content: Ribbon/Bow
-
-Lower music volume when nicknaming pokemon in battle
-
-Optionally play "won battle" music when caught pokemon?
 
 ## Later version planned possible features
 
