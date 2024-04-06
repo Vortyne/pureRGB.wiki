@@ -92,6 +92,10 @@ Grandma outside of gym 4 after beating erika?
 
 Add in cut beta content: Ribbon/Bow
 
+Lower music volume when nicknaming pokemon in battle
+
+Optionally play "won battle" music when caught pokemon?
+
 ## Later version planned possible features
 
 CloseTextDisplayNoSpriteUpdate unintentionally was used
