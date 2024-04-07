@@ -87,6 +87,8 @@ Lower music volume when nicknaming pokemon in battle
 
 Optionally play "won battle" music when caught pokemon?
 
+Walk behind roofs of houses?
+
 
 ## Side Features (Probably will come along with other big changes in some way)
 
