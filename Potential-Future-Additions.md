@@ -3,6 +3,7 @@
 Moltres dungeon (unfinished content from the beta code, allows moltres to be obtained earlier, like when articuno/zapdos can be obtained, maybe placed in route 21?)
 - beta hermit sprite?
 - beta "mysterious masked character" sprite?
+- lava suit
 
 Poison sting -> 2x or 3x power when used by beedrill
 
