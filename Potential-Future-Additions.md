@@ -89,6 +89,10 @@ Optionally play "won battle" music when caught pokemon?
 
 Walk behind roofs of houses?
 
+GBC2 color scheme (lighter)
+
+Explanations on the options menu for each option by pressing SELECT
+
 
 ## Side Features (Probably will come along with other big changes in some way)
 
