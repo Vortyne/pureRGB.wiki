@@ -93,6 +93,8 @@ GBC2 color scheme (lighter)
 
 Explanations on the options menu for each option by pressing SELECT
 
+Fancy shit happens when you engage an overworld pokemon like snorlax/articuno/moltres/zapdos/mew/mewtwo
+
 
 ## Side Features (Probably will come along with other big changes in some way)
 
