@@ -100,6 +100,8 @@ Fancy shit happens when you engage an overworld pokemon like snorlax/articuno/mo
 
 Proximity digletts in diglett's cave (only in OG+ icons mode)
 
+Indicate "Apex" chip status in status screen
+
 
 ## Side Features (Probably will come along with other big changes in some way)
 
