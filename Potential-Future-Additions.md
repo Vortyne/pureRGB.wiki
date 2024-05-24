@@ -102,6 +102,7 @@ Proximity digletts in diglett's cave (only in OG+ icons mode)
 
 Indicate "Apex" chip status in status screen
 
+Random sound effects in background of certain areas. Really quiet. "Electricity" sounds in power plant, "waves" in seafoam, "rumbling" in volcano.
 
 ## Side Features (Probably will come along with other big changes in some way)
 
