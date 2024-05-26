@@ -104,6 +104,8 @@ Indicate "Apex" chip status in status screen
 
 Random sound effects in background of certain areas. Really quiet. "Electricity" sounds in power plant, "waves" in seafoam, "rumbling" in volcano.
 
+"Rainbow" palette when reading sign in celadon city.
+
 ## Side Features (Probably will come along with other big changes in some way)
 
 safari zone hq is useless - make something to make it less useless? 
