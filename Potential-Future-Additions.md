@@ -106,6 +106,8 @@ Random sound effects in background of certain areas. Really quiet. "Electricity"
 
 "Rainbow" palette when reading sign in celadon city.
 
+typo in pokedex ratings "geting"
+
 ## Side Features (Probably will come along with other big changes in some way)
 
 safari zone hq is useless - make something to make it less useless? 
