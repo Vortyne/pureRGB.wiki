@@ -108,6 +108,8 @@ Random sound effects in background of certain areas. Really quiet. "Electricity"
 
 typo in pokedex ratings "geting"
 
+"save file updater" between versions?
+
 ## Side Features (Probably will come along with other big changes in some way)
 
 safari zone hq is useless - make something to make it less useless? 
