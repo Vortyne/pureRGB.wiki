@@ -108,7 +108,7 @@ Random sound effects in background of certain areas. Really quiet. "Electricity"
 
 typo in pokedex ratings "geting"
 
-"save file updater" between versions?
+"save file updater" between versions? "which version did you come from?" *does different stuff based on user choice*
 
 ## Side Features (Probably will come along with other big changes in some way)
 
