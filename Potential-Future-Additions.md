@@ -110,6 +110,8 @@ typo in pokedex ratings "geting"
 
 "save file updater" between versions? "which version did you come from?" *does different stuff based on user choice*
 
+better "quotation marks" in font (replace unused square brackets)
+
 ## Side Features (Probably will come along with other big changes in some way)
 
 safari zone hq is useless - make something to make it less useless? 
