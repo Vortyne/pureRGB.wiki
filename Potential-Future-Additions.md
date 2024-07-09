@@ -1,4 +1,8 @@
-## Next Version
+## Next version - Already implemented
+
+Explanations on the options menu for each option by pressing SELECT
+
+## Next Version - To be implemented
 
 Moltres dungeon (unfinished content from the beta code, allows moltres to be obtained earlier, like when articuno/zapdos can be obtained, maybe placed in route 21?)
 - beta hermit sprite?
@@ -93,8 +97,6 @@ Optionally play "won battle" music when caught pokemon?
 Walk behind roofs of houses?
 
 GBC2 color scheme (lighter)
-
-Explanations on the options menu for each option by pressing SELECT
 
 Fancy shit happens when you engage an overworld pokemon like snorlax/articuno/moltres/zapdos/mew/mewtwo
 
