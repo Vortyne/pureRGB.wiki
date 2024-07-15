@@ -6,6 +6,7 @@ Moltres dungeon
 - new tileset
 - new animated tiles for volcano tileset
 - lava suit overworld graphics
+- volcano rumbling in background
 
 ## Next Version - To be implemented
 
@@ -15,7 +16,6 @@ Moltres dungeon (unfinished content from the beta code, allows moltres to be obt
 - lava suit in battle?
 - have to join blaine + arcanine (not revealed to be blaine initially) to release lava from the volcano to prevent an eruption. use a rock (hard body breaks rock) or fire pokemon (superheats rock to turn it into lava), or pokemon with explosive moves, or skull bash to clear some blockages. Blaine takes one direction (West side), you take the other (East Side). Finishing all of this opens up moltres's room which was blocked by lava on the top floor large room. When that area clears blaine is revealed. can return to moltres's room to power up magmar.
 - in battle non-fire/rock/ground type pokemon will be burned when they are sent out in the volcano
-- volcano rumbling in background?
 
 Poison sting -> 2x or 3x power when used by beedrill
 
