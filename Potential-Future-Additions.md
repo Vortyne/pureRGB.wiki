@@ -13,9 +13,19 @@ Moltres dungeon
 Moltres dungeon (unfinished content from the beta code, allows moltres to be obtained earlier, like when articuno/zapdos can be obtained, maybe placed in route 21?)
 - beta hermit sprite?
 - beta "mysterious masked character" sprite?
-- lava suit in battle?
-- have to join blaine + arcanine (not revealed to be blaine initially) to release lava from the volcano to prevent an eruption. use a rock (hard body breaks rock) or fire pokemon (superheats rock to turn it into lava), or pokemon with explosive moves, or skull bash to clear some blockages. Blaine takes one direction (West side), you take the other (East Side). Finishing all of this opens up moltres's room which was blocked by lava on the top floor large room. When that area clears blaine is revealed. can return to moltres's room to power up magmar.
+- (right) floor 1
+- (right) floor 2
+- (right) floor 3
+- (right) floor 4
+- lava surfing
 - in battle non-fire/rock/ground type pokemon will be burned when they are sent out in the volcano
+- lava suit in battle?
+- moltres battle intro animation
+- (left) floor 1
+- (left) floor 2
+- (left) floor 3
+- (left) floor 4
+- have to join blaine + arcanine (not revealed to be blaine initially) to release lava from the volcano to prevent an eruption. use a rock (hard body breaks rock) or fire pokemon (superheats rock to turn it into lava), or pokemon with explosive moves, or skull bash to clear some blockages. Blaine takes one direction (West side), you take the other (East Side). Finishing all of this opens up moltres's room which was blocked by lava on the top floor large room. When that area clears blaine is revealed. can return to moltres's room to power up magmar.
 
 Poison sting -> 2x or 3x power when used by beedrill
 
