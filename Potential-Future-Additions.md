@@ -87,6 +87,8 @@ Farfetch'd helps grow some crops.
 Lickitung helps keep bugs away from flowers outside by eating them.
 Wigglytuff sings with her the second part of the song.
 
+Move sunbathing person to vermilion seaway
+
 Power plant extra stuff:
 
 Event that can make magneton immune to ground (magnets were powered up!)
