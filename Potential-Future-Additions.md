@@ -87,7 +87,7 @@ Farfetch'd helps grow some crops.
 Lickitung helps keep bugs away from flowers outside by eating them.
 Wigglytuff sings with her the second part of the song.
 
-Move sunbathing person to vermilion seaway
+Move sunbathing person to vermilion seaway - can rest on a chair for a buff to one pokemon's experience gain
 
 Power plant extra stuff:
 
