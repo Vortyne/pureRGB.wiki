@@ -7,6 +7,8 @@ Moltres dungeon
 - new animated tiles for volcano tileset
 - lava suit overworld graphics
 - volcano rumbling in background
+- drilling animation
+- drilling down to next floor code
 
 ## Next Version - To be implemented
 
