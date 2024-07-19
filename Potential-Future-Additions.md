@@ -9,13 +9,13 @@ Moltres dungeon
 - volcano rumbling in background
 - drilling animation
 - drilling down to next floor code
+- (right) floor 1
 
 ## Next Version - To be implemented
 
 Moltres dungeon (unfinished content from the beta code, allows moltres to be obtained earlier, like when articuno/zapdos can be obtained, maybe placed in route 21?)
 - beta hermit sprite?
 - beta "mysterious masked character" sprite?
-- (right) floor 1
 - (right) floor 2
 - (right) floor 3
 - (right) floor 4
