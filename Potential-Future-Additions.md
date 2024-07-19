@@ -2,6 +2,8 @@
 
 Explanations on the options menu for each option by pressing SELECT
 
+typo in pokedex ratings "geting"
+
 Moltres dungeon
 - new tileset
 - new animated tiles for volcano tileset
@@ -127,8 +129,6 @@ Indicate "Apex" chip status in status screen
 Random sound effects in background of certain areas. Really quiet. "Electricity" sounds in power plant, "waves" in seafoam, "rumbling" in volcano.
 
 "Rainbow" palette when reading sign in celadon city.
-
-typo in pokedex ratings "geting"
 
 "save file updater" between versions? "which version did you come from?" *does different stuff based on user choice*
 
