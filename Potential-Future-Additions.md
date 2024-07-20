@@ -12,15 +12,15 @@ Moltres dungeon
 - drilling animation
 - drilling down to next floor code
 - (right) floor 1
+- (right) floor 2
 
 ## Next Version - To be implemented
 
 Moltres dungeon (unfinished content from the beta code, allows moltres to be obtained earlier, like when articuno/zapdos can be obtained, maybe placed in route 21?)
 - beta hermit sprite?
 - beta "mysterious masked character" sprite?
-- (right) floor 2
-- (right) floor 3
-- (right) floor 4
+- (right) floor 3 - avoid lava flows
+- (right) floor 4 - lava ocean?
 - lava surfing
 - in battle non-fire/rock/ground type pokemon will be burned when they are sent out in the volcano
 - lava suit in battle?
