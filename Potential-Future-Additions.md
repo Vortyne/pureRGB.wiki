@@ -182,6 +182,8 @@ Finish beta diglett's cave music
 
 Panning sound effects to left / right based on attack animations during battle
 
+Music unique to volcano area
+
 ## Notes
 
 Places with empty houses:
