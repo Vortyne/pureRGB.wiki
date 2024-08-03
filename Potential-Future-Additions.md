@@ -16,13 +16,12 @@ Moltres dungeon
 - (right) floor 3 - avoid lava flows
 - (right) floor 4 - lava ocean
 - lava surfing
+- in battle non-fire/rock/ground type pokemon will be burned when they are sent out in the volcano
 
 ## Next Version - To be implemented
 
 Moltres dungeon (unfinished content from the beta code, allows moltres to be obtained earlier, like when articuno/zapdos can be obtained, maybe placed in route 21?)
-- floor 4 - magmar boss battle buffs
 - floor 4 - destroy rocks
-- in battle non-fire/rock/ground type pokemon will be burned when they are sent out in the volcano
 - lava suit in battle?
 - moltres battle intro animation
 - (left) floor 1
