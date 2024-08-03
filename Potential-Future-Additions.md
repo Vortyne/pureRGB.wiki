@@ -21,7 +21,6 @@ Moltres dungeon
 ## Next Version - To be implemented
 
 Moltres dungeon (unfinished content from the beta code, allows moltres to be obtained earlier, like when articuno/zapdos can be obtained, maybe placed in route 21?)
-- floor 4 - destroy rocks
 - lava suit in battle?
 - moltres battle intro animation
 - (left) floor 1
