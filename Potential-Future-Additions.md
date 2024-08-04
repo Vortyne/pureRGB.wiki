@@ -130,6 +130,8 @@ Random sound effects in background of certain areas. Really quiet. "Electricity"
 
 better "quotation marks" in font (replace unused square brackets)
 
+"Info" prompt on options goes away when you change icon settings
+
 ## Side Features (Probably will come along with other big changes in some way)
 
 safari zone hq is useless - make something to make it less useless? 
