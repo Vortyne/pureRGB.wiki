@@ -99,10 +99,9 @@ Wigglytuff sings with her the second part of the song.
 
 Move sunbathing person to vermilion seaway - can rest on a chair for a buff to one pokemon's experience gain
 
-Power plant extra stuff:
+Power plant extra stuff: Event that can make magneton immune to ground (magnets were powered up!) - also make power plant have a couple gates to be unlocked to reach zapdos by pressing buttons. Another button opens the way to magneton buff area.
 
-Event that can make magneton immune to ground (magnets were powered up!)
-Event that can make weezing immune to ground (weezing was filled with super light gases!)
+Saffron extra stuff: Event that can make weezing immune to ground (weezing was filled with super light gases!)
 
 Sort movedex alphabetically
 
@@ -130,7 +129,9 @@ Random sound effects in background of certain areas. Really quiet. "Electricity"
 
 better "quotation marks" in font (replace unused square brackets)
 
-"Info" prompt on options goes away when you change icon settings
+bug: "Info" prompt on options goes away when you change icon settings
+
+
 
 ## Side Features (Probably will come along with other big changes in some way)
 
