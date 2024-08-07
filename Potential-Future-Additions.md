@@ -32,6 +32,16 @@ Moltres dungeon (later)
 - lava suit in battle?
 - (left) floor - magmar buff
 
+Visual Water currents in seafoam islands
+
+Fancy shit happens when you engage an overworld pokemon 
+- articuno
+- snorlax
+- zapdos
+- mewtwo
+- mew
+- Missingno?
+
 "Signature moves"
 - Poison sting -> 2x or 3x power when used by beedrill
 
@@ -99,13 +109,6 @@ Optionally play "won battle" music when caught pokemon?
 Walk behind roofs of houses? (can't do it without changing visuals)
 
 GBC2 color scheme (lighter)
-
-Fancy shit happens when you engage an overworld pokemon 
-- articuno
-- snorlax
-- zapdos
-- mew
-- mewtwo
 
 Proximity digletts in diglett's cave (only in OG+ icons mode)
 
