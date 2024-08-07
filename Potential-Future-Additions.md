@@ -18,14 +18,18 @@ Moltres dungeon
 - lava surfing
 - in battle non-fire/rock/ground type pokemon will be burned when they are sent out in the volcano
 - moltres battle intro animation
+- entrance scripts
+- main room scripts (start)
 
 ## Next Version - To be implemented
 
-Moltres dungeon (unfinished content from the beta code, allows moltres to be obtained earlier, like when articuno/zapdos can be obtained, maybe placed in route 21?)
-- have to join blaine + arcanine (not revealed to be blaine initially) to release lava from the volcano to prevent an eruption. use a rock (hard body breaks rock) or fire pokemon (superheats rock to turn it into lava), or pokemon with explosive moves, or skull bash to clear some blockages. Blaine takes one direction (West side), you take the other (East Side). Finishing all of this opens up moltres's room which was blocked by lava on the top floor large room. When that area clears blaine is revealed. can return to moltres's room to power up magmar.
+Moltres dungeon (unfinished content from the beta code, allows moltres to be obtained earlier, like when articuno/zapdos can be obtained, maybe placed in route 21?
+- end of floor 4 success message
+- main room ending (warp to entrance, blaine says hey)
+- wild pokemon setup and code to avoid encounters when shouldn't be like flood tiles or current tiles
+Moltres dungeon (later)
 - lava suit in battle?
-- (left) floor 1
-- (left) floor 2
+- (left) floor
 
 Poison sting -> 2x or 3x power when used by beedrill
 
