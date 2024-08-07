@@ -32,25 +32,27 @@ Moltres dungeon (later)
 - lava suit in battle?
 - (left) floor - magmar buff
 
-Poison sting -> 2x or 3x power when used by beedrill
+"Signature moves"
+- Poison sting -> 2x or 3x power when used by beedrill
 
-Defense Curl protects against super effective attacks (Squirtle/geodude learns at higher level)
+Improve other moves
+- Defense Curl protects against super effective attacks (Squirtle/geodude learns at higher level)
+- Improve doubleslap
+- Pay day spread increase?
+- Improve sonicboom -> ghost type move? -> Priority ghost type move 55 pow?
+- Differentiate minimize / double team?
+- Make firewall more useful?
+- Make acid armor more useful?
+- Raise bonemerang speed lower chance or damage
+- Strengthen explosion + selfdestruct but make them always apply recoil even if move misses? Make it do original behaviour at low health.
+- "conversion" has 5 PP, when activated 2 modes can be chosen (offense or defense), defense boosts special by 2 stages, offense uses an attack that is always super effective against the opponent (chosen from lookup table)
+- rage animation needs "anger" mark
+- bone animations need...a bone
+- Dream eater does half damage if opponent is not asleep and doesn't heal the user?
+- bone club needs to be slightly more useful possibly
 
-Improve doubleslap
-
-Pay day spread increase?
-
-Improve sonicboom -> ghost type move? -> Priority ghost type move 55 pow?
-
-Sharpen + status combo on some pokemon?
-
-Differentiate minimize / double team?
-
-Make firewall more useful?
-
-Make acid armor more useful?
-
-Raise bonemerang speed lower chance or damage
+Improve learnsets
+- Sharpen + status combo on some pokemon?
 
 NPC that can buff dragonair to have similar stats to dragonite (special stat swapped with attack stat, lower attack stat) -> npc and player train at bottom floor of seafoam (+eric and sara not pointless NPCs)
 
@@ -63,15 +65,6 @@ Sort movedex alphabetically?
 After helping the captain on SS Anne your SS ticket is removed and he says he'll tell the crew to always let you aboard for your good deed.
 
 Change route 23 to have more varied pokemon but have better exp yield on all of them instead of just chanseys (hardcoded)
-
-Strengthen explosion + selfdestruct but make them always apply recoil even if move misses? Make it do original behaviour at low health.
-
-"conversion" has 5 PP, when activated 2 modes can be chosen (offense or defense), defense boosts special by 2 stages, offense uses an attack that is always super effective against the opponent (chosen from lookup table)
-
-rage animation needs "anger" mark
-bone animations need...a bone
-
-bone club needs to be slightly more useful possibly
 
 messed up fade in when finishing onix subquest crap
 mewtwo transform fade messed up
@@ -87,22 +80,9 @@ Reward for completing movedex
 
 Reward for completing champ arena
 
-"How do you respond" choices in Champ Arena
-
-Dream eater does half damage if opponent is not asleep and doesn't heal the user?
-
 Item that gives EXP to all pokemon, received when you catch all the pokemon? Finish movedex?
 
 Tweak scyther back sprite (scythe visible somehow)
-
-NPC that can buff farfetch'd/wigglytuff/lickitung. They can get stab on every type of attack. Makes them a bit more unique.
-Cut content Island? (ocean to route 14 and vermilion city)
--> old lady on island. messed up house. Her husband is gone. Wants you to play their music to people around the world. Uses unused trade theme. Starts with only one channel of it playing at low tempo. As you help her in multiple ways plays other channels of the track.
-Farfetch'd helps grow some crops.
-Lickitung helps keep bugs away from flowers outside by eating them.
-Wigglytuff sings with her the second part of the song.
-
-Move sunbathing person to vermilion seaway - can rest on a chair for a buff to one pokemon's experience gain
 
 Power plant extra stuff: Event that can make magneton immune to ground (magnets were powered up!) - also make power plant have a couple gates to be unlocked to reach zapdos by pressing buttons. Another button opens the way to magneton buff area.
 
@@ -116,11 +96,16 @@ Lower music volume when nicknaming pokemon in battle
 
 Optionally play "won battle" music when caught pokemon?
 
-Walk behind roofs of houses?
+Walk behind roofs of houses? (can't do it without changing visuals)
 
 GBC2 color scheme (lighter)
 
-Fancy shit happens when you engage an overworld pokemon like snorlax/articuno/moltres/zapdos/mew/mewtwo
+Fancy shit happens when you engage an overworld pokemon 
+- articuno
+- snorlax
+- zapdos
+- mew
+- mewtwo
 
 Proximity digletts in diglett's cave (only in OG+ icons mode)
 
@@ -130,13 +115,22 @@ Random sound effects in background of certain areas. Really quiet. "Electricity"
 
 "Rainbow" palette when reading sign in celadon city.
 
-"save file updater" between versions? "which version did you come from?" *does different stuff based on user choice*
-
 better "quotation marks" in font (replace unused square brackets)
 
 bug: "Info" prompt on options goes away when you change icon settings
 
+"save file updater" between versions? "which version did you come from?" *does different stuff based on user choice*
 
+"How do you respond" choices in Champ Arena
+
+NPC that can buff farfetch'd/wigglytuff/lickitung. They can get stab on every type of attack. Makes them a bit more unique.
+Cut content Island? (ocean to route 14 and vermilion city)
+-> old lady on island. messed up house. Her husband is gone. Wants you to play their music to people around the world. Uses unused trade theme. Starts with only one channel of it playing at low tempo. As you help her in multiple ways plays other channels of the track.
+Farfetch'd helps grow some crops.
+Lickitung helps keep bugs away from flowers outside by eating them.
+Wigglytuff sings with her the second part of the song.
+
+Move sunbathing person to vermilion seaway - can rest on a chair for a buff to one pokemon's experience gain
 
 ## Side Features (Probably will come along with other big changes in some way)
 
