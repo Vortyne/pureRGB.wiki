@@ -29,7 +29,7 @@ Moltres dungeon (unfinished content from the beta code, allows moltres to be obt
 - wild pokemon setup and code to avoid encounters when shouldn't be like flood tiles or current tiles
 Moltres dungeon (later)
 - lava suit in battle?
-- (left) floor
+- (left) floor - magmar buff
 
 Poison sting -> 2x or 3x power when used by beedrill
 
