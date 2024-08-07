@@ -122,6 +122,8 @@ better "quotation marks" in font (replace unused square brackets)
 
 bug: "Info" prompt on options goes away when you change icon settings
 
+CloseTextDisplayNoSpriteUpdate unintentionally was used - fix trainers looking randomly around after battle
+
 "save file updater" between versions? "which version did you come from?" *does different stuff based on user choice*
 
 "How do you respond" choices in Champ Arena
@@ -147,8 +149,6 @@ Add in cut beta content: Ribbon/Bow
 
 - beta hermit sprite?
 - beta "mysterious masked character" sprite?
-
-CloseTextDisplayNoSpriteUpdate unintentionally was used
 
 make play time hours able to go above 255?
 
