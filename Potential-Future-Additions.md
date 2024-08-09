@@ -32,6 +32,7 @@ Moltres dungeon (unfinished content from the beta code, allows moltres to be obt
 - wild pokemon setup and code to avoid encounters when shouldn't be like flood tiles or current tiles
 
 Moltres dungeon (later)
+- general test / tweaks / polish
 - lava suit in battle?
 - (left) floor - magmar buff
 
