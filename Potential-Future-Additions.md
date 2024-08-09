@@ -23,11 +23,11 @@ Moltres dungeon
 - end of floor 4 success message
 - main room drainage
 - entrance room ending (blaine says hey)
+- remap arcanine sprite
 
 ## Next Version - To be implemented
 
 Moltres dungeon (unfinished content from the beta code, allows moltres to be obtained earlier, like when articuno/zapdos can be obtained, maybe placed in route 21?
-- remap arcanine sprite
 - prevent entering west area early
 - wild pokemon setup and code to avoid encounters when shouldn't be like flood tiles or current tiles
 
