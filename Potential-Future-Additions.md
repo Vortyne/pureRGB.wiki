@@ -21,11 +21,12 @@ Moltres dungeon
 - entrance scripts
 - main room scripts (start)
 - end of floor 4 success message
+- main room drainage
 
 ## Next Version - To be implemented
 
 Moltres dungeon (unfinished content from the beta code, allows moltres to be obtained earlier, like when articuno/zapdos can be obtained, maybe placed in route 21?
-- main room ending (warp to entrance, blaine says hey)
+- entrance room ending (blaine says hey)
 - wild pokemon setup and code to avoid encounters when shouldn't be like flood tiles or current tiles
 
 Moltres dungeon (later)
