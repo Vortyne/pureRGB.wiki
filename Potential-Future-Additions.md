@@ -30,6 +30,7 @@ Moltres dungeon
 
 Moltres dungeon (unfinished content from the beta code, allows moltres to be obtained earlier, like when articuno/zapdos can be obtained, maybe placed in route 21?
 - wild pokemon setup and code to avoid encounters when shouldn't be like flood tiles or current tiles
+- change when the "burn" code happens with "autoburn" so it happens at the end of the turn even if you cure it
 
 Moltres dungeon (later)
 - general test / tweaks / polish
