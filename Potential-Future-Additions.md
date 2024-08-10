@@ -33,6 +33,8 @@ Moltres dungeon (unfinished content from the beta code, allows moltres to be obt
 - change when the "burn" code happens with "autoburn" so it happens at the end of the turn even if you cure it
 
 Moltres dungeon (later)
+- clearer indication of how rubies work
+- animation showing warp tiles on floor 2 appearing
 - general test / tweaks / polish
 - lava suit in battle?
 - (left) floor - magmar buff
