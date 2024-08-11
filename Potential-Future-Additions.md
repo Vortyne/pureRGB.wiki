@@ -126,6 +126,7 @@ bug: "Info" prompt on options goes away when you change icon settings
 CloseTextDisplayNoSpriteUpdate unintentionally was used - fix trainers looking randomly around after battle
 
 Moltres dungeon (later)
+- reassess the item placements
 - clearer indication of how rubies work
 - animation showing warp tiles on floor 2 appearing
 - test super rod in lava (shouldn't work)
