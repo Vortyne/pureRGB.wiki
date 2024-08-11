@@ -30,6 +30,9 @@ Moltres dungeon (unfinished content from the beta code, allows moltres to be obt
 
 ## Next Version - To be implemented
 
+Moltres Dungeon
+- town map entry
+
 Visual Water currents in seafoam islands
 
 Fancy shit happens when you engage an overworld pokemon 
