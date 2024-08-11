@@ -27,11 +27,9 @@ Moltres dungeon (unfinished content from the beta code, allows moltres to be obt
 - prevent entering west area early
 - wild pokemon setup and code to avoid encounters when shouldn't be like flood tiles or current tiles
 - keep autosurf active between moltres room and regular room
+- town map entry
 
 ## Next Version - To be implemented
-
-Moltres Dungeon
-- town map entry
 
 Visual Water currents in seafoam islands
 
