@@ -29,7 +29,7 @@ Moltres dungeon (unfinished content from the beta code, allows moltres to be obt
 - keep autosurf active between moltres room and regular room
 - town map entry
 
-BUG: Original game: if you hurt yourself in confusion or get fully paralyzed while in the charging turn of dig or fly, you get stuck in the invulnerability state and can't get hit ever. Fixed it so this never happens to the opponent or in link battles, but can still happen to the player because it's funny.
+BUG: Original game: if you hurt yourself in confusion or get fully paralyzed while in the charging turn of dig or fly, you get stuck in the invulnerability state and can't get hit ever. Fixed it so this never happens to the opponent or in link battles, but can still happen to the player in normal play because it's funny.
 
 ## Next Version - To be implemented
 
