@@ -35,6 +35,7 @@ Moltres dungeon (unfinished content from the beta code, allows moltres to be obt
 Moltres dungeon (later)
 - clearer indication of how rubies work
 - animation showing warp tiles on floor 2 appearing
+- test super rod in lava (shouldn't work)
 - general test / tweaks / polish
 - lava suit in battle?
 - (left) floor - magmar buff
