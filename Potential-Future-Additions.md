@@ -4,7 +4,7 @@ Explanations on the options menu for each option by pressing SELECT
 
 typo in pokedex ratings "geting"
 
-Moltres dungeon
+Moltres dungeon (unfinished content from the beta code, allows moltres to be obtained earlier, like when articuno/zapdos can be obtained)
 - new tileset
 - new animated tiles for volcano tileset
 - lava suit overworld graphics
@@ -27,19 +27,9 @@ Moltres dungeon
 - prevent entering west area early
 - wild pokemon setup and code to avoid encounters when shouldn't be like flood tiles or current tiles
 - keep autosurf active between moltres room and regular room
-
-## Next Version - To be implemented
-
-Moltres dungeon (unfinished content from the beta code, allows moltres to be obtained earlier, like when articuno/zapdos can be obtained, maybe placed in route 21?
 - change when the "burn" code happens with "autoburn" so it happens at the end of the turn even if you cure it
 
-Moltres dungeon (later)
-- clearer indication of how rubies work
-- animation showing warp tiles on floor 2 appearing
-- test super rod in lava (shouldn't work)
-- general test / tweaks / polish
-- lava suit in battle?
-- (left) floor - magmar buff
+## Next Version - To be implemented
 
 Visual Water currents in seafoam islands
 
@@ -132,6 +122,14 @@ better "quotation marks" in font (replace unused square brackets)
 bug: "Info" prompt on options goes away when you change icon settings
 
 CloseTextDisplayNoSpriteUpdate unintentionally was used - fix trainers looking randomly around after battle
+
+Moltres dungeon (later)
+- clearer indication of how rubies work
+- animation showing warp tiles on floor 2 appearing
+- test super rod in lava (shouldn't work)
+- general test / tweaks / polish
+- lava suit in battle?
+- (left) floor - magmar buff
 
 "save file updater" between versions? "which version did you come from?" *does different stuff based on user choice*
 
