@@ -93,7 +93,7 @@ Item that gives EXP to all pokemon, received when you catch all the pokemon? Fin
 
 Tweak scyther back sprite (scythe visible somehow)
 
-Power plant extra stuff: Event that can make magneton immune to ground (magnets were powered up!) - also make power plant have a couple gates to be unlocked to reach zapdos by pressing buttons. Another button opens the way to magneton buff area.
+Power plant extra stuff: Event that can make magneton immune to ground (magnets were powered up!) - also make power plant have a couple gates to be unlocked to reach zapdos by pressing buttons. Another button opens the way to magneton buff area. Zapdos is on roof now. Animation of zapdos calling down lightning.
 
 Saffron extra stuff: Event that can make weezing immune to ground (weezing was filled with super light gases!)
 
