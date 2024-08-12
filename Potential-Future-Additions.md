@@ -33,9 +33,9 @@ BUG: Original game: if you hurt yourself in confusion or get fully paralyzed whi
 
 BUG: Using dig in dungeons to get out can cause arbitrary behaviour due to missed pop from the stack
 
-## Next Version - To be implemented
-
 Visual Water currents in seafoam islands
+
+## Next Version - To be implemented
 
 Fancy shit happens when you engage an overworld pokemon 
 - articuno
