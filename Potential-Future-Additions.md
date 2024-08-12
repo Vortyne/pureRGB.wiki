@@ -51,7 +51,6 @@ Fancy shit happens when you engage an overworld pokemon
 Improve other moves
 - Defense Curl protects against super effective attacks (Squirtle/geodude learns at higher level)
 - Improve doubleslap
-- Pay day spread increase?
 - Improve sonicboom -> ghost type move? -> Priority ghost type move 55 pow?
 - Differentiate minimize / double team?
 - Make firewall more useful?
@@ -66,6 +65,7 @@ Improve other moves
 
 Improve learnsets
 - Sharpen + status combo on some pokemon?
+- Pay day spread increase?
 
 NPC that can buff dragonair to have similar stats to dragonite (special stat swapped with attack stat, lower attack stat) -> npc and player train at bottom floor of seafoam (+eric and sara not pointless NPCs)
 
