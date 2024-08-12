@@ -31,6 +31,8 @@ Moltres dungeon (unfinished content from the beta code, allows moltres to be obt
 
 BUG: Original game: if you hurt yourself in confusion or get fully paralyzed while in the charging turn of dig or fly, you get stuck in the invulnerability state and can't get hit ever. Fixed it so this never happens to the opponent or in link battles, but can still happen to the player in normal play because it's funny.
 
+BUG: Using dig in dungeons to get out can cause arbitrary behaviour due to missed pop from the stack
+
 ## Next Version - To be implemented
 
 Visual Water currents in seafoam islands
