@@ -91,12 +91,6 @@ fade routine messes up curse gengar animation
 
 Defeating giovanni in viridian gym results in a scene with ghost marowak if you have it with you - can go to catacombs to say goodbye to ghost marowak after. Generates cubone at the same level. Learns sonicboom. - Must fight haunter variant BLACK FOG in order to complete. High level, a lot slower but higher special stat and defenses. Can only be caught with hyper ball / master ball. Perhaps must fight a couple of ghost pokemon to reach end?
 
-Reward for completing pokedex
-
-Reward for completing movedex
-
-Reward for completing champ arena
-
 Item that gives EXP to all pokemon, received when you catch all the pokemon? Finish movedex?
 
 Tweak scyther back sprite (scythe visible somehow)
@@ -154,6 +148,12 @@ Wigglytuff sings with her the second part of the song.
 Move sunbathing person to vermilion seaway - can rest on a chair for a buff to one pokemon's experience gain
 
 ## Side Features (Probably will come along with other big changes in some way)
+
+Reward for completing pokedex
+
+Reward for completing movedex
+
+Reward for completing champ arena
 
 safari zone hq is useless - make something to make it less useless? 
 
