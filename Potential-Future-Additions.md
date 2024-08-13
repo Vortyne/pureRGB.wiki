@@ -49,6 +49,8 @@ Fancy shit happens when you engage an overworld pokemon
 - mew
 - Missingno?
 
+Power plant extra stuff: Event that can make magneton immune to ground (magnets were powered up!) - also make power plant have a couple gates to be unlocked to reach zapdos by pressing buttons. Another button opens the way to magneton buff area. Zapdos is on roof now. Animation of zapdos calling down lightning.
+
 "Signature moves"
 - Poison sting -> 2x or 3x power when used by beedrill
 
@@ -71,8 +73,6 @@ Improve learnsets
 - Sharpen + status combo on some pokemon?
 - Pay day spread increase?
 
-NPC that can buff dragonair to have similar stats to dragonite (special stat swapped with attack stat, lower attack stat) -> npc and player train at bottom floor of seafoam (+eric and sara not pointless NPCs)
-
 Using swift on pokemon that resists it trainer AI
 
 Itemfinder can detect hidden coins in game corner
@@ -89,13 +89,9 @@ fade routine messes up curse gengar animation
 
 "View Pkmn" option in PC - or just better withdraw that lets you switch out a pokemon with one of your party. If the box is full and your party's full can't enter withdraw menu as usual.
 
-Defeating giovanni in viridian gym results in a scene with ghost marowak if you have it with you - can go to catacombs to say goodbye to ghost marowak after. Generates cubone at the same level. Learns sonicboom. - Must fight haunter variant BLACK FOG in order to complete. High level, a lot slower but higher special stat and defenses. Can only be caught with hyper ball / master ball. Perhaps must fight a couple of ghost pokemon to reach end?
-
 Item that gives EXP to all pokemon, received when you catch all the pokemon? Finish movedex?
 
 Tweak scyther back sprite (scythe visible somehow)
-
-Power plant extra stuff: Event that can make magneton immune to ground (magnets were powered up!) - also make power plant have a couple gates to be unlocked to reach zapdos by pressing buttons. Another button opens the way to magneton buff area. Zapdos is on roof now. Animation of zapdos calling down lightning.
 
 Saffron extra stuff: Event that can make weezing immune to ground (weezing was filled with super light gases!)
 
@@ -113,6 +109,8 @@ GBC2 color scheme (lighter)
 
 Proximity digletts in diglett's cave (only in OG+ icons mode)
 
+Defeating giovanni in viridian gym results in a scene with ghost marowak if you have it with you - can go to catacombs to say goodbye to ghost marowak after. Generates cubone at the same level. Learns sonicboom. - Must fight haunter variant BLACK FOG in order to complete. High level, a lot slower but higher special stat and defenses. Can only be caught with hyper ball / master ball. Perhaps must fight a couple of ghost pokemon to reach end?
+
 Indicate "Apex" chip status in status screen
 
 Random sound effects in background of certain areas. Really quiet. "Electricity" sounds in power plant, "waves" in seafoam, "rumbling" in volcano.
@@ -120,6 +118,8 @@ Random sound effects in background of certain areas. Really quiet. "Electricity"
 "Rainbow" palette when reading sign in celadon city.
 
 better "quotation marks" in font (replace unused square brackets)
+
+NPC that can buff dragonair to have similar stats to dragonite (special stat swapped with attack stat, lower attack stat) -> npc and player train at bottom floor of seafoam (+eric and sara not pointless NPCs)
 
 bug: "Info" prompt on options goes away when you change icon settings
 
