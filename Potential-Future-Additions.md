@@ -37,11 +37,11 @@ Visual Water currents in seafoam islands
 
 Fancy shit happens when you engage an overworld pokemon 
 - articuno
+- snorlax (snorlax should stay if you run away)
 
 ## Next Version - To be implemented
 
 Fancy shit happens when you engage an overworld pokemon 
-- snorlax (snorlax should stay if you run away)
 - zapdos
 - mewtwo
 - mew
