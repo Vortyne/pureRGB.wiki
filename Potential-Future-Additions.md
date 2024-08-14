@@ -41,15 +41,23 @@ Fancy shit happens when you engage an overworld pokemon
 
 BUG - original game: If you are facing a strength boulder, and walk towards another strength boulder, it will instantly push the one you walked towards. This can only happen on seafoam islands b3f but it's annoying when it does happen.
 
+Power Plant extra stuff
+- beta power plant tileset from spaceworld used
+- create roof map
+- add buttons to open electrical gates in the main area
+
 ## Next Version - To be implemented
+
+Power plant extra stuff: 
+- Zapdos absorbs electricity, causing power in the power plant to go out (like rock tunnel visually) then flies away to the roof
+- On roof, animation of zapdos calling down lightning / rain.
+- Event that can make magneton immune to ground (magnets were powered up!) 
 
 Fancy shit happens when you engage an overworld pokemon 
 - zapdos
 - mewtwo
 - mew
 - Missingno?
-
-Power plant extra stuff: Event that can make magneton immune to ground (magnets were powered up!) - also make power plant have a couple gates to be unlocked to reach zapdos by pressing buttons. Another button opens the way to magneton buff area. Zapdos is on roof now. Animation of zapdos calling down lightning.
 
 "Signature moves"
 - Poison sting -> 2x or 3x power when used by beedrill
