@@ -46,11 +46,11 @@ Power Plant extra stuff
 - create roof map
 - add buttons to open electrical gates in the main area
 - Zapdos absorbs electricity, causing power in the power plant to go out (like rock tunnel visually) then flies away to the roof
+- On roof, animation of zapdos calling down lightning / rain.
 
 ## Next Version - To be implemented
 
 Power plant extra stuff: 
-- On roof, animation of zapdos calling down lightning / rain.
 - Event that can make magneton immune to ground (magnets were powered up!) 
 
 Fancy shit happens when you engage an overworld pokemon 
