@@ -54,9 +54,6 @@ Power Plant extra stuff
 
 ## Next Version - To be implemented
 
-"Signature moves"
-- Poison sting -> 2x or 3x power when used by beedrill
-
 Improve other moves
 - Defense Curl protects against super effective attacks (Squirtle/geodude learns at higher level)
 - Improve doubleslap
@@ -71,6 +68,9 @@ Improve other moves
 - bone animations need...a bone
 - Dream eater does half damage if opponent is not asleep and doesn't heal the user?
 - bone club needs to be slightly more useful possibly
+
+"Signature moves"
+- Poison sting -> 2x or 3x power when used by beedrill
 
 Improve learnsets
 - Sharpen + status combo on some pokemon?
