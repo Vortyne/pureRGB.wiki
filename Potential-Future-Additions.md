@@ -90,8 +90,6 @@ fade routine messes up curse gengar animation
 
 "View Pkmn" option in PC - or just better withdraw that lets you switch out a pokemon with one of your party. If the box is full and your party's full can't enter withdraw menu as usual.
 
-Item that gives EXP to all pokemon, received when you catch all the pokemon? Finish movedex?
-
 Tweak scyther back sprite (scythe visible somehow)
 
 Saffron extra stuff: Event that can make weezing immune to ground (weezing was filled with super light gases!)
