@@ -108,7 +108,7 @@ Defeating giovanni in viridian gym results in a scene with ghost marowak if you 
 
 Indicate "Apex" chip status in status screen
 
-Random sound effects in background of certain areas. Really quiet. "Electricity" sounds in power plant, "waves" in seafoam, "rumbling" in volcano.
+"Water" sounds when near fast current in seafoam.
 
 "Rainbow" palette when reading sign in celadon city.
 
