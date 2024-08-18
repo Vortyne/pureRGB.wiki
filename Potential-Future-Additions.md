@@ -128,6 +128,7 @@ Moltres dungeon (later)
 - general test / tweaks / polish
 - lava suit in battle?
 - (left) floor - magmar buff
+- hide pokemon areas for the volcano when it's turned off
 
 "save file updater" between versions? "which version did you come from?" *does different stuff based on user choice*
 
