@@ -39,6 +39,7 @@ Fancy shit happens when you engage an overworld pokemon
 - articuno
 - snorlax (snorlax should stay if you run away)
 - zapdos
+- Missingno (cerulean rocket house basement)
 
 BUG - original game: If you are facing a strength boulder, and walk towards another strength boulder, it will instantly push the one you walked towards. This can only happen on seafoam islands b3f but it's annoying when it does happen.
 
@@ -55,7 +56,6 @@ Power Plant extra stuff
 Fancy shit happens when you engage an overworld pokemon 
 - mewtwo
 - mew
-- Missingno?
 
 "Signature moves"
 - Poison sting -> 2x or 3x power when used by beedrill
