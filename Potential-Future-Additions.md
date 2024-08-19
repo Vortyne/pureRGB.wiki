@@ -56,7 +56,7 @@ Power Plant extra stuff
 
 Improve other moves
 - Defense Curl protects against super effective attacks (Squirtle/geodude learns at higher level)
-- Improve doubleslap
+- Improve doubleslap -> extra damage on sleeping pokemon
 - Improve sonicboom -> ghost type move? -> Priority ghost type move 55 pow?
 - Differentiate minimize / double team?
 - Make firewall more useful?
