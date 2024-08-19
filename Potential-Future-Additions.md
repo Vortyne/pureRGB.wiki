@@ -73,6 +73,8 @@ Improve other moves
 "Signature moves"
 - Poison sting -> 2x or 3x power when used by beedrill
 
+- Signature Move NPC in saffron city house east of gym
+
 Improve learnsets
 - Sharpen + status combo on some pokemon?
 - Pay day spread increase?
