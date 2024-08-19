@@ -68,7 +68,6 @@ Improve other moves
 - "conversion" has 5 PP, when activated 2 modes can be chosen (offense or defense), defense boosts special by 2 stages, offense uses an attack that is always super effective against the opponent (chosen from lookup table)
 - rage animation needs "anger" mark
 - bone animations need...a bone
-- Dream eater does half damage if opponent is not asleep and doesn't heal the user?
 - bone club needs to be slightly more useful possibly
 
 "Signature moves"
