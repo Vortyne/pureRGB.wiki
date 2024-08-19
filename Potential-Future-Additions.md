@@ -54,11 +54,11 @@ Power Plant extra stuff
 
 Improve Moves
 - Defense Curl protects against super effective attacks
+- Improve doubleslap -> extra damage on sleeping pokemon but causes them to wake up
 
 ## Next Version - To be implemented
 
 Improve other moves
-- Improve doubleslap -> extra damage on sleeping pokemon but causes them to wake up
 - Improve sonicboom -> ghost type move? -> Priority ghost type move 55 pow?
 - Differentiate minimize / double team?
 - Make firewall more useful?
