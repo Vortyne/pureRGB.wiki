@@ -52,10 +52,12 @@ Power Plant extra stuff
 - On roof, animation of zapdos calling down lightning / rain.
 - Event that can make magneton immune to ground (magnets were powered up!) 
 
+Improve Moves
+- Defense Curl protects against super effective attacks
+
 ## Next Version - To be implemented
 
 Improve other moves
-- Defense Curl protects against super effective attacks (Squirtle/geodude learns at higher level)
 - Improve doubleslap -> extra damage on sleeping pokemon but causes them to wake up
 - Improve sonicboom -> ghost type move? -> Priority ghost type move 55 pow?
 - Differentiate minimize / double team?
