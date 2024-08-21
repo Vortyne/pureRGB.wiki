@@ -55,11 +55,11 @@ Power Plant extra stuff
 Improve Moves
 - Defense Curl protects against super effective attacks
 - Improve doubleslap -> extra damage on sleeping pokemon but causes them to wake up
+- Improve sonicboom -> ghost type move? -> Priority ghost type move 50 pow
 
 ## Next Version - To be implemented
 
 Improve other moves
-- Improve sonicboom -> ghost type move? -> Priority ghost type move 55 pow?
 - Differentiate minimize / double team?
 - Make firewall more useful?
 - Make acid armor more useful?
@@ -71,8 +71,7 @@ Improve other moves
 - bone club needs to be slightly more useful possibly
 
 "Signature moves"
-- Poison sting -> 2x or 3x power when used by beedrill
-
+- check movesets w/ signature moves makes sense
 - Signature Move NPC in saffron city house east of gym
 
 Improve learnsets
