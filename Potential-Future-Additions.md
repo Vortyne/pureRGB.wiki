@@ -60,9 +60,9 @@ Improve Moves
 ## Next Version - To be implemented
 
 Improve other moves
+- Make acid armor more useful?
 - Differentiate minimize / double team?
 - Make firewall more useful?
-- Make acid armor more useful?
 - Raise bonemerang speed lower chance or damage
 - Strengthen explosion + selfdestruct but make them always apply recoil even if move misses? Make it do original behaviour at low health.
 - "conversion" has 5 PP, when activated 2 modes can be chosen (offense or defense), defense boosts special by 2 stages, offense uses an attack that is always super effective against the opponent (chosen from lookup table)
