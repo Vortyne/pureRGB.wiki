@@ -58,14 +58,13 @@ Improve Moves
 - Improve sonicboom -> ghost type move? -> Priority ghost type move 50 pow
 - Make acid armor more useful
 - Explosion + Selfdestruct still do 1/4 of the user's HP if they miss. Also, if the user has less than 1/3rd HP left, using them instantly faints the user, but does the original effect of the moves with 250 power and halving defense included.
+- Raise bonemerang speed lower chance or damage
+- rage animation needs "anger" mark
 
 ## Next Version - To be implemented
 
 Improve other moves
-- Raise bonemerang speed lower chance or damage
-- rage animation needs "anger" mark
 - bone animations need...a bone
-- bone club needs to be slightly more useful possibly
 - "conversion" has 5 PP, when activated 2 modes can be chosen (offense or defense), defense boosts special by 2 stages, offense uses an attack that is always super effective against the opponent (chosen from lookup table)
 - Make firewall more useful?
 
@@ -166,6 +165,7 @@ Add in cut beta content: Ribbon/Bow
 Improve other moves
 - Differentiate minimize / double team?
 - differentiate smokescreen / sand attack?
+- bone club needs to be slightly more useful possibly
 
 Fancy shit happens when you engage an overworld pokemon 
 - mew
