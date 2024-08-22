@@ -61,14 +61,13 @@ Improve Moves
 ## Next Version - To be implemented
 
 Improve other moves
-- Differentiate minimize / double team?
-- Make firewall more useful?
-- Raise bonemerang speed lower chance or damage
 - Strengthen explosion + selfdestruct but make them always apply recoil even if move misses? Make it do original behaviour at low health.
-- "conversion" has 5 PP, when activated 2 modes can be chosen (offense or defense), defense boosts special by 2 stages, offense uses an attack that is always super effective against the opponent (chosen from lookup table)
+- Raise bonemerang speed lower chance or damage
 - rage animation needs "anger" mark
 - bone animations need...a bone
 - bone club needs to be slightly more useful possibly
+- "conversion" has 5 PP, when activated 2 modes can be chosen (offense or defense), defense boosts special by 2 stages, offense uses an attack that is always super effective against the opponent (chosen from lookup table)
+- Make firewall more useful?
 
 "Signature moves"
 - check movesets w/ signature moves makes sense
@@ -163,6 +162,10 @@ Add in cut beta content: Ribbon/Bow
 
 - beta hermit sprite?
 - beta "mysterious masked character" sprite?
+
+Improve other moves
+- Differentiate minimize / double team?
+- differentiate smokescreen / sand attack?
 
 Fancy shit happens when you engage an overworld pokemon 
 - mew
