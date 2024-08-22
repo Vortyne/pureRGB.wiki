@@ -57,11 +57,11 @@ Improve Moves
 - Improve doubleslap -> extra damage on sleeping pokemon but causes them to wake up
 - Improve sonicboom -> ghost type move? -> Priority ghost type move 50 pow
 - Make acid armor more useful
+- Explosion + Selfdestruct still do 1/4 of the user's HP if they miss. Also, if the user has less than 1/3rd HP left, using them instantly faints the user, but does the original effect of the moves with 250 power and halving defense included.
 
 ## Next Version - To be implemented
 
 Improve other moves
-- Strengthen explosion + selfdestruct but make them always apply recoil even if move misses? Make it do original behaviour at low health.
 - Raise bonemerang speed lower chance or damage
 - rage animation needs "anger" mark
 - bone animations need...a bone
