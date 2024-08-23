@@ -74,7 +74,6 @@ Improve other moves
 
 Improve learnsets
 - Sharpen + status combo on some pokemon?
-- Pay day spread increase?
 
 Using swift on pokemon that resists it trainer AI
 
