@@ -61,12 +61,12 @@ Improve Moves
 - Raise bonemerang speed lower chance or damage
 - rage animation needs "anger" mark
 - bone animations need...a bone
+- Make firewall more useful - 20 base power, 90 accuracy, always causes burn. Hitting a burned opponent with it will repeatedly increase its power by 30 up to a max of 80 power. If the user is above level 50, it will increase power by 60 up to a maximum of 140.
 
 ## Next Version - To be implemented
 
 Improve other moves
 - "conversion" has 5 PP, when activated 2 modes can be chosen (offense or defense), defense boosts special by 2 stages, offense uses an attack that is always super effective against the opponent (chosen from lookup table)
-- Make firewall more useful?
 
 "Signature moves"
 - check movesets w/ signature moves makes sense
