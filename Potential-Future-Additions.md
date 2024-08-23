@@ -91,6 +91,8 @@ fade routine messes up curse gengar animation
 
 Tweak scyther back sprite (scythe visible somehow)
 
+More alt front sprites?
+
 Saffron extra stuff: Event that can make weezing immune to ground (weezing was filled with super light gases!)
 
 Sort movedex alphabetically
