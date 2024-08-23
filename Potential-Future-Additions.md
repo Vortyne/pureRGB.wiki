@@ -167,6 +167,7 @@ Improve other moves
 - Differentiate minimize / double team?
 - differentiate smokescreen / sand attack?
 - bone club needs to be slightly more useful possibly
+- reinstate razor wind with different effect?
 
 Fancy shit happens when you engage an overworld pokemon 
 - mew
