@@ -68,7 +68,7 @@ Improve Moves
 ## Next Version - To be implemented
 
 "Signature moves"
-- check movesets w/ signature moves makes sense
+- check movesets w/ signature moves makes sense, pkmn league opponents, gym leaders, champ arena movesets
 - Signature Move NPC in saffron city house east of gym
 
 Improve learnsets
