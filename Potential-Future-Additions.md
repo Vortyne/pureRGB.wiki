@@ -71,10 +71,10 @@ BUG: Player overlapping with pewter city kid who leads you to the gym in certain
 
 BUG: Rival looking randomly around for a moment after battle occasionally
 
+Itemfinder can detect hidden coins in game corner
+
 
 ## Next Version - To be implemented
-
-Itemfinder can detect hidden coins in game corner
 
 After helping the captain on SS Anne your SS ticket is removed and he says he'll tell the crew to always let you aboard for your good deed.
 
