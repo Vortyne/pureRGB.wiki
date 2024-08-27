@@ -68,11 +68,10 @@ Improve Moves
 - Signature Move NPC in saffron city house east of gym
 
 BUG: Player overlapping with pewter city kid who leads you to the gym in certain cases due to 60fps
+BUG: Rival looking randomly around for a moment after battle occasionally
 
 
 ## Next Version - To be implemented
-
-CloseTextDisplayNoSpriteUpdate unintentionally was used - fix trainers looking randomly around after battle
 
 Itemfinder can detect hidden coins in game corner
 
@@ -84,11 +83,11 @@ messed up fade in when finishing onix subquest crap
 mewtwo transform fade messed up
 fade routine messes up curse gengar animation
 
-"View Pkmn" option in PC - or just better withdraw that lets you switch out a pokemon with one of your party. If the box is full and your party's full can't enter withdraw menu as usual.
-
 Tweak scyther back sprite (scythe visible somehow)
 
 More alt front sprites?
+
+"View Pkmn" option in PC - or just better withdraw that lets you switch out a pokemon with one of your party. If the box is full and your party's full can't enter withdraw menu as usual.
 
 Saffron extra stuff: Event that can make weezing immune to ground (weezing was filled with super light gases!)
 
