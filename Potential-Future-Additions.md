@@ -134,17 +134,6 @@ Moltres dungeon (later)
 
 "save file updater" between versions? "which version did you come from?" *does different stuff based on user choice*
 
-"How do you respond" choices in Champ Arena
-
-NPC that can buff farfetch'd/wigglytuff/lickitung. They can get stab on every type of attack. Makes them a bit more unique.
-Cut content Island? (ocean to route 14 and vermilion city)
--> old lady on island. messed up house. Her husband is gone. Wants you to play their music to people around the world. Uses unused trade theme. Starts with only one channel of it playing at low tempo. As you help her in multiple ways plays other channels of the track.
-Farfetch'd helps grow some crops.
-Lickitung helps keep bugs away from flowers outside by eating them.
-Wigglytuff sings with her the second part of the song.
-
-Move sunbathing person to vermilion seaway - can rest on a chair for a buff to one pokemon's experience gain
-
 ## Side Features (Probably will come along with other big changes in some way)
 
 Reward for completing pokedex
@@ -160,6 +149,17 @@ Grandma outside of gym 4 after beating erika?
 Add in cut beta content: Ribbon/Bow
 
 ## Later version planned possible features
+
+"How do you respond" choices in Champ Arena
+
+NPC that can buff farfetch'd/wigglytuff/lickitung. They can get stab on every type of attack. Makes them a bit more unique.
+Cut content Island? (ocean to route 14 and vermilion city)
+-> old lady on island. messed up house. Her husband is gone. Wants you to play their music to people around the world. Uses unused trade theme. Starts with only one channel of it playing at low tempo. As you help her in multiple ways plays other channels of the track.
+Farfetch'd helps grow some crops.
+Lickitung helps keep bugs away from flowers outside by eating them.
+Wigglytuff sings with her the second part of the song.
+
+Move sunbathing person to vermilion seaway - can rest on a chair for a buff to one pokemon's experience gain
 
 - beta hermit sprite?
 - beta "mysterious masked character" sprite?
