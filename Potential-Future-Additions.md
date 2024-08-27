@@ -68,6 +68,7 @@ Improve Moves
 - Signature Move NPC in saffron city house east of gym
 
 BUG: Player overlapping with pewter city kid who leads you to the gym in certain cases due to 60fps
+
 BUG: Rival looking randomly around for a moment after battle occasionally
 
 
