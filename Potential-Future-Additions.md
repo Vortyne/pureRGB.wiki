@@ -70,13 +70,7 @@ Improve Moves
 
 ## Next Version - To be implemented
 
-"Signature moves"
-- check movesets w/ signature moves makes sense, pkmn league opponents, gym leaders, champ arena movesets
-
-Improve learnsets
-- Sharpen + status combo on some pokemon?
-
-Using swift on pokemon that resists it trainer AI
+CloseTextDisplayNoSpriteUpdate unintentionally was used - fix trainers looking randomly around after battle
 
 Itemfinder can detect hidden coins in game corner
 
@@ -120,7 +114,13 @@ NPC that can buff dragonair to have similar stats to dragonite (special stat swa
 
 bug: "Info" prompt on options goes away when you change icon settings
 
-CloseTextDisplayNoSpriteUpdate unintentionally was used - fix trainers looking randomly around after battle
+"Signature moves"
+- check movesets w/ signature moves makes sense, pkmn league opponents, gym leaders, champ arena movesets
+
+Improve learnsets
+- Sharpen + status combo on some pokemon?
+
+Using swift on pokemon that resists it trainer AI
 
 Moltres dungeon (later)
 - reassess the item placements
