@@ -88,6 +88,8 @@ Tweak scyther back sprite (scythe visible somehow)
 
 More alt front sprites?
 
+Improve THRASH on primeape?
+
 "View Pkmn" option in PC - or just better withdraw that lets you switch out a pokemon with one of your party. If the box is full and your party's full can't enter withdraw menu as usual.
 
 Saffron extra stuff: Event that can make weezing immune to ground (weezing was filled with super light gases!)
