@@ -67,6 +67,8 @@ Improve Moves
 "Signature moves"
 - Signature Move NPC in saffron city house east of gym
 
+BUG: Player overlapping with pewter city kid who leads you to the gym in certain cases
+
 
 ## Next Version - To be implemented
 
