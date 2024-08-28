@@ -81,10 +81,10 @@ Change route 23 to have more varied pokemon but have better exp yield on all of 
 - mewtwo transform fade messed up
 - fade routine messes up curse gengar animation
 
+More alt front sprites
+
 
 ## Next Version - To be implemented
-
-More alt front sprites?
 
 Tweak scyther back sprite (scythe visible somehow)
 
@@ -101,6 +101,8 @@ Give hints with key items when used
 Lower music volume when nicknaming pokemon in battle
 
 Optionally play "won battle" music when caught pokemon?
+
+Able to eat food on the SS Anne to heal (in the kitchen)
 
 Proximity digletts in diglett's cave (only in OG+ icons mode)
 
