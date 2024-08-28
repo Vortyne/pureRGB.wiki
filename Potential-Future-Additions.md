@@ -86,11 +86,13 @@ More alt front sprites
 Improved Pinsir sw back sprite
 Improved Scyther sw back sprite
 
-## Next Version - To be implemented
-
 Optionally tweak cries for duplicate ones
 
+## Next Version - To be implemented
+
 "View Pkmn" option in PC - or just better withdraw that lets you switch out a pokemon with one of your party. If the box is full and your party's full can't enter withdraw menu as usual.
+
+Able to eat food on the SS Anne to heal (in the kitchen)
 
 Saffron extra stuff: Event that can make weezing immune to ground (weezing was filled with super light gases!)
 
@@ -101,8 +103,6 @@ Give hints with key items when used
 Lower music volume when nicknaming pokemon in battle
 
 Optionally play "won battle" music when caught pokemon?
-
-Able to eat food on the SS Anne to heal (in the kitchen)
 
 Proximity digletts in diglett's cave (only in OG+ icons mode)
 
