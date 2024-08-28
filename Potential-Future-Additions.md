@@ -90,9 +90,9 @@ Optionally tweak cries for duplicate ones
 
 "View Pkmn" option in PC - (Press select on WITHDRAW instead of A to trigger)
 
-## Next Version - To be implemented
-
 Able to eat food on the SS Anne to heal (in the kitchen)
+
+## Next Version - To be implemented
 
 Saffron extra stuff: Event that can make weezing immune to ground (weezing was filled with super light gases!)
 
