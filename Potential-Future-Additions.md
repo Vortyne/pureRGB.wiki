@@ -77,16 +77,16 @@ After helping the captain on SS Anne your SS ticket is removed and he says he'll
 
 Change route 23 to have more varied pokemon but have better exp yield on all of them instead of just chanseys (hardcoded)
 
+- messed up fade in when finishing onix subquest crap
+- mewtwo transform fade messed up
+- fade routine messes up curse gengar animation
+
 
 ## Next Version - To be implemented
 
-messed up fade in when finishing onix subquest crap
-mewtwo transform fade messed up
-fade routine messes up curse gengar animation
+More alt front sprites?
 
 Tweak scyther back sprite (scythe visible somehow)
-
-More alt front sprites?
 
 Improve THRASH on primeape?
 
