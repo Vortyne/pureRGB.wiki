@@ -88,8 +88,6 @@ More alt front sprites?
 
 Tweak scyther back sprite (scythe visible somehow)
 
-Improve THRASH on primeape?
-
 "View Pkmn" option in PC - or just better withdraw that lets you switch out a pokemon with one of your party. If the box is full and your party's full can't enter withdraw menu as usual.
 
 Saffron extra stuff: Event that can make weezing immune to ground (weezing was filled with super light gases!)
@@ -173,6 +171,7 @@ Improve other moves
 - differentiate smokescreen / sand attack?
 - bone club needs to be slightly more useful possibly
 - reinstate razor wind with different effect?
+- Improve THRASH on primeape?
 
 Fancy shit happens when you engage an overworld pokemon 
 - mew
