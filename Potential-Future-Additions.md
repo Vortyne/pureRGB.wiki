@@ -83,10 +83,10 @@ Change route 23 to have more varied pokemon but have better exp yield on all of 
 
 More alt front sprites
 
+Improved Pinsir sw back sprite
+Improved Scyther sw back sprite
 
 ## Next Version - To be implemented
-
-Tweak scyther back sprite (scythe visible somehow)
 
 Optionally tweak cries for duplicate ones
 
@@ -155,6 +155,12 @@ Grandma outside of gym 4 after beating erika?
 Add in cut beta content: Ribbon/Bow
 
 ## Later version planned possible features
+
+Tweak more spaceworld back sprites:
+- Dodrio (needs complete retooling)
+- Golduck (needs complete retooling?)
+- Aerodactyl (larger bottom jaw)
+- Scyther (scythe visible)
 
 "How do you respond" choices in Champ Arena
 
