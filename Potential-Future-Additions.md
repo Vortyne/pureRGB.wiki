@@ -88,9 +88,9 @@ Improved Scyther sw back sprite
 
 Optionally tweak cries for duplicate ones
 
-## Next Version - To be implemented
+"View Pkmn" option in PC - (Press select on WITHDRAW instead of A to trigger)
 
-"View Pkmn" option in PC - or just better withdraw that lets you switch out a pokemon with one of your party. If the box is full and your party's full can't enter withdraw menu as usual.
+## Next Version - To be implemented
 
 Able to eat food on the SS Anne to heal (in the kitchen)
 
