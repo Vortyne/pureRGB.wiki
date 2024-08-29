@@ -98,8 +98,6 @@ Saffron extra stuff: Event that can make weezing immune to ground (weezing was f
 
 Sort movedex alphabetically
 
-Give hints with key items when used
-
 Lower music volume when nicknaming pokemon in battle
 
 Optionally play "won battle" music when caught pokemon?
