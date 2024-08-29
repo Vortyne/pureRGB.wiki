@@ -92,9 +92,9 @@ Optionally tweak cries for duplicate ones
 
 Able to eat food on the SS Anne to heal (in the kitchen)
 
-## Next Version - To be implemented
-
 Saffron extra stuff: Event that can make weezing immune to ground (weezing was filled with super light gases!)
+
+## Next Version - To be implemented
 
 Sort movedex alphabetically
 
