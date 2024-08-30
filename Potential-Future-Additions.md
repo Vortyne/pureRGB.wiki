@@ -94,9 +94,9 @@ Able to eat food on the SS Anne to heal (in the kitchen)
 
 Saffron extra stuff: Event that can make weezing immune to ground (weezing was filled with super light gases!)
 
-## Next Version - To be implemented
-
 Sort movedex alphabetically
+
+## Next Version - To be implemented
 
 Lower music volume when nicknaming pokemon in battle
 
