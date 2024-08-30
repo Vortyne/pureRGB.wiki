@@ -96,11 +96,9 @@ Saffron extra stuff: Event that can make weezing immune to ground (weezing was f
 
 Sort movedex alphabetically
 
+Lower music volume when nicknaming pokemon
+
 ## Next Version - To be implemented
-
-Lower music volume when nicknaming pokemon in battle
-
-Optionally play "won battle" music when caught pokemon?
 
 Proximity digletts in diglett's cave (only in OG+ icons mode)
 
@@ -157,6 +155,8 @@ Grandma outside of gym 4 after beating erika?
 Add in cut beta content: Ribbon/Bow
 
 ## Later version planned possible features
+
+Optionally play "won battle" music when caught pokemon?
 
 Tweak more spaceworld back sprites:
 - Dodrio (needs complete retooling)
