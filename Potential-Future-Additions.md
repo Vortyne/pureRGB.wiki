@@ -240,6 +240,8 @@ route 3 early music gate usage
 2. gates around cycling road
 3. underground path entrances
 
+"rare pokemon" battle music?
+
 ## Notes
 
 Places with empty houses:
