@@ -144,6 +144,8 @@ Update github galleries
 
 Update features page
 
+BPS Patch
+
 ## Side Features (Probably will come along with other big changes in some way)
 
 Reward for completing pokedex
