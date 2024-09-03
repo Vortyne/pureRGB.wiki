@@ -250,9 +250,9 @@ Cerulean City (2)
 
 Vermilion City (2)
 
-Celadon City (12)
+Celadon City (11)
 
-Saffron City (16 accessible, 9 inaccessible)
+Saffron City (14 accessible, 9 inaccessible)
 
 Routes with not much in them of interest:
 
