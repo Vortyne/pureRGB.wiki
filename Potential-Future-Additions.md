@@ -106,9 +106,9 @@ Defeating giovanni in viridian gym results in a scene with ghost marowak if you 
 
 Fix original game bug: When opponent has used minimize or substitute, opening your FIGHT menu, exiting it, going to PARTY, viewing a mon's status, then going back to the battle view will mess up visuals of both pokemon.
 
-## Next Version - To be implemented
+Fix original game bug: Opening the status screen of a pokemon then exiting in a battle against a GHOST without silph scope will reveal the pokemon.
 
-Fix "Identifying" ghosts by going to status screen and back without silph scope
+## Next Version - To be implemented
 
 Bonemerang can hit flying types
 
