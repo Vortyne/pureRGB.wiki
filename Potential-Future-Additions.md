@@ -122,6 +122,8 @@ NPC that can buff dragonair to have similar stats to dragonite (special stat swa
 
 bug: "Info" prompt on options goes away when you change icon settings
 
+Bonemerang can hit flying types
+
 "Signature moves"
 - check movesets w/ signature moves makes sense, pkmn league opponents, gym leaders, champ arena movesets
 
