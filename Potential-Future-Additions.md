@@ -168,6 +168,8 @@ Add in cut beta content: Ribbon/Bow
 
 ## Later version planned possible features
 
+Learnsets in pokedex?
+
 Optionally play "won battle" music when caught pokemon?
 
 Tweak more spaceworld back sprites:
@@ -207,8 +209,6 @@ make play time hours able to go above 255?
 Additional game corner games other than slots (ones that are actually fun)
 
 Option: encounter rate increase
-
-Learnsets in pokedex?
 
 Sound test?
 
