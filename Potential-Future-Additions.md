@@ -102,13 +102,15 @@ Proximity digletts in diglett's cave (only in OG+ icons mode)
 
 Fix bug: wrap still applies to ghost pokemon
 
-## Next Version - To be implemented
+Defeating giovanni in viridian gym results in a scene with ghost marowak if you have it with you - can go to catacombs to say goodbye to ghost marowak after. Generates cubone at the same level. Learns sonicboom. Must fight a bunch of restless spirits to get it.
 
-Defeating giovanni in viridian gym results in a scene with ghost marowak if you have it with you - can go to catacombs to say goodbye to ghost marowak after. Generates cubone at the same level. Learns sonicboom. - Must fight haunter variant BLACK FOG in order to complete. High level, a lot slower but higher special stat and defenses. Can only be caught with hyper ball / master ball. Perhaps must fight a couple of ghost pokemon to reach end?
+## Next Version - To be implemented
 
 Fix substitute / minimize visual glitch
 
 Fix "Identifying" ghosts by going to status screen and back without silph scope
+
+Bonemerang can hit flying types
 
 Indicate "Apex" chip status in status screen
 
@@ -118,11 +120,11 @@ Indicate "Apex" chip status in status screen
 
 better "quotation marks" in font (replace unused square brackets)
 
+Fix TODOs
+
 NPC that can buff dragonair to have similar stats to dragonite (special stat swapped with attack stat, lower attack stat) -> npc and player train at bottom floor of seafoam (+eric and sara not pointless NPCs)
 
 bug: "Info" prompt on options goes away when you change icon settings
-
-Bonemerang can hit flying types
 
 "Signature moves"
 - check movesets w/ signature moves makes sense, pkmn league opponents, gym leaders, champ arena movesets
