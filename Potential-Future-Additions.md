@@ -198,6 +198,7 @@ Improve other moves
 - bone club needs to be slightly more useful possibly
 - reinstate razor wind with different effect?
 - Improve THRASH on primeape?
+- screech?
 
 Fancy shit happens when you engage an overworld pokemon 
 - mew
