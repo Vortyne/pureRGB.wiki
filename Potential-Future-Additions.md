@@ -112,8 +112,6 @@ Fix original game bug: Opening the status screen of a pokemon then exiting in a 
 
 Indicate "Apex" chip status in status screen
 
-"Water" sounds when near fast current in seafoam.
-
 "Rainbow" palette when reading sign in celadon city.
 
 better "quotation marks" in font (replace unused square brackets)
@@ -167,6 +165,8 @@ Add in cut beta content: Ribbon/Bow
 ## Later version planned possible features
 
 Learnsets in pokedex?
+
+"Water" sounds when near fast current in seafoam.
 
 Optionally play "won battle" music when caught pokemon?
 
