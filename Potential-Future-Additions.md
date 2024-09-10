@@ -112,9 +112,9 @@ Indicate "Apex" chip status in status screen
 
 "Rainbow" palette when reading sign in celadon city.
 
-## Next Version - To be implemented
-
 better "quotation marks" in font (replace unused square brackets)
+
+## Next Version - To be implemented
 
 Fix TODOs
 
