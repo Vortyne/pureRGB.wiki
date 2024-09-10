@@ -228,6 +228,8 @@ WARP - ghost type move - HM alternative to FLY?
 
 Level 100 trainer at very end.
 
+Replace semicolon in font with more useful character? Heart character?
+
 ### Audio stuff
 
 Improve/Lengthen Safari Zone Music
