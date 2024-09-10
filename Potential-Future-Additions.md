@@ -108,9 +108,9 @@ Fix original game bug: When opponent has used minimize or substitute, opening yo
 
 Fix original game bug: Opening the status screen of a pokemon then exiting in a battle against a GHOST without silph scope will reveal the pokemon.
 
-## Next Version - To be implemented
-
 Indicate "Apex" chip status in status screen
+
+## Next Version - To be implemented
 
 "Rainbow" palette when reading sign in celadon city.
 
