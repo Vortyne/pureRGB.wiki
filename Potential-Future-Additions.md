@@ -142,6 +142,8 @@ Moltres dungeon (later)
 
 "save file updater" between versions? "which version did you come from?" *does different stuff based on user choice*
 
+If save file updater implemented - increase PC space to 60
+
 Update github galleries
 
 Update features page
