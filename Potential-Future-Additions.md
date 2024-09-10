@@ -58,7 +58,7 @@ Improve Moves
 - Improve sonicboom -> ghost type move? -> Priority ghost type move 50 pow
 - Make acid armor more useful
 - Explosion + Selfdestruct still do 1/4 of the user's HP if they miss. Also, if the user has less than 1/3rd HP left, using them instantly faints the user, but does the original effect of the moves with 250 power and halving defense included.
-- Raise bonemerang speed lower chance or damage
+- Raise bonemerang speed lower chance or damage, Bonemerang can hit flying types
 - rage animation needs "anger" mark
 - bone animations need...a bone
 - Make firewall more useful - 20 base power, 90 accuracy, always causes burn. Hitting a burned opponent with it will repeatedly increase its power by 30 up to a max of 80 power. If the user is above level 50, it will increase power by 60 up to a maximum of 140.
@@ -109,8 +109,6 @@ Fix original game bug: When opponent has used minimize or substitute, opening yo
 Fix original game bug: Opening the status screen of a pokemon then exiting in a battle against a GHOST without silph scope will reveal the pokemon.
 
 ## Next Version - To be implemented
-
-Bonemerang can hit flying types
 
 Indicate "Apex" chip status in status screen
 
