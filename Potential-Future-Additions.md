@@ -110,9 +110,9 @@ Fix original game bug: Opening the status screen of a pokemon then exiting in a 
 
 Indicate "Apex" chip status in status screen
 
-## Next Version - To be implemented
-
 "Rainbow" palette when reading sign in celadon city.
+
+## Next Version - To be implemented
 
 better "quotation marks" in font (replace unused square brackets)
 
