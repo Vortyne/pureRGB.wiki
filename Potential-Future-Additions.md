@@ -120,6 +120,8 @@ Fix TODOs
 
 Animation for using pokedoll in battle
 
+Fix wavy screen effect first line not waving
+
 NPC that can buff dragonair to have similar stats to dragonite (special stat swapped with attack stat, lower attack stat) -> npc and player train at bottom floor of seafoam (+eric and sara not pointless NPCs)
 
 bug: "Info" prompt on options goes away when you change icon settings
