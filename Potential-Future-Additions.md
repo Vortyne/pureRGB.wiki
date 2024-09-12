@@ -114,11 +114,11 @@ Indicate "Apex" chip status in status screen
 
 better "quotation marks" in font (replace unused square brackets)
 
+Animation for using pokedoll in battle
+
 ## Next Version - To be implemented
 
 Fix TODOs
-
-Animation for using pokedoll in battle
 
 Fix wavy screen effect first line not waving
 
