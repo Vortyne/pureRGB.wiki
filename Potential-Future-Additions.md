@@ -150,6 +150,9 @@ Moltres dungeon (later)
 - (left) floor - magmar buff
 - hide pokemon areas for the volcano when it's turned off
 
+Dragonair Event (Later)
+- scuba diving back sprite for player in battle?
+
 "save file updater" between versions? "which version did you come from?" *does different stuff based on user choice*
 
 If save file updater implemented - increase PC space to 60
