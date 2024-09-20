@@ -190,6 +190,11 @@ Tweak more spaceworld back sprites:
 - Golduck (needs complete retooling?)
 - Aerodactyl (larger bottom jaw)
 - Scyther (scythe visible)
+- separate back sprite for winter dragonair?
+
+Fix minor things about dragonair event
+- actual animation for winter dragonair power up
+- fix underwater warp out visuals for dragonair event
 
 "How do you respond" choices in Champ Arena
 
