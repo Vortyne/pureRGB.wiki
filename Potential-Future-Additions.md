@@ -128,13 +128,13 @@ NPC that can buff dragonair to have similar stats to dragonite (special stat swa
 
 bug: "Info" prompt on options goes away when you change icon settings
 
-## Next Version - To be implemented
-
 "Signature moves"
 - check movesets w/ signature moves makes sense, pkmn league opponents, gym leaders, champ arena movesets
 
 Improve learnsets
 - Sharpen + status combo on some pokemon?
+
+## Next Version - To be implemented
 
 Using swift on pokemon that resists it trainer AI
 
