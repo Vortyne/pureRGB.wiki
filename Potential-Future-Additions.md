@@ -137,8 +137,6 @@ Improve learnsets
 ## Next Version - To be implemented
 
 Moltres dungeon (later)
-- animation showing warp tiles on floor 2 appearing
-- reassess the item placements
 - general test / tweaks / polish
 - lava suit in battle?
 - (left) floor - magmar buff
