@@ -136,8 +136,6 @@ Improve learnsets
 
 ## Next Version - To be implemented
 
-Using swift on pokemon that resists it trainer AI
-
 Moltres dungeon (later)
 - reassess the item placements
 - clearer indication of how rubies work
