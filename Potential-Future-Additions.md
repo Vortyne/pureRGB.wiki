@@ -137,10 +137,8 @@ Improve learnsets
 ## Next Version - To be implemented
 
 Moltres dungeon (later)
-- reassess the item placements
-- clearer indication of how rubies work
 - animation showing warp tiles on floor 2 appearing
-- test super rod in lava (shouldn't work)
+- reassess the item placements
 - general test / tweaks / polish
 - lava suit in battle?
 - (left) floor - magmar buff
