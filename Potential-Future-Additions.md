@@ -183,6 +183,8 @@ Learnsets in pokedex?
 
 Optionally play "won battle" music when caught pokemon?
 
+Custom movesets for prof oak?
+
 Tweak more spaceworld back sprites:
 - Dodrio (needs complete retooling)
 - Golduck (needs complete retooling?)
