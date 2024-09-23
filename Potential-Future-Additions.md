@@ -147,6 +147,8 @@ GBC2 color scheme (lighter)
 Dragonair Event (Later)
 - scuba diving back sprite for player in battle?
 
+Redo Dodrio SW back sprite
+
 "save file updater" between versions? "which version did you come from?" *does different stuff based on user choice*
 
 If save file updater implemented - increase PC space to 60
