@@ -30,6 +30,7 @@ Moltres dungeon (unfinished content from the beta code, allows moltres to be obt
 - town map entry
 - (left) floor - magmar buff
 - hide pokemon areas for the volcano when it's turned off
+- lava suit in battle?
 
 BUG: Original game: if you hurt yourself in confusion or get fully paralyzed while in the charging turn of dig or fly, you get stuck in the invulnerability state and can't get hit ever. Fixed it so this never happens to the opponent or in link battles, but can still happen to the player in normal play because it's funny.
 
@@ -140,7 +141,6 @@ Improve learnsets
 
 Moltres dungeon (later)
 - general test / tweaks / polish
-- lava suit in battle?
 
 Dragonair Event (Later)
 - scuba diving back sprite for player in battle?
