@@ -142,6 +142,8 @@ Improve learnsets
 Moltres dungeon (later)
 - general test / tweaks / polish
 
+GBC2 color scheme (lighter)
+
 Dragonair Event (Later)
 - scuba diving back sprite for player in battle?
 
