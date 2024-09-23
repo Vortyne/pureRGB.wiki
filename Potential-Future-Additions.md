@@ -139,9 +139,6 @@ Improve learnsets
 
 ## Next Version - To be implemented
 
-Moltres dungeon (later)
-- general test / tweaks / polish
-
 GBC2 color scheme (lighter)
 
 Dragonair Event (Later)
