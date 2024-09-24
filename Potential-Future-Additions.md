@@ -137,9 +137,9 @@ bug: "Info" prompt on options goes away when you change icon settings
 Improve learnsets
 - Sharpen + status combo on some pokemon?
 
-## Next Version - To be implemented
-
 GBC2 color scheme (lighter)
+
+## Next Version - To be implemented
 
 Dragonair Event (Later)
 - scuba diving back sprite for player in battle?
