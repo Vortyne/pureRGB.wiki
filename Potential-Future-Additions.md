@@ -123,6 +123,8 @@ Original game bug: Fix wavy screen effect first line not waving
 
 NPC that can buff dragonair to have similar stats to dragonite (special stat swapped with attack stat, lower attack stat) -> npc and player train at bottom floor of seafoam (+eric and sara not pointless NPCs)
 
+- scuba diving back sprite for player in battle
+
 -Erik and Sara reunited
 
 -Erik and Sara's house on route 19
@@ -142,9 +144,6 @@ GBC2 color scheme (lighter)
 Redo Dodrio SW back sprite
 
 ## Next Version - To be implemented
-
-Dragonair Event (Later)
-- scuba diving back sprite for player in battle?
 
 "save file updater" between versions? "which version did you come from?" *does different stuff based on user choice*
 
