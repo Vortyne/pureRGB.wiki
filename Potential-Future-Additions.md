@@ -139,12 +139,12 @@ Improve learnsets
 
 GBC2 color scheme (lighter)
 
+Redo Dodrio SW back sprite
+
 ## Next Version - To be implemented
 
 Dragonair Event (Later)
 - scuba diving back sprite for player in battle?
-
-Redo Dodrio SW back sprite
 
 "save file updater" between versions? "which version did you come from?" *does different stuff based on user choice*
 
