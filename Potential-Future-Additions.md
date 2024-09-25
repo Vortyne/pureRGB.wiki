@@ -149,8 +149,6 @@ If save file updater implemented - increase PC space to 60
 
 ## Next Version - To be implemented
 
-Update github galleries
-
 Update features page
 
 BPS Patch
