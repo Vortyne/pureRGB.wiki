@@ -143,11 +143,11 @@ GBC2 color scheme (lighter)
 
 Redo Dodrio SW back sprite
 
-## Next Version - To be implemented
-
 "save file updater" between versions? "which version did you come from?" *does different stuff based on user choice*
 
 If save file updater implemented - increase PC space to 60
+
+## Next Version - To be implemented
 
 Update github galleries
 
@@ -180,7 +180,6 @@ Optionally play "won battle" music when caught pokemon?
 Custom movesets for prof oak?
 
 Tweak more spaceworld back sprites:
-- Dodrio (needs complete retooling)
 - Golduck (needs complete retooling?)
 - Aerodactyl (larger bottom jaw)
 - Scyther (scythe visible)
