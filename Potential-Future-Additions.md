@@ -151,6 +151,8 @@ If save file updater implemented - increase PC space to 60
 
 Update features page
 
+Test Playthrough
+
 BPS Patch
 
 ## Side Features (Probably will come along with other big changes in some way)
