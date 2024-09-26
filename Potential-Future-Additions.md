@@ -189,6 +189,8 @@ Fix minor things about dragonair event
 - actual animation for winter dragonair power up
 - fix underwater warp out visuals for dragonair event
 
+Poke balls have different animations / can switch which pokeball your mons are in?
+
 "How do you respond" choices in Champ Arena
 
 NPC that can buff farfetch'd/wigglytuff/lickitung. They can get stab on every type of attack. Makes them a bit more unique.
