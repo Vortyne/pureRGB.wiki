@@ -195,7 +195,7 @@ Poke balls have different animations / can switch which pokeball your mons are i
 
 BUG: hp bar color not being applied immediately sometimes
 
-BUG: status readings (PSN, PAR, etc.) not being shown immediately sometimes
+BUG: status readings (PSN, PAR, etc.) not being shown immediately sometimes (irradiated)
 
 NPC that can buff farfetch'd/wigglytuff/lickitung. They can get stab on every type of attack. Makes them a bit more unique.
 Cut content Island? (ocean to route 14 and vermilion city)
