@@ -14,7 +14,7 @@
 
 [**Pokemon Base Stats Comparison to Original**](https://docs.google.com/spreadsheets/d/1d7rXMKMQbmX_OV3Xz230vJZRo9O3Eq-e/edit?usp=sharing&ouid=101758891070768755158&rtpof=true&sd=true)
 
-[**Level Learnsets and Evolution Levels**](https://github.com/Vortyne/pureRGB/blob/master/data/pokemon/evos_moves.asm#L198) (search the name of the pokemon you want in the file)
+[**Level Learnsets and Evolution Levels**](https://github.com/Vortyne/pureRGB/blob/ff4360a31675d0ca3f810599d99d7055e4b38a71/data/pokemon/evos_moves.asm#L207) (search the name of the pokemon you want in the file)
 
 [**Move data**](https://github.com/Vortyne/pureRGB/blob/master/data/moves/moves.asm) (power, hit rate, effects, etc.)
 
