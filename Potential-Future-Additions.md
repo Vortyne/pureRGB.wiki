@@ -137,8 +137,6 @@ Saffron City (14 accessible, 9 inaccessible)
 
 Routes with not much in them of interest:
 
-Route 6
-
 Route 9
 
 Lower part of Route 10
