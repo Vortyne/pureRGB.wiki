@@ -149,6 +149,8 @@ If save file updater implemented - increase PC space to 60
 
 ## Next Version - To be implemented
 
+Add trainer tips explaining view box mode
+
 Update features page
 
 BPS Patch
