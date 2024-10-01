@@ -301,5 +301,3 @@ Route 19
 When loading a save, if you load a save into a map that has togglable overworld sprites togglable with the ICONS option in the options, if you change this option, the game won't reload them dynamically until you load another map first. In other situations they will be reloaded properly.
 
 Weird visual bug when scrolling trainers in champ arena battles
-
-If your name contains the numbers 2, 3, 4, or 5 and you fish, the ! emotion bubble will overwrite 2/3/4/5 in vram, causing "Name used Old Rod!" to look strange.
