@@ -149,11 +149,19 @@ If save file updater implemented - increase PC space to 60
 
 ## Next Version - To be implemented
 
-Add trainer tips explaining view box mode
-
-Update features page
-
 BPS Patch
+
+Release + Patch notes
+
+Release video + post (Youtube/reddit)
+
+Release news (romhacking net)
+
+Create more Cheats
+
+Sync code
+
+Comment Code
 
 ## Side Features (Probably will come along with other big changes in some way)
 
