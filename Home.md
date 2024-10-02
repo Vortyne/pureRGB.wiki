@@ -20,6 +20,8 @@
 
 [**Move data**](https://github.com/Vortyne/pureRGB/blob/master/data/moves/moves.asm) (power, hit rate, effects, etc.)
 
+[**Signature Move Data**](https://github.com/Vortyne/pureRGB/blob/master/engine/battle/remap_move_data.asm#L77) (a couple pokemon get bonus power or accuracy on some specific moves)
+
 [**Wild Pokemon Locations**](https://github.com/Vortyne/pureRGB/tree/master/data/wild/maps) (select which area you want to see the data for)
 
 [**Pokemart Data**](https://github.com/Vortyne/pureRGB/tree/master/data/items/marts) (select the mart you want to see the data for)
