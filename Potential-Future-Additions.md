@@ -1,7 +1,5 @@
 ## Next Version - To be implemented
 
-Release video + post (Youtube/reddit)
-
 Create more Cheats
 
 Sync code
