@@ -57,8 +57,6 @@ Improve other moves
 Fancy shit happens when you engage an overworld pokemon 
 - mew
 
-GBC2 color scheme (lighter)
-
 make play time hours able to go above 255?
 
 Replace semicolon in font with more useful character? Heart character?
