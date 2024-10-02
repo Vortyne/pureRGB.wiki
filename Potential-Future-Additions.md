@@ -1,4 +1,4 @@
-## Next Version - To be implemented
+## Stuff to do before starting next version
 
 Create more Cheats
 
@@ -6,21 +6,7 @@ Sync code
 
 Comment Code
 
-## Side Features (Probably will come along with other big changes in some way)
-
-Reward for completing pokedex
-
-Reward for completing movedex
-
-Reward for completing champ arena
-
-safari zone hq is useless - make something to make it less useless? 
-
-Grandma outside of gym 4 after beating erika?
-
-Add in cut beta content: Ribbon/Bow
-
-## Later version planned possible features
+## Next Version - To be implemented
 
 Learnsets in pokedex?
 
@@ -75,6 +61,24 @@ GBC2 color scheme (lighter)
 
 make play time hours able to go above 255?
 
+Replace semicolon in font with more useful character? Heart character?
+
+## Side Features (Probably will come along with other big changes in some way)
+
+Reward for completing pokedex
+
+Reward for completing movedex
+
+Reward for completing champ arena
+
+safari zone hq is useless - make something to make it less useless? 
+
+Grandma outside of gym 4 after beating erika?
+
+Add in cut beta content: Ribbon/Bow
+
+## Later version planned possible features
+
 Additional game corner games other than slots (ones that are actually fun)
 
 Option: encounter rate increase
@@ -97,8 +101,6 @@ Ability to spruce up pallet town/your house/champ room? "Beautification project"
 WARP - ghost type move - HM alternative to FLY?
 
 Level 100 trainer at very end.
-
-Replace semicolon in font with more useful character? Heart character?
 
 ### Audio stuff
 
