@@ -2,8 +2,6 @@
 
 Release video + post (Youtube/reddit)
 
-Release news (romhacking net)
-
 Create more Cheats
 
 Sync code
