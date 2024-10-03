@@ -10,6 +10,8 @@ Comment Code
 
 Learnsets in pokedex?
 
+Show Stat EXP in status menu by pressing select
+
 "Water" sounds when near fast current in seafoam.
 
 Optionally play "won battle" music when caught pokemon?
