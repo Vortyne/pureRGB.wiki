@@ -2,8 +2,6 @@
 
 Create more Cheats
 
-Sync code
-
 Comment Code
 
 ## Next Version - To be implemented
