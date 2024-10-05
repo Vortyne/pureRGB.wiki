@@ -8,6 +8,8 @@ Comment Code
 
 Learnsets in pokedex?
 
+Fix "Talk after battle" trainers like gym leaders. End of battle instead of "reset facing directions" function, call another function that loads "face the player" in. In their "talk to player script", at the end call "reset facing directions" function.
+
 Show Stat EXP in status menu by pressing select
 
 "Water" sounds when near fast current in seafoam.
