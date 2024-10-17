@@ -2,8 +2,6 @@
 
 Create more Cheats
 
-Comment Code
-
 ## Next Version - To be implemented
 
 Learnsets in pokedex?
