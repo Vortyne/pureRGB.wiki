@@ -27,6 +27,9 @@ Fix minor things about dragonair event
 - fix underwater warp out visuals for dragonair event
 
 Poke balls have different animations / can switch which pokeball your mons are in?
+- 6 pokeball types, 10 custom ones (unlockable?)
+- Can choose ball color, ball effect, ball sound effect
+- Color/effect/sound are unlocked as you progress in the game.
 
 "How do you respond" choices in Champ Arena
 
