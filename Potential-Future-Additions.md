@@ -4,6 +4,8 @@ Create more Cheats
 
 ## Next Version - To be implemented
 
+NPC that will hold on to your SILPH SCOPE in pokemon tower after finished so you don't need to carry it with your PC/bag.
+
 Learnsets in pokedex?
 
 Fix "Talk after battle" trainers like gym leaders. End of battle instead of "reset facing directions" function, call another function that loads "face the player" in. In their "talk to player script", at the end call "reset facing directions" function.
