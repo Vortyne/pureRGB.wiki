@@ -4,7 +4,7 @@ Create more Cheats
 
 ## Next Version - To be implemented
 
-NPC that will hold on to your SILPH SCOPE in pokemon tower after finished so you don't need to carry it with your PC/bag.
+Channeler NPC that will hold on to your SILPH SCOPE in pokemon tower after finished so you don't need to carry it with your PC/bag.
 
 Learnsets in pokedex?
 
