@@ -4,7 +4,7 @@ Create more Cheats
 
 ## Next Version - To be implemented
 
-Learnsets in pokedex? - turned off by default. Change setting at an NPC in pewter city. 3 Options. No learnsets, unlockable learnsets, pre-unlocked learnsets.
+Learnsets in pokedex? - turned off by default. Change setting at an NPC in pewter city. 3 Options. No learnsets, unlockable learnsets, pre-unlocked learnsets. Can "Lock in your setting"? Only possible to use this setting if you get the movedex.
 
 Fix "Talk after battle" trainers like gym leaders. End of battle instead of "reset facing directions" function, call another function that loads "face the player" in. In their "talk to player script", at the end call "reset facing directions" function.
 
