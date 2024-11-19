@@ -2,6 +2,8 @@
 
 Create more Cheats
 
+BUG: Wrong name printed when starting TORCHED battle with burn on opponent
+
 ## Next Version - To be implemented
 
 Learnsets in pokedex? - turned off by default. Change setting at an NPC in pewter city. 3 Options. No learnsets, unlockable learnsets, pre-unlocked learnsets. Can "Lock in your setting"? Only possible to use this setting if you get the movedex.
