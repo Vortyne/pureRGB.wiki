@@ -22,6 +22,9 @@ Optionally play "won battle" music when caught pokemon?
 
 Custom movesets for prof oak?
 
+Item list shows "15/30" pc item list shows "15/60"
+Box list shows  "10/20" etc.
+
 Tweak more spaceworld back sprites:
 - Golduck (needs complete retooling?)
 - Aerodactyl (larger bottom jaw)
