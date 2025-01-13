@@ -44,6 +44,8 @@ Poke balls have different animations / can switch which pokeball your mons are i
 
 "How do you respond" choices in Champ Arena
 
+Signatures moves optional
+
 BUG: hp bar color not being applied immediately sometimes
 
 BUG: status readings (PSN, PAR, etc.) not being shown immediately sometimes (irradiated)
