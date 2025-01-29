@@ -79,6 +79,8 @@ Replace semicolon in font with more useful character? Heart character?
 
 Optional title screen visual change to say PureRGB (default: off)
 
+Pokecenter nurses recognize the champ
+
 ## Side Features (Probably will come along with other big changes in some way)
 
 Reward for completing pokedex
