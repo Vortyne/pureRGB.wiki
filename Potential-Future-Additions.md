@@ -81,6 +81,8 @@ Optional title screen visual change to say PureRGB (default: off)
 
 Pokecenter nurses recognize the champ
 
+Unlockable caught indicator (from oak's aide near cycling road)
+
 ## Side Features (Probably will come along with other big changes in some way)
 
 Reward for completing pokedex
