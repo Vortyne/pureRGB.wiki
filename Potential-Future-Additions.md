@@ -25,7 +25,7 @@ Custom movesets for prof oak?
 Item list shows "15/30" pc item list shows "15/60"
 Box list shows  "10/20" etc.
 
-"Catch up mechanic" ?
+"Catch up mechanic" ? - in vermilion, celadon, and saffron, there are "catch up clubs" where you can battle with lower level pokemon to catch up really quickly in level.
 
 Tweak more spaceworld back sprites:
 - Golduck (needs complete retooling?)
