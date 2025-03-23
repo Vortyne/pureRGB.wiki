@@ -83,6 +83,8 @@ Pokecenter nurses recognize the champ
 
 Unlockable caught indicator (from oak's aide near cycling road)
 
+Filthy Slam damage increases to 130 if target is poisoned
+
 ## Side Features (Probably will come along with other big changes in some way)
 
 Reward for completing pokedex
