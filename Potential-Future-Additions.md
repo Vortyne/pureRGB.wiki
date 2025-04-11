@@ -87,6 +87,8 @@ Filthy Slam damage increases to 130 if target is poisoned
 
 Bicycle music hole glitch?
 
+Current map in continue dialog
+
 ## Side Features (Probably will come along with other big changes in some way)
 
 Reward for completing pokedex
