@@ -8,7 +8,7 @@ BUG: Burn doesn't stick in volcanos after battle?
 
 BUG: Hitmonchan has 0 PP when collected from the fighting dojo
 
-BUG: Pokedex completion can be inconsistent
+BUG: Pokedex flags can be inconsistent for some reason
 
 ## Next Version - To be implemented
 
