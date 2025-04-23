@@ -6,11 +6,11 @@ BUG: Wrong name printed when starting TORCHED battle with burn on opponent
 
 BUG: Burn doesn't stick in volcanos after battle?
 
-BUG: Hitmonchan has 0 PP when collected from the fighting dojo
-
 BUG: Pokedex flags can be inconsistent for some reason
 
 ## Next Version - To be implemented
+
+BUG: Hitmonchan has 0 PP when collected from the fighting dojo (FIXED?)
 
 Learnsets in pokedex? - turned off by default. Change setting at an NPC in pewter city. 3 Options. No learnsets, unlockable learnsets, pre-unlocked learnsets. Can "Lock in your setting"? Only possible to use this setting if you get the movedex.
 
