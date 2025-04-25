@@ -8,6 +8,8 @@ BUG: Burn doesn't stick in volcanos after battle?
 
 BUG: Pokedex flags can be inconsistent for some reason
 
+BUG: DIG TM Rocket faces wrong direction after fight occasionally
+
 ## Next Version - To be implemented
 
 BUG: Hitmonchan has 0 PP when collected from the fighting dojo (FIXED?)
