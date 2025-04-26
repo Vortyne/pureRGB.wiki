@@ -12,6 +12,8 @@ BUG: DIG TM Rocket faces wrong direction after fight occasionally
 
 Inconsistency: LT Surge trainers still talk about the locked door when you've unlocked it
 
+Route 2: door above gate needs 2 coords of entrances
+
 ## Next Version - To be implemented
 
 BUG: Hitmonchan has 0 PP when collected from the fighting dojo (FIXED?)
