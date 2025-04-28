@@ -18,6 +18,8 @@ Bookcases in game corner need to be something
 
 Mr Psychic gives psychic again - but you must defeat the fighting dojo first
 
+Psybeam TM no longer necessary -> change to razor wind?
+
 ## Next Version - To be implemented
 
 BUG: Hitmonchan has 0 PP when collected from the fighting dojo (FIXED?)
