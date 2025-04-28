@@ -16,6 +16,8 @@ Route 2: door above gate needs 2 coords of entrances
 
 Bookcases in game corner need to be something
 
+Mr Psychic gives psychic again - but you must defeat the fighting dojo first
+
 ## Next Version - To be implemented
 
 BUG: Hitmonchan has 0 PP when collected from the fighting dojo (FIXED?)
