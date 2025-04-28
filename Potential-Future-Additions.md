@@ -14,6 +14,8 @@ Inconsistency: LT Surge trainers still talk about the locked door when you've un
 
 Route 2: door above gate needs 2 coords of entrances
 
+Bookcases in game corner need to be something
+
 ## Next Version - To be implemented
 
 BUG: Hitmonchan has 0 PP when collected from the fighting dojo (FIXED?)
