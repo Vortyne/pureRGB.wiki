@@ -2,6 +2,8 @@
 
 Create more Cheats
 
+BUG: transformed opponent ditto has no pp
+
 BUG: Wrong name printed when starting TORCHED battle with burn on opponent
 
 BUG: Burn doesn't stick in volcanos after battle?
