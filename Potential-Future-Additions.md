@@ -103,7 +103,7 @@ Optional title screen visual change to say PureRGB (default: off)
 
 Pokecenter nurses recognize the champ
 
-Unlockable caught indicator (from oak's aide near cycling road)
+Unlockable town map function: what pokemon are in each area - new aide in gate west of fuchsia city, 50 pokemon. Open town map, press A on a location - will show what pokemon are there and what percentages.
 
 Filthy Slam damage increases to 130 if target is poisoned
 
