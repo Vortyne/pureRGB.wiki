@@ -127,6 +127,8 @@ Add in cut beta content: Ribbon/Bow
 
 ## Later version planned possible features
 
+Town map upgrade: info on each area / visualization (can take from pokemon pinball partially)
+
 Additional game corner games other than slots (ones that are actually fun)
 
 Option: encounter rate increase
