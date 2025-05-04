@@ -111,6 +111,8 @@ Bicycle music hole glitch?
 
 Current map in continue dialog
 
+Make bench guys actual sprites
+
 ## Side Features (Probably will come along with other big changes in some way)
 
 Reward for completing pokedex
