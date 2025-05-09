@@ -111,7 +111,21 @@ Bicycle music hole glitch?
 
 Current map in continue dialog
 
-Make bench guys actual sprites
+Make bench guys actual sprites?
+
+Disable 100% accuracy on specific mons that are crappy otherwise
+
+Hydro pump 100% accuracy on specific mons that are crappy otherwise
+
+Blizzard 100% accuracy on specific mons that are crappy otherwise
+
+Thunder 100% accuracy on specific mons that are crappy otherwise
+
+Toxic 100% accuracy on specific mons that are crappy otherwise
+
+Fire blast 100% accuracy on specific mons that are crappy otherwise
+
+Skull bash 100% accuracy on specific mons that are crappy otherwise? More accurate at full health?
 
 ## Side Features (Probably will come along with other big changes in some way)
 
