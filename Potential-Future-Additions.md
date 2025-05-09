@@ -115,9 +115,9 @@ Make bench guys actual sprites?
 
 Disable 100% accuracy on specific mons that are crappy otherwise
 
-Hydro pump 100% accuracy on specific mons that are crappy otherwise
+Hydro pump 100% accuracy on specific mons that are crappy otherwise - Dewgong?
 
-Blizzard 100% accuracy on specific mons that are crappy otherwise
+Blizzard 100% accuracy on specific mons that are crappy otherwise - Dewgong?
 
 Thunder 100% accuracy on specific mons that are crappy otherwise
 
