@@ -113,7 +113,7 @@ Current map in continue dialog
 
 Make bench guys actual sprites?
 
-Disable 100% accuracy on specific mons that are crappy otherwise
+Disable 100% accuracy on specific mons that are crappy otherwise - MrMime?
 
 Hydro pump 100% accuracy on specific mons that are crappy otherwise - Dewgong?
 
