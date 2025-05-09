@@ -125,7 +125,7 @@ Toxic 100% accuracy on specific mons that are crappy otherwise
 
 Fire blast 100% accuracy on specific mons that are crappy otherwise - Arcanine?
 
-Skull bash 100% accuracy on specific mons that are crappy otherwise? More accurate at full health?
+Skull bash 100% accuracy on specific mons that are crappy otherwise? More accurate at full health? Kabutops Aerodactyl?
 
 ## Side Features (Probably will come along with other big changes in some way)
 
