@@ -127,6 +127,12 @@ Fire blast 100% accuracy on specific mons that are crappy otherwise - Arcanine?
 
 Skull bash 100% accuracy on specific mons that are crappy otherwise? More accurate at full health? Kabutops Aerodactyl?
 
+Unlockable: Allow other moves to do the same thing as surf/strength/cut/fly outside battle?
+EG: Slash, Vicegrip, Karate Chop for cut
+EG: Waterfall, Hydro Pump for surf
+EG: Sky Attack, Razor Wind, Roost for fly
+EG: Rock Slide / Skull Bash for Strength
+
 ## Side Features (Probably will come along with other big changes in some way)
 
 Reward for completing pokedex
