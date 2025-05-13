@@ -55,6 +55,8 @@ Tweak more spaceworld back sprites:
 - Scyther (scythe visible)
 - separate back sprite for winter dragonair?
 
+Fix PKHex breaking champ arena
+
 Fix minor things about dragonair event
 - actual animation for winter dragonair power up
 - fix underwater warp out visuals for dragonair event
