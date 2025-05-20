@@ -1,4 +1,4 @@
-DEF MAX_LEARNSET_LENGTH EQUS 27
+```DEF MAX_LEARNSET_LENGTH EQUS 27
 
 GetLearnsetPointerInHL:
 	ld hl, EvosMovesPointerTable
@@ -83,4 +83,4 @@ LoadTMLearnsetIntoWram:
 	pop af
 	ld [wPokedexNum], a ; TODO: need to convert to pokemon ID?
 	ret
-
+```
