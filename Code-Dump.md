@@ -35,6 +35,7 @@ LoadLearnsetData:
 	ld a, c
 	cp MAX_LEARNSET_LENGTH x 2 + 1
 	ret z ; don't copy anything if the learnset is too long
+	ld [wDexMaxSeenMon], a
 	ld de, wLearnsetList ; TODO: declare label at wItemList
 	rst _CopyData
 	; TODO: end byte = 0?
@@ -78,6 +79,8 @@ LoadTMLearnsetIntoWram:
 	cp NUM_HMS + NUM_TMS + 1
 	assert (NUM_HMS + NUM_TMS) < 56
 	jr nz .loop
+        dec a
+	ld [wDexMaxSeenMon], a
 	xor a
 	ld [de], a ; end list with a 0
 	pop af
