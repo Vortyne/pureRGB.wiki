@@ -40,6 +40,8 @@ Fix "Talk after battle" trainers like gym leaders. End of battle instead of "res
 
 Option: Metric or Imperial
 
+Increase leech seed damage to 1/8? 1/16 on resistant pokemon, 1/8 on neutral, and 1/4 on weak?
+
 Show Stat EXP in status menu by pressing select
 
 "Water" sounds when near fast current in seafoam.
