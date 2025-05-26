@@ -26,11 +26,15 @@ Sabrina TM -> Meditate
 
 Old Man in Celadon TM -> ???
 
-## Next Version - To be implemented
+## Next Version - Already implemented
 
 BUG: Hitmonchan has 0 PP when collected from the fighting dojo (FIXED?)
 
-Learnsets in pokedex? - turned off by default. Change setting at an NPC in pewter city. 3 Options. No learnsets, unlockable learnsets, pre-unlocked learnsets. Can "Lock in your setting"? Only possible to use this setting if you get the movedex.
+Learnsets in pokedex (UI portion)
+
+## Next Version - To be implemented
+
+Learnsets in pokedex? - Enabled / disabled in world options. Locations for all 82 unlocks. Only unlockable after getting movedex. Cheat to unlock all.
 
 Fix "Talk after battle" trainers like gym leaders. End of battle instead of "reset facing directions" function, call another function that loads "face the player" in. In their "talk to player script", at the end call "reset facing directions" function.
 
