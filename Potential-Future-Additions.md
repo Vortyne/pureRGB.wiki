@@ -78,6 +78,8 @@ Poke balls have different animations / can switch which pokeball your mons are i
 
 Signatures moves optional
 
+Max repel disables encounters entirely regardless of pokemon levels
+
 BUG: hp bar color not being applied immediately sometimes
 
 BUG: status readings (PSN, PAR, etc.) not being shown immediately sometimes (irradiated)
