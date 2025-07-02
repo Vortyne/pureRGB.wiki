@@ -145,6 +145,8 @@ EG: Waterfall, Hydro Pump for surf
 EG: Sky Attack, Razor Wind, Roost for fly
 EG: Rock Slide / Skull Bash for Strength
 
+Can carry over movedex / learnsets progress to new game
+
 ## Side Features (Probably will come along with other big changes in some way)
 
 Reward for completing pokedex
