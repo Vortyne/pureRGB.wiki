@@ -147,6 +147,8 @@ EG: Rock Slide / Skull Bash for Strength
 
 Can carry over movedex / learnsets progress to new game
 
+Increase lava flow intervals by a couple frames
+
 ## Side Features (Probably will come along with other big changes in some way)
 
 Reward for completing pokedex
