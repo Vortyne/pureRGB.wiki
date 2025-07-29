@@ -12,6 +12,8 @@ BUG: Pokedex flags can be inconsistent for some reason
 
 BUG: DIG TM Rocket faces wrong direction after fight occasionally
 
+BUG: If Dragonair faints and you rebattle cloyster in winter dragonair area you can use rest of team.
+
 Inconsistency: LT Surge trainers still talk about the locked door when you've unlocked it
 
 Route 2: door above gate needs 2 coords of entrances
