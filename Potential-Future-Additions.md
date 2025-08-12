@@ -82,6 +82,8 @@ Signatures moves optional
 
 Max repel disables encounters entirely regardless of pokemon levels
 
+BUG: In seafoam one rock in the upper rock wall isn't shown in some situation
+
 BUG: hp bar color not being applied immediately sometimes
 
 BUG: status readings (PSN, PAR, etc.) not being shown immediately sometimes (irradiated)
