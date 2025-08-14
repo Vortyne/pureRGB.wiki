@@ -8,8 +8,6 @@ BUG: Wrong name printed when starting TORCHED battle with burn on opponent
 
 BUG: Burn doesn't stick in volcanos after battle?
 
-BUG: Pokedex flags can be inconsistent for some reason
-
 BUG: DIG TM Rocket faces wrong direction after fight occasionally
 
 BUG: If Dragonair faints and you rebattle cloyster in winter dragonair area you can use rest of team.
@@ -33,6 +31,8 @@ Old Man in Celadon TM -> ???
 BUG: Hitmonchan has 0 PP when collected from the fighting dojo (FIXED?)
 
 Learnsets in pokedex (UI portion)
+
+BUG: Ghost Marowak Event can mess up seen/caught flags
 
 ## Next Version - To be implemented
 
