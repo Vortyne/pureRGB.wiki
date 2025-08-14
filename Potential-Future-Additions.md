@@ -14,6 +14,8 @@ BUG: If Dragonair faints and you rebattle cloyster in winter dragonair area you 
 
 BUG: Prevent dragonair from evolving in cloyster battle
 
+BUG: In seafoam one rock in the upper rock wall isn't shown in some situation
+
 Inconsistency: LT Surge trainers still talk about the locked door when you've unlocked it
 
 Route 2: door above gate needs 2 coords of entrances
@@ -83,8 +85,6 @@ Poke balls have different animations / can switch which pokeball your mons are i
 Signatures moves optional
 
 Max repel disables encounters entirely regardless of pokemon levels
-
-BUG: In seafoam one rock in the upper rock wall isn't shown in some situation
 
 BUG: hp bar color not being applied immediately sometimes
 
