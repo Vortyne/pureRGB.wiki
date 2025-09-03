@@ -2,8 +2,6 @@
 
 Create more Cheats
 
-BUG: Burn doesn't stick in volcanos after battle?
-
 BUG: Wrong name printed when starting TORCHED battle with burn on opponent
 
 BUG: Moves not logged in movedex due to animations turned off?
@@ -29,6 +27,8 @@ Sabrina TM -> Meditate
 Old Man in Celadon TM -> ???
 
 ## Next Version - Already implemented
+
+BUG: Burn doesn't stick in volcanos after battle?
 
 BUG: Prevent dragonair from evolving in cloyster battle
 
