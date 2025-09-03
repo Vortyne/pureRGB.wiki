@@ -2,21 +2,17 @@
 
 Create more Cheats
 
-BUG: transformed opponent ditto has no pp
+BUG: Burn doesn't stick in volcanos after battle?
 
 BUG: Wrong name printed when starting TORCHED battle with burn on opponent
 
-BUG: Burn doesn't stick in volcanos after battle?
+BUG: Moves not logged in movedex due to animations turned off?
+
+BUG: transformed opponent ditto has no pp
 
 BUG: DIG TM Rocket faces wrong direction after fight occasionally
 
-BUG: If Dragonair faints and you rebattle cloyster in winter dragonair area you can use rest of team.
-
-BUG: Prevent dragonair from evolving in cloyster battle
-
 BUG: In seafoam one rock in the upper rock wall isn't shown in some situation
-
-BUG: Moves not logged in movedex due to animations turned off?
 
 Inconsistency: LT Surge trainers still talk about the locked door when you've unlocked it
 
@@ -33,6 +29,10 @@ Sabrina TM -> Meditate
 Old Man in Celadon TM -> ???
 
 ## Next Version - Already implemented
+
+BUG: Prevent dragonair from evolving in cloyster battle
+
+BUG: If Dragonair faints and you rebattle cloyster in winter dragonair area you can use rest of team.
 
 BUG: Hitmonchan has 0 PP when collected from the fighting dojo (FIXED?)
 
