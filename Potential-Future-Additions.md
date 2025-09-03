@@ -36,9 +36,9 @@ BUG: If Dragonair faints and you rebattle cloyster in winter dragonair area you 
 
 BUG: Hitmonchan has 0 PP when collected from the fighting dojo (FIXED?)
 
-Learnsets in pokedex (UI portion)
-
 BUG: Ghost Marowak Event can mess up seen/caught flags
+
+Learnsets in pokedex (UI portion)
 
 ## Next Version - To be implemented
 
