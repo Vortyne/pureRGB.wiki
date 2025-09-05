@@ -28,16 +28,6 @@ Old Man in Celadon TM -> ???
 
 ## Next Version - Already implemented
 
-BUG: Burn doesn't stick in volcanos after battle?
-
-BUG: Prevent dragonair from evolving in cloyster battle
-
-BUG: If Dragonair faints and you rebattle cloyster in winter dragonair area you can use rest of team.
-
-BUG: Hitmonchan has 0 PP when collected from the fighting dojo (FIXED?)
-
-BUG: Ghost Marowak Event can mess up seen/caught flags
-
 Learnsets in pokedex (UI portion)
 
 ## Next Version - To be implemented
