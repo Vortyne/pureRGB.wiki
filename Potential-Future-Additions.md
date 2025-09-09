@@ -1,3 +1,5 @@
+# Hello, this is john_pureRGB
+
 ## Stuff to do before starting next version
 
 Create more Cheats
