@@ -40,6 +40,8 @@ Option: Metric or Imperial
 
 Sound when bill enters teleporter
 
+Music during in-game trades?
+
 Acid has 50% chance to lower attack or defense always does one or the other.
 
 Increase leech seed damage to 1/8? 1/16 on resistant pokemon, 1/8 on neutral, and 3/16 on weak?
