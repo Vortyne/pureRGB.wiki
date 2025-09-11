@@ -56,6 +56,8 @@ Show Stat EXP in status menu by pressing select
 
 Optionally play "won battle" music when caught pokemon?
 
+Select to switch pokemon in party menu
+
 Custom movesets for prof oak?
 
 Item list shows "15/30" pc item list shows "15/60"
