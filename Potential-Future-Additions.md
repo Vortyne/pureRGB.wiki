@@ -12,6 +12,8 @@ BUG: DIG TM Rocket faces wrong direction after fight occasionally
 
 BUG: In seafoam one rock in the upper rock wall isn't shown in some situation
 
+BUG: Fast pokemon center nurse can wait for fade out
+
 Inconsistency: LT Surge trainers still talk about the locked door when you've unlocked it
 
 Route 2: door above gate needs 2 coords of entrances
