@@ -151,6 +151,8 @@ Can carry over movedex / learnsets progress to new game
 
 Increase lava flow intervals by a couple frames
 
+Improve/Lengthen Safari Zone Music
+
 ## Side Features (Probably will come along with other big changes in some way)
 
 Reward for completing pokedex
@@ -205,8 +207,6 @@ WARP - ghost type move - HM alternative to FLY?
 Level 100 trainer at very end.
 
 ### Audio stuff
-
-Improve/Lengthen Safari Zone Music
 
 Add new seafoam islands music? -> incorporates pinball seel theme "ocean wave drum sounds"
 
