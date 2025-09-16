@@ -92,18 +92,6 @@ BUG: hp bar color not being applied immediately sometimes
 
 BUG: status readings (PSN, PAR, etc.) not being shown immediately sometimes (irradiated)
 
-NPC that can buff farfetch'd/wigglytuff/lickitung. They can get stab on every type of attack. Makes them a bit more unique.
-Cut content Island? (ocean to route 14 and vermilion city)
--> old lady on island. messed up house. Her husband is gone. Wants you to play their music to people around the world. Uses unused trade theme. Starts with only one channel of it playing at low tempo. As you help her in multiple ways plays other channels of the track.
-Farfetch'd helps grow some crops.
-Lickitung helps keep bugs away from flowers outside by eating them.
-Wigglytuff sings with her the second part of the song.
-
-Move sunbathing person to vermilion seaway - can rest on a chair for a buff to one pokemon's experience gain
-
-- beta hermit sprite?
-- beta "mysterious masked character" sprite?
-
 Improve other moves
 - Differentiate minimize / double team?
 - differentiate smokescreen / sand attack?
@@ -178,6 +166,18 @@ Grandma outside of gym 4 after beating erika?
 Add in cut beta content: Ribbon/Bow
 
 ## Later version planned possible features
+
+NPC that can buff farfetch'd/wigglytuff/lickitung. They can get stab on every type of attack. Makes them a bit more unique.
+Cut content Island? (ocean to route 14 and vermilion city)
+-> old lady on island. messed up house. Her husband is gone. Wants you to play their music to people around the world. Uses unused trade theme. Starts with only one channel of it playing at low tempo. As you help her in multiple ways plays other channels of the track.
+Farfetch'd helps grow some crops.
+Lickitung helps keep bugs away from flowers outside by eating them.
+Wigglytuff sings with her the second part of the song.
+
+Move sunbathing person to vermilion seaway - can rest on a chair for a buff to one pokemon's experience gain
+
+- beta hermit sprite?
+- beta "mysterious masked character" sprite?
 
 Town map upgrade: info on each area / visualization (can take from pokemon pinball partially)
 
