@@ -101,6 +101,7 @@ Improve other moves
 - reinstate razor wind with different effect?
 - Improve THRASH on primeape?
 - screech?
+- better lovely kiss sound effect?
 
 Fancy shit happens when you engage an overworld pokemon 
 - mew
