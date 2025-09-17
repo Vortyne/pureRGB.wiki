@@ -73,6 +73,8 @@ Tweak more spaceworld back sprites:
 
 Fix PKHex breaking champ arena
 
+BUG: Event flag sprite options values don't stay set properly when starting a new game from previous values
+
 Fix minor things about dragonair event
 - actual animation for winter dragonair power up
 - fix underwater warp out visuals for dragonair event
