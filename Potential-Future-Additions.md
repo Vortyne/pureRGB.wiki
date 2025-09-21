@@ -73,6 +73,8 @@ Tweak more spaceworld back sprites:
 
 Fix PKHex breaking champ arena
 
+BUG: Picking up an item immediately after encountering a pokemon in instant text mode will not play the sound
+
 BUG: Event flag sprite options values don't stay set properly when starting a new game from previous values
 
 Fix minor things about dragonair event
