@@ -36,7 +36,7 @@ Learnsets - Locations for all 82 unlocks. Only unlockable after getting movedex.
 
 ## Next Version - To be implemented
 
-Learnsets in pokedex? - Enabled / disabled in world options. Cheat to unlock all.
+Learnsets in pokedex? - Cheat to unlock all. Cannot unlock if disabled or no movedex
 
 Fix "Talk after battle" trainers like gym leaders. End of battle instead of "reset facing directions" function, call another function that loads "face the player" in. In their "talk to player script", at the end call "reset facing directions" function.
 
