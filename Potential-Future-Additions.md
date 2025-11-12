@@ -32,7 +32,7 @@ Old Man in Celadon TM -> ???
 
 Learnsets in pokedex (UI portion)
 
-Learnsets - Locations for all 82 unlocks. Only unlockable after getting movedex.
+Learnsets - Locations for all 82 unlocks. Only unlockable after getting movedex. Turn on/off in options.
 
 ## Next Version - To be implemented
 
