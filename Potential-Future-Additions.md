@@ -46,9 +46,13 @@ Sound when bill enters teleporter
 
 Acid has 50% chance to lower attack or defense always does one or the other.
 
-## Next Version - To be implemented
+Increase leech seed damage
+- 1/8 per turn on pokemon who take neutral damage from GRASS attacks
+- 1/16 per turn on pokemon who resist GRASS attacks
+- 3/16 per turn on pokemon who are weak to GRASS attacks
+- None of these changes apply if the opponent is both BADLY POISONED and SEEDED. In this case the game combines the two with increasing damage in the exact same way as the original game. (Leech Seed + Toxic glitch)
 
-Increase leech seed damage to 1/8? 1/16 on resistant pokemon, 1/8 on neutral, and 3/16 on weak?
+## Next Version - To be implemented
 
 Show Stat EXP in status menu by pressing select
 
