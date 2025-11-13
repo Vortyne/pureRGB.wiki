@@ -40,11 +40,11 @@ BUG: Event flag sprite options values don't stay set properly when starting a ne
 
 Reduce flashing option
 
-Music during in-game trades?
-
-## Next Version - To be implemented
+Music during in-game trades (Route 3 beta version / Evolution music)
 
 Sound when bill enters teleporter
+
+## Next Version - To be implemented
 
 Acid has 50% chance to lower attack or defense always does one or the other.
 
