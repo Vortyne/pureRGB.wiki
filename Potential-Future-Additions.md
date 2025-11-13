@@ -34,19 +34,21 @@ Learnsets in pokedex (UI portion)
 
 Learnsets - Locations for all 82 unlocks. Only unlockable after getting movedex. Turn on/off in options.
 
+Option: Metric or Imperial
+
+BUG: Event flag sprite options values don't stay set properly when starting a new game from previous values
+
+Reduce flashing option
+
 ## Next Version - To be implemented
 
 Learnsets in pokedex? - Cheat to unlock all. Cannot unlock if disabled or no movedex
 
 Fix "Talk after battle" trainers like gym leaders. End of battle instead of "reset facing directions" function, call another function that loads "face the player" in. In their "talk to player script", at the end call "reset facing directions" function.
 
-Option: Metric or Imperial
-
 Sound when bill enters teleporter
 
 Music during in-game trades?
-
-Pokemon Graphs! In lavender town house.
 
 Acid has 50% chance to lower attack or defense always does one or the other.
 
@@ -76,8 +78,6 @@ Tweak more spaceworld back sprites:
 Fix PKHex breaking champ arena
 
 BUG: Picking up an item immediately after encountering a pokemon in instant text mode will not play the sound
-
-BUG: Event flag sprite options values don't stay set properly when starting a new game from previous values
 
 Fix minor things about dragonair event
 - actual animation for winter dragonair power up
@@ -126,8 +126,6 @@ Bicycle music hole glitch?
 
 Current map in continue dialog
 
-Make bench guys actual sprites?
-
 Disable 100% accuracy on specific mons that are crappy otherwise - MrMime?
 
 Hydro pump 100% accuracy on specific mons that are crappy otherwise - Golduck? Omastar?
@@ -161,8 +159,6 @@ Increase lava flow intervals by a couple frames
 Improve/Lengthen Safari Zone Music
 
 Guy in Saffron can teach alakazam one of the elemental punches if you do something specific, can only choose one of them
-
-Reduce flashing option
 
 ## Side Features (Probably will come along with other big changes in some way)
 
