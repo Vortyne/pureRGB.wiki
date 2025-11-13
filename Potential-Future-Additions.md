@@ -32,7 +32,7 @@ Old Man in Celadon TM -> ???
 
 Learnsets in pokedex (UI portion)
 
-Learnsets - Locations for all 82 unlocks. Only unlockable after getting movedex. Turn on/off in options.
+Learnsets - Locations for all 82 unlocks. Only unlockable after getting movedex. Turn on/off in options. Cheat to unlock all. 
 
 Option: Metric or Imperial
 
@@ -41,10 +41,6 @@ BUG: Event flag sprite options values don't stay set properly when starting a ne
 Reduce flashing option
 
 ## Next Version - To be implemented
-
-Learnsets in pokedex? - Cheat to unlock all. Cannot unlock if disabled or no movedex
-
-Fix "Talk after battle" trainers like gym leaders. End of battle instead of "reset facing directions" function, call another function that loads "face the player" in. In their "talk to player script", at the end call "reset facing directions" function.
 
 Sound when bill enters teleporter
 
@@ -151,6 +147,8 @@ EG: Slash, Vicegrip, Karate Chop for cut
 EG: Waterfall, Hydro Pump for surf
 EG: Sky Attack, Razor Wind, Roost for fly
 EG: Rock Slide / Skull Bash for Strength
+
+Fix "Talk after battle" trainers like gym leaders. End of battle instead of "reset facing directions" function, call another function that loads "face the player" in. In their "talk to player script", at the end call "reset facing directions" function.
 
 Can carry over movedex / learnsets progress to new game
 
