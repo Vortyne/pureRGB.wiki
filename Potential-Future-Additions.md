@@ -162,6 +162,8 @@ Improve/Lengthen Safari Zone Music
 
 Guy in Saffron can teach alakazam one of the elemental punches if you do something specific, can only choose one of them
 
+Softboiled to Arbok instead of Withdraw?
+
 ## Side Features (Probably will come along with other big changes in some way)
 
 Reward for completing pokedex
