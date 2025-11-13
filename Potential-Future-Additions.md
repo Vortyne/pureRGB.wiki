@@ -44,9 +44,9 @@ Music during in-game trades (Route 3 beta version / Evolution music)
 
 Sound when bill enters teleporter
 
-## Next Version - To be implemented
-
 Acid has 50% chance to lower attack or defense always does one or the other.
+
+## Next Version - To be implemented
 
 Increase leech seed damage to 1/8? 1/16 on resistant pokemon, 1/8 on neutral, and 3/16 on weak?
 
