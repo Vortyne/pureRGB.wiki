@@ -52,9 +52,9 @@ Increase leech seed damage
 - 3/16 per turn on pokemon who are weak to GRASS attacks
 - None of these changes apply if the opponent is both BADLY POISONED and SEEDED. In this case the game combines the two with increasing damage in the exact same way as the original game. (Leech Seed + Toxic glitch)
 
-## Next Version - To be implemented
-
 Show Stat EXP in status menu by pressing select
+
+## Next Version - To be implemented
 
 "Water" sounds when near fast current in seafoam.
 
