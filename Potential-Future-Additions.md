@@ -56,11 +56,11 @@ Show Stat EXP in status menu by pressing select
 
 "Water" sounds when near fast current in seafoam.
 
+Select to switch pokemon in party menu
+
 ## Next Version - To be implemented
 
 Optionally play "won battle" music when caught pokemon?
-
-Select to switch pokemon in party menu
 
 Custom movesets for prof oak?
 
