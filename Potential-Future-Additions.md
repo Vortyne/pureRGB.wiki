@@ -64,8 +64,6 @@ Item list shows "15/30" pc item list shows "15/60"
 
 Optionally play "won battle" music when caught pokemon?
 
-Custom movesets for prof oak?
-
 "Catch up mechanic" ? - in vermilion, celadon, and saffron, there are "catch up clubs" where you can battle with lower level pokemon to catch up really quickly in level.
 
 Tweak more spaceworld back sprites:
