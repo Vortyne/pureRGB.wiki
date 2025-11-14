@@ -62,8 +62,6 @@ Item list shows "15/30" pc item list shows "15/60"
 
 ## Next Version - To be implemented
 
-Optionally play "won battle" music when caught pokemon?
-
 "Catch up mechanic" ? - in vermilion, celadon, and saffron, there are "catch up clubs" where you can battle with lower level pokemon to catch up really quickly in level.
 
 Tweak more spaceworld back sprites:
@@ -230,6 +228,8 @@ route 3 early music gate usage
 3. underground path entrances
 
 "rare pokemon" battle music?
+
+Optionally play "won battle" music when caught pokemon?
 
 ## Notes
 
