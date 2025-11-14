@@ -58,14 +58,13 @@ Show Stat EXP in status menu by pressing select
 
 Select to switch pokemon in party menu
 
+Item list shows "15/30" pc item list shows "15/60"
+
 ## Next Version - To be implemented
 
 Optionally play "won battle" music when caught pokemon?
 
 Custom movesets for prof oak?
-
-Item list shows "15/30" pc item list shows "15/60"
-Box list shows  "10/20" etc.
 
 "Catch up mechanic" ? - in vermilion, celadon, and saffron, there are "catch up clubs" where you can battle with lower level pokemon to catch up really quickly in level.
 
