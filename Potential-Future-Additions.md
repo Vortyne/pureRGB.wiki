@@ -54,9 +54,9 @@ Increase leech seed damage
 
 Show Stat EXP in status menu by pressing select
 
-## Next Version - To be implemented
-
 "Water" sounds when near fast current in seafoam.
+
+## Next Version - To be implemented
 
 Optionally play "won battle" music when caught pokemon?
 
