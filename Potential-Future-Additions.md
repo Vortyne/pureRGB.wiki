@@ -159,6 +159,8 @@ Guy in Saffron can teach alakazam one of the elemental punches if you do somethi
 
 Softboiled to Arbok instead of Withdraw?
 
+Combine into 1 version?
+
 ## Side Features (Probably will come along with other big changes in some way)
 
 Reward for completing pokedex
