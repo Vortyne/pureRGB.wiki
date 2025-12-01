@@ -65,7 +65,6 @@ Item list shows "15/30" pc item list shows "15/60"
 ## Next Version - To be implemented
 
 Tweak more spaceworld back sprites:
-- Golduck (needs complete retooling?)
 - Aerodactyl (larger bottom jaw)
 - Scyther (scythe visible)
 - separate back sprite for winter dragonair?
