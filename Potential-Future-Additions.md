@@ -162,6 +162,8 @@ Softboiled to Arbok instead of Withdraw?
 
 Combine into 1 version?
 
+Volcanic Magmar + Winter Dragonair original back sprites?
+
 ## Side Features (Probably will come along with other big changes in some way)
 
 Reward for completing pokedex
