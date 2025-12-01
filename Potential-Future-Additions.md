@@ -60,9 +60,9 @@ Select to switch pokemon in party menu
 
 Item list shows "15/30" pc item list shows "15/60"
 
-## Next Version - To be implemented
-
 "Catch up mechanic" ? - in vermilion, celadon, and saffron, there are "catch up clubs" where you can battle with lower level pokemon to catch up really quickly in level.
+
+## Next Version - To be implemented
 
 Tweak more spaceworld back sprites:
 - Golduck (needs complete retooling?)
