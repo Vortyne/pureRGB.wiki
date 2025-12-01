@@ -65,13 +65,9 @@ Item list shows "15/30" pc item list shows "15/60"
 Tweak more spaceworld back sprites:
 - Aerodactyl (larger bottom jaw)
 - Scyther (scythe visible)
+- unique back sprite for winter dragonair
 
 ## Next Version - To be implemented
-
-Tweak more spaceworld back sprites:
-- separate back sprite for winter dragonair?
-
-Fix PKHex breaking champ arena
 
 BUG: Picking up an item immediately after encountering a pokemon in instant text mode will not play the sound
 
