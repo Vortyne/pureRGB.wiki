@@ -64,11 +64,11 @@ Item list shows "15/30" pc item list shows "15/60"
 
 Tweak more spaceworld back sprites:
 - Aerodactyl (larger bottom jaw)
+- Scyther (scythe visible)
 
 ## Next Version - To be implemented
 
 Tweak more spaceworld back sprites:
-- Scyther (scythe visible)
 - separate back sprite for winter dragonair?
 
 Fix PKHex breaking champ arena
