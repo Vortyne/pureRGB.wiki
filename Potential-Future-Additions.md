@@ -67,9 +67,9 @@ Tweak more spaceworld back sprites:
 - Scyther (scythe visible)
 - unique back sprite for winter dragonair
 
-## Next Version - To be implemented
-
 BUG: Picking up an item immediately after encountering a pokemon in instant text mode will not play the sound
+
+## Next Version - To be implemented
 
 Fix minor things about dragonair event
 - actual animation for winter dragonair power up
