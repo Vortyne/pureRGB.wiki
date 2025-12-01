@@ -75,18 +75,12 @@ Fix minor things about dragonair event
 - actual animation for winter dragonair power up
 - fix underwater warp out visuals for dragonair event
 
+Max repel disables encounters entirely regardless of pokemon levels
+
 Poke balls have different animations / can switch which pokeball your mons are in?
 - 6 pokeball types, 10 custom ones (unlockable?)
 - Can choose ball color, ball effect, ball sound effect
 - Color/effect/sound are unlocked as you progress in the game.
-
-"How do you respond" choices in Champ Arena
-
-Signatures moves optional
-
-Max repel disables encounters entirely regardless of pokemon levels
-
-BUG: hp bar color not being applied immediately sometimes
 
 BUG: status readings (PSN, PAR, etc.) not being shown immediately sometimes (irradiated)
 
@@ -158,6 +152,8 @@ Softboiled to Arbok instead of Withdraw?
 
 Combine into 1 version?
 
+Signatures moves optional
+
 Volcanic Magmar + Winter Dragonair original back sprites?
 
 ## Side Features (Probably will come along with other big changes in some way)
@@ -175,6 +171,10 @@ Grandma outside of gym 4 after beating erika?
 Add in cut beta content: Ribbon/Bow
 
 ## Later version planned possible features
+
+BUG: hp bar color not being applied immediately sometimes
+
+"How do you respond" choices in Champ Arena
 
 NPC that can buff farfetch'd/wigglytuff/lickitung. They can get stab on every type of attack. Makes them a bit more unique.
 Cut content Island? (ocean to route 14 and vermilion city)
