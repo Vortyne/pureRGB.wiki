@@ -72,9 +72,9 @@ BUG: Picking up an item immediately after encountering a pokemon in instant text
 Fix minor things about dragonair event
 - actual animation for winter dragonair power up
 
-## Next Version - To be implemented
-
 Max repel disables encounters entirely regardless of pokemon levels
+
+## Next Version - To be implemented
 
 Poke balls have different animations / can switch which pokeball your mons are in?
 - 6 pokeball types, 10 custom ones (unlockable?)
