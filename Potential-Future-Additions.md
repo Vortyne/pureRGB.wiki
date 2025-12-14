@@ -155,6 +155,8 @@ Signatures moves optional
 
 Volcanic Magmar + Winter Dragonair original back sprites?
 
+Remove/change learnset papers if feature is turned off
+
 ## Side Features (Probably will come along with other big changes in some way)
 
 Reward for completing pokedex
