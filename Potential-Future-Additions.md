@@ -237,9 +237,9 @@ Optionally play "won battle" music when caught pokemon?
 
 Places with empty houses:
 
-Cerulean City (2)
+Cerulean City (1)
 
-Vermilion City (2)
+Vermilion City (1)
 
 Celadon City (11)
 
