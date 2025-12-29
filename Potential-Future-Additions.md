@@ -74,12 +74,22 @@ Fix minor things about dragonair event
 
 Max repel disables encounters entirely regardless of pokemon levels
 
+Custom Pokeballs
+- Animations for 16 customizable pokeballs
+- 16 choices for "Poof" animation
+- 16 choices for "Throw" animation
+- 16 choices for color options
+- 16 "Poof sound" options
+- 16 choices for "Poof particle" graphics
+- Ball designer's house (cerulean city)
+
 ## Next Version - To be implemented
 
-Poke balls have different animations / can switch which pokeball your mons are in?
-- 6 pokeball types, 10 custom ones (unlockable?)
-- Can choose ball color, ball effect, ball sound effect
-- Color/effect/sound are unlocked as you progress in the game.
+Custom Pokeballs
+- Ball designer's house scripting
+- Menu for changing which pokeball a pokemon is in
+- Menus for customizing custom balls
+- Methods of unlocking custom balls as you progress through the game with the new CAMERA item.
 
 BUG: status readings (PSN, PAR, etc.) not being shown immediately sometimes (irradiated)
 
