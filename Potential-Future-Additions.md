@@ -82,13 +82,13 @@ Custom Pokeballs
 - 16 "Poof sound" options
 - 16 choices for "Poof particle" graphics
 - Ball designer's house (cerulean city)
+- Menus for customizing custom balls
 
 ## Next Version - To be implemented
 
 Custom Pokeballs
 - Ball designer's house scripting
 - Menu for changing which pokeball a pokemon is in
-- Menus for customizing custom balls
 - Methods of unlocking custom balls as you progress through the game with the new CAMERA item.
 
 BUG: status readings (PSN, PAR, etc.) not being shown immediately sometimes (irradiated)
