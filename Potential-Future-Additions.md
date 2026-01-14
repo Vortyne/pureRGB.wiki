@@ -185,6 +185,8 @@ Add in cut beta content: Ribbon/Bow
 
 ## Later version planned possible features
 
+Multi color ball instead of "volcano" color ball -> set up 4 palettes in oam and cycle between during ball toss/poof anims
+
 BUG: hp bar color not being applied immediately sometimes
 
 "How do you respond" choices in Champ Arena
