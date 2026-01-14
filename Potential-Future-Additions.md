@@ -261,8 +261,6 @@ Routes with not much in them of interest:
 
 Route 9
 
-Lower part of Route 10
-
 Route 13 sort of
 
 Route 14
