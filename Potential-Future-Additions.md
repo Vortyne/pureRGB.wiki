@@ -84,6 +84,8 @@ Custom Pokeballs
 - Ball designer's house (cerulean city)
 - Menus for customizing custom balls
 
+Bring back learnable Metronome
+
 ## Next Version - To be implemented
 
 Custom Pokeballs
@@ -139,7 +141,7 @@ Static Snag -> Siphon Snag - move that can heal status of your mon while doing d
 
 Heat rush more useful?
 
-Bring back Razor Wind, Metronome, and Mega Punch TMs?
+Bring back Razor Wind, and Mega Punch TMs?
 
 Unlockable: Allow other moves to do the same thing as surf/strength/cut/fly outside battle?
 EG: Slash, Vicegrip, Karate Chop for cut
