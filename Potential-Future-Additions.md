@@ -170,6 +170,8 @@ Volcanic Magmar + Winter Dragonair original back sprites?
 
 Remove/change learnset papers if feature is turned off
 
+Remove sprite compression?
+
 ## Side Features (Probably will come along with other big changes in some way)
 
 Reward for completing pokedex
