@@ -83,15 +83,16 @@ Custom Pokeballs
 - 16 choices for "Poof particle" graphics
 - Ball designer's house (cerulean city)
 - Menus for customizing custom balls
+- Ball designer's house scripting
+- Menu for changing which pokeball a pokemon is in
+- Methods of unlocking custom balls as you progress through the game with the new CAMERA item.
 
 Bring back learnable Metronome
 
 ## Next Version - To be implemented
 
 Custom Pokeballs
-- Ball designer's house scripting
-- Menu for changing which pokeball a pokemon is in
-- Methods of unlocking custom balls as you progress through the game with the new CAMERA item.
+- testing
 
 BUG: status readings (PSN, PAR, etc.) not being shown immediately sometimes (irradiated)
 
