@@ -138,6 +138,8 @@ Fire blast 100% accuracy on specific mons that are crappy otherwise - Arcanine?
 
 Skull bash 100% accuracy on specific mons that are crappy otherwise? More accurate at full health? Kabutops Aerodactyl?
 
+Extra punch damage on hitmonchan for elemental punches
+
 Static Snag -> Siphon Snag - move that can heal status of your mon while doing damage, and will heal random party pokemon status if user has none
 
 Heat rush more useful?
