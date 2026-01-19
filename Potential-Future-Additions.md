@@ -176,6 +176,8 @@ Remove sprite compression?
 
 BUG: status readings (PSN, PAR, etc.) not being shown immediately sometimes (irradiated)
 
+Remove roof tiles to warp to ss anne
+
 ## Side Features (Probably will come along with other big changes in some way)
 
 Reward for completing pokedex
