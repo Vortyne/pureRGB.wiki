@@ -95,6 +95,8 @@ Differentiate smokescreen / sand attack
 - sand attack doesn't affect ground or flying pokemon
 - smokescreen doesn't affect fire pokemon
 
+Scrolling through learnset menu is laggy on SGB
+
 Fancy shit happens when you engage an overworld pokemon 
 - mew
 
