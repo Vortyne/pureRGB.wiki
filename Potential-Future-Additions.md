@@ -89,6 +89,8 @@ Custom Pokeballs
 
 Bring back learnable Metronome
 
+Mew encounter bubble animation
+
 ## Next Version - To be implemented
 
 Differentiate smokescreen / sand attack
@@ -96,9 +98,6 @@ Differentiate smokescreen / sand attack
 - smokescreen doesn't affect fire pokemon
 
 Scrolling through learnset menu is laggy on SGB
-
-Fancy shit happens when you engage an overworld pokemon 
-- mew
 
 make play time hours able to go above 255?
 
