@@ -91,19 +91,9 @@ Bring back learnable Metronome
 
 ## Next Version - To be implemented
 
-Custom Pokeballs
-- testing
-
-BUG: status readings (PSN, PAR, etc.) not being shown immediately sometimes (irradiated)
-
-Improve other moves
-- Differentiate minimize / double team?
-- differentiate smokescreen / sand attack?
-- bone club needs to be slightly more useful possibly
-- reinstate razor wind with different effect?
-- Improve THRASH on primeape?
-- screech?
-- better lovely kiss sound effect?
+Differentiate smokescreen / sand attack
+- sand attack doesn't affect ground or flying pokemon
+- smokescreen doesn't affect fire pokemon
 
 Fancy shit happens when you engage an overworld pokemon 
 - mew
@@ -172,7 +162,17 @@ Volcanic Magmar + Winter Dragonair original back sprites?
 
 Remove/change learnset papers if feature is turned off
 
+Improve other moves
+- Differentiate minimize / double team?
+- bone club needs to be slightly more useful possibly
+- reinstate razor wind with different effect?
+- Improve THRASH on primeape?
+- screech?
+- better lovely kiss sound effect?
+
 Remove sprite compression?
+
+BUG: status readings (PSN, PAR, etc.) not being shown immediately sometimes (irradiated)
 
 ## Side Features (Probably will come along with other big changes in some way)
 
