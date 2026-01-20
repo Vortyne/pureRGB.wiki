@@ -97,9 +97,9 @@ Differentiate smokescreen / sand attack
 
 Improve List Menu navigation speed
 
-## Next Version - To be implemented
-
 make play time hours able to go above 255?
+
+## Next Version - To be implemented
 
 Replace semicolon in font with more useful character? Heart character?
 
