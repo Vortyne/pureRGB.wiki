@@ -101,10 +101,6 @@ make play time hours able to go above 255?
 
 ## Next Version - To be implemented
 
-Replace semicolon in font with more useful character? Heart character?
-
-Optional title screen visual change to say PureRGB (default: off)
-
 Pokecenter nurses recognize the champ
 
 Unlockable town map function: what pokemon are in each area - new aide in gate west of fuchsia city, 50 pokemon. Open town map, press A on a location - will show what pokemon are there and what percentages.
@@ -171,11 +167,15 @@ Improve other moves
 - screech?
 - better lovely kiss sound effect?
 
+Optional title screen visual change to say PureRGB (default: off)
+
 Remove sprite compression?
 
 BUG: status readings (PSN, PAR, etc.) not being shown immediately sometimes (irradiated)
 
 Remove roof tiles to warp to ss anne
+
+Replace semicolon in font with more useful character? Heart character?
 
 ## Side Features (Probably will come along with other big changes in some way)
 
