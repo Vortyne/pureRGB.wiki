@@ -103,8 +103,6 @@ make play time hours able to go above 255?
 
 Pokecenter nurses recognize the champ
 
-Unlockable town map function: what pokemon are in each area - new aide in gate west of fuchsia city, 50 pokemon. Open town map, press A on a location - will show what pokemon are there and what percentages.
-
 Filthy Slam damage increases to 130 if target is poisoned
 
 Bicycle music hole glitch?
@@ -132,6 +130,8 @@ Static Snag -> Siphon Snag - move that can heal status of your mon while doing d
 Heat rush more useful?
 
 Bring back Razor Wind, and Mega Punch TMs?
+
+Unlockable town map function: what pokemon are in each area - new aide in gate west of fuchsia city, 50 pokemon. Open town map, press A on a location - will show what pokemon are there and what percentages.
 
 Unlockable: Allow other moves to do the same thing as surf/strength/cut/fly outside battle?
 EG: Slash, Vicegrip, Karate Chop for cut
