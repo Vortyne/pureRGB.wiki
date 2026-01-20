@@ -91,11 +91,11 @@ Bring back learnable Metronome
 
 Mew encounter bubble animation
 
-## Next Version - To be implemented
-
 Differentiate smokescreen / sand attack
 - sand attack doesn't affect ground or flying pokemon
 - smokescreen doesn't affect fire pokemon
+
+## Next Version - To be implemented
 
 Scrolling through learnset menu is laggy on SGB
 
