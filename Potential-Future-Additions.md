@@ -95,9 +95,9 @@ Differentiate smokescreen / sand attack
 - sand attack doesn't affect ground or flying pokemon
 - smokescreen doesn't affect fire pokemon
 
-## Next Version - To be implemented
+Improve List Menu navigation speed
 
-Scrolling through learnset menu is laggy on SGB
+## Next Version - To be implemented
 
 make play time hours able to go above 255?
 
