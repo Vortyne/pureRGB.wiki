@@ -105,9 +105,9 @@ Pokecenter nurses recognize the champ
 
 Bicycle music hole glitch?
 
-Filthy Slam damage increases to 130 if target is poisoned
-
 Current map in continue dialog
+
+Filthy Slam damage increases to 130 if target is poisoned
 
 Disable 100% accuracy on specific mons that are crappy otherwise - MrMime?
 
