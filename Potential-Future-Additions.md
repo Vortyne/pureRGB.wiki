@@ -99,13 +99,13 @@ Improve List Menu navigation speed
 
 make play time hours able to go above 255?
 
-## Next Version - To be implemented
-
 Pokecenter nurses recognize the champ
 
-Filthy Slam damage increases to 130 if target is poisoned
+## Next Version - To be implemented
 
 Bicycle music hole glitch?
+
+Filthy Slam damage increases to 130 if target is poisoned
 
 Current map in continue dialog
 
