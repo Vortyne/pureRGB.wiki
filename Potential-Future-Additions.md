@@ -103,8 +103,6 @@ Pokecenter nurses recognize the champ
 
 ## Next Version - To be implemented
 
-Bicycle music hole glitch?
-
 Current map in continue dialog
 
 Filthy Slam damage increases to 130 if target is poisoned
