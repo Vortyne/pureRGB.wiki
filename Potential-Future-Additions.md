@@ -104,26 +104,15 @@ Pokecenter nurses recognize the champ
 ## Next Version - To be implemented
 
 Filthy Slam damage increases to 130 if target is poisoned
-
-Disable 100% accuracy on specific mons that are crappy otherwise - MrMime?
-
-Hydro pump 100% accuracy on specific mons that are crappy otherwise - Golduck? Omastar?
-
 Blizzard 100% accuracy on specific mons that are crappy otherwise - Dewgong?
-
-Thunder 100% accuracy on specific mons that are crappy otherwise
-
-Toxic 100% accuracy on specific mons that are crappy otherwise
-
 Fire blast 100% accuracy on specific mons that are crappy otherwise - Arcanine?
 
-Skull bash 100% accuracy on specific mons that are crappy otherwise? More accurate at full health? Kabutops Aerodactyl?
-
-Extra punch damage on hitmonchan for elemental punches
+Skull bash 100% accuracy when used by a rock pokemon (Aerodactyl, Kabutops, Rhydon)
+Toxic - poison pokemon get 100% accuracy
 
 Static Snag -> Siphon Snag - move that can heal status of your mon while doing damage, and will heal random party pokemon status if user has none
 
-Heat rush more useful?
+Heat rush more useful - on fire pokemon, 50% chance of special going up 1 stage added
 
 Bring back Razor Wind, and Mega Punch TMs?
 
