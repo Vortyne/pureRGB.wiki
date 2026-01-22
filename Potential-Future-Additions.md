@@ -104,10 +104,13 @@ Pokecenter nurses recognize the champ
 ## Next Version - To be implemented
 
 Filthy Slam damage increases to 130 if target is poisoned
+
 Blizzard 100% accuracy on specific mons that are crappy otherwise - Dewgong?
+
 Fire blast 100% accuracy on specific mons that are crappy otherwise - Arcanine?
 
 Skull bash 100% accuracy when used by a rock pokemon (Aerodactyl, Kabutops, Rhydon)
+
 Toxic - poison pokemon get 100% accuracy
 
 Static Snag -> Siphon Snag - move that can heal status of your mon while doing damage, and will heal random party pokemon status if user has none
