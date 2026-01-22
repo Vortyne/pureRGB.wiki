@@ -109,9 +109,9 @@ Skull bash 100% accuracy when used by a rock pokemon (Aerodactyl, Kabutops, Rhyd
 
 Toxic - poison pokemon get 100% accuracy
 
-## Next Version - To be implemented
-
 Filthy Slam damage increases to 130 if target is poisoned
+
+## Next Version - To be implemented
 
 Static Snag -> Siphon Snag - move that can heal status of your mon while doing damage, and will heal random party pokemon status if user has none
 
