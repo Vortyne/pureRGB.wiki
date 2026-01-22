@@ -101,10 +101,6 @@ make play time hours able to go above 255?
 
 Pokecenter nurses recognize the champ
 
-## Next Version - To be implemented
-
-Filthy Slam damage increases to 130 if target is poisoned
-
 Blizzard 100% accuracy on specific mons that are crappy otherwise - Dewgong?
 
 Fire blast 100% accuracy on specific mons that are crappy otherwise - Arcanine?
@@ -113,11 +109,20 @@ Skull bash 100% accuracy when used by a rock pokemon (Aerodactyl, Kabutops, Rhyd
 
 Toxic - poison pokemon get 100% accuracy
 
+## Next Version - To be implemented
+
+Filthy Slam damage increases to 130 if target is poisoned
+
 Static Snag -> Siphon Snag - move that can heal status of your mon while doing damage, and will heal random party pokemon status if user has none
 
 Heat rush more useful - on fire pokemon, 50% chance of special going up 1 stage added
 
 Bring back Razor Wind, and Mega Punch TMs?
+
+- screech?
+- better lovely kiss sound effect?
+- reinstate razor wind with different effect?
+- Improve THRASH on primeape?
 
 Unlockable town map function: what pokemon are in each area - new aide in gate west of fuchsia city, 50 pokemon. Open town map, press A on a location - will show what pokemon are there and what percentages.
 
@@ -146,14 +151,6 @@ Signatures moves optional
 Volcanic Magmar + Winter Dragonair original back sprites?
 
 Remove/change learnset papers if feature is turned off
-
-Improve other moves
-- Differentiate minimize / double team?
-- bone club needs to be slightly more useful possibly
-- reinstate razor wind with different effect?
-- Improve THRASH on primeape?
-- screech?
-- better lovely kiss sound effect?
 
 Optional title screen visual change to say PureRGB (default: off)
 
@@ -198,6 +195,10 @@ Move sunbathing person to vermilion seaway - can rest on a chair for a buff to o
 
 - beta hermit sprite?
 - beta "mysterious masked character" sprite?
+
+Improve other moves
+- Differentiate minimize / double team?
+- bone club needs to be slightly more useful possibly
 
 Town map upgrade: info on each area / visualization (can take from pokemon pinball partially)
 
