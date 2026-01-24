@@ -163,6 +163,8 @@ Replace semicolon in font with more useful character? Heart character?
 
 Option to make crits increase with lower speed instead of higher?
 
+Filthy slam better animation when 130 damage?
+
 ## Side Features (Probably will come along with other big changes in some way)
 
 Reward for completing pokedex
