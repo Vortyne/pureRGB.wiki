@@ -122,7 +122,6 @@ Bring back Razor Wind, and Mega Punch TMs?
 - screech?
 - better lovely kiss sound effect?
 - reinstate razor wind with different effect?
-- Improve THRASH on primeape?
 
 Unlockable town map function: what pokemon are in each area - new aide in gate west of fuchsia city, 50 pokemon. Open town map, press A on a location - will show what pokemon are there and what percentages.
 
@@ -183,6 +182,8 @@ Add in cut beta content: Ribbon/Bow
 BUG: hp bar color not being applied immediately sometimes
 
 "How do you respond" choices in Champ Arena
+
+- Improve THRASH on primeape?
 
 NPC that can buff farfetch'd/wigglytuff/lickitung. They can get stab on every type of attack. Makes them a bit more unique.
 Cut content Island? (ocean to route 14 and vermilion city)
