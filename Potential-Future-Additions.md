@@ -111,11 +111,11 @@ Toxic - poison pokemon get 100% accuracy
 
 Filthy Slam damage increases to 130 if target is poisoned
 
-## Next Version - To be implemented
-
 Static Snag -> Siphon Snag - move that can heal status of your mon while doing damage, and will heal random party pokemon status if user has none
 
 Heat rush more useful - on fire pokemon, 50% chance of special going up 1 stage added
+
+## Next Version - To be implemented
 
 Bring back Razor Wind, and Mega Punch TMs?
 
