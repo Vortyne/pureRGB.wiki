@@ -117,13 +117,13 @@ Heat rush more useful - on fire pokemon, 50% chance of special going up 1 stage 
 
 ## Next Version - To be implemented
 
+Unlockable town map function: what pokemon are in each area - new aide in gate west of fuchsia city, 50 pokemon. Open town map, press A on a location - will show what pokemon are there and what percentages.
+
 Bring back Razor Wind, and Mega Punch TMs?
 
 - screech?
 - better lovely kiss sound effect?
 - reinstate razor wind with different effect?
-
-Unlockable town map function: what pokemon are in each area - new aide in gate west of fuchsia city, 50 pokemon. Open town map, press A on a location - will show what pokemon are there and what percentages.
 
 Unlockable: Allow other moves to do the same thing as surf/strength/cut/fly outside battle?
 EG: Slash, Vicegrip, Karate Chop for cut
