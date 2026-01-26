@@ -115,23 +115,17 @@ Static Snag -> Siphon Snag - move that can heal status of your mon while doing d
 
 Heat rush more useful - on fire pokemon, 50% chance of special going up 1 stage added
 
+Unlockable town map function: what pokemon are in each area - new aide in gate west of fuchsia city, 50 pokemon. Open town map, press A on a location - will show what pokemon are there and what percentages.
+
 ## Next Version - To be implemented
 
-Unlockable town map function: what pokemon are in each area - new aide in gate west of fuchsia city, 50 pokemon. Open town map, press A on a location - will show what pokemon are there and what percentages.
+Fix "Talk after battle" trainers like gym leaders. End of battle instead of "reset facing directions" function, call another function that loads "face the player" in. In their "talk to player script", at the end call "reset facing directions" function.
 
 Bring back Razor Wind, and Mega Punch TMs?
 
 - screech?
 - better lovely kiss sound effect?
 - reinstate razor wind with different effect?
-
-Unlockable: Allow other moves to do the same thing as surf/strength/cut/fly outside battle?
-EG: Slash, Vicegrip, Karate Chop for cut
-EG: Waterfall, Hydro Pump for surf
-EG: Sky Attack, Razor Wind, Roost for fly
-EG: Rock Slide / Skull Bash for Strength
-
-Fix "Talk after battle" trainers like gym leaders. End of battle instead of "reset facing directions" function, call another function that loads "face the player" in. In their "talk to player script", at the end call "reset facing directions" function.
 
 Can carry over movedex / learnsets progress to new game
 
@@ -180,6 +174,12 @@ Grandma outside of gym 4 after beating erika?
 Add in cut beta content: Ribbon/Bow
 
 ## Later version planned possible features
+
+Unlockable: Allow other moves to do the same thing as surf/strength/cut/fly outside battle?
+EG: Slash, Vicegrip, Karate Chop for cut
+EG: Waterfall, Hydro Pump for surf
+EG: Sky Attack, Razor Wind, Roost for fly
+EG: Rock Slide / Skull Bash for Strength
 
 BUG: hp bar color not being applied immediately sometimes
 
