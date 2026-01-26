@@ -137,8 +137,6 @@ Guy in Saffron can teach alakazam one of the elemental punches if you do somethi
 
 Softboiled to Arbok instead of Withdraw?
 
-Combine into 1 version?
-
 Signatures moves optional
 
 Volcanic Magmar + Winter Dragonair original back sprites?
