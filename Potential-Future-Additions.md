@@ -28,6 +28,12 @@ Sabrina TM -> Meditate
 
 Old Man in Celadon TM -> ???
 
+Delay when trying to buy something from TM pirate printing price
+
+Box choose menu needs to allow wrapping and button holding
+
+battle in celadon back alley repeated?
+
 ## Next Version - Already implemented
 
 Learnsets in pokedex (UI portion)
