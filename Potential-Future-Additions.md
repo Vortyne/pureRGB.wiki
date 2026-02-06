@@ -153,8 +153,6 @@ Remove/change learnset papers if feature is turned off
 
 Optional title screen visual change to say PureRGB (default: off)
 
-Remove sprite compression?
-
 BUG: status readings (PSN, PAR, etc.) not being shown immediately sometimes (irradiated)
 
 Remove roof tiles to warp to ss anne
@@ -180,6 +178,8 @@ Grandma outside of gym 4 after beating erika?
 Add in cut beta content: Ribbon/Bow
 
 ## Later version planned possible features
+
+Remove sprite compression?
 
 Unlockable: Allow other moves to do the same thing as surf/strength/cut/fly outside battle?
 EG: Slash, Vicegrip, Karate Chop for cut
