@@ -244,11 +244,6 @@ Panning sound effects to left / right based on attack animations during battle
 
 Music unique to volcano area
 
-route 3 early music gate usage
-1. gates around saffron city
-2. gates around cycling road
-3. underground path entrances
-
 "rare pokemon" battle music?
 
 Optionally play "won battle" music when caught pokemon?
