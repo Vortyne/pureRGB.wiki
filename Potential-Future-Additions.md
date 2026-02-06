@@ -123,7 +123,11 @@ Heat rush more useful - on fire pokemon, 50% chance of special going up 1 stage 
 
 Unlockable town map function: what pokemon are in each area - new aide in gate west of fuchsia city, 50 pokemon. Open town map, press A on a location - will show what pokemon are there and what percentages.
 
+Improve/Lengthen Safari Zone Music (actual song)
+
 ## Next Version - To be implemented
+
+Improve/Lengthen Safari Zone Music (song playing in the correct maps)
 
 Fix "Talk after battle" trainers like gym leaders. End of battle instead of "reset facing directions" function, call another function that loads "face the player" in. In their "talk to player script", at the end call "reset facing directions" function.
 
@@ -136,8 +140,6 @@ Bring back Razor Wind, and Mega Punch TMs?
 Can carry over movedex / learnsets progress to new game
 
 Increase lava flow intervals by a couple frames
-
-Improve/Lengthen Safari Zone Music
 
 Guy in Saffron can teach alakazam one of the elemental punches if you do something specific, can only choose one of them
 
