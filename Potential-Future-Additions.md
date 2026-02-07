@@ -163,6 +163,8 @@ Option to make crits increase with lower speed instead of higher?
 
 Filthy slam better animation when 130 damage?
 
+Fossil pokemon by fishing in lower floor of cerulean cave
+
 ## Side Features (Probably will come along with other big changes in some way)
 
 Reward for completing pokedex
