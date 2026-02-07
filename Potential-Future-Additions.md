@@ -165,6 +165,8 @@ Filthy slam better animation when 130 damage?
 
 Fossil pokemon by fishing in lower floor of cerulean cave
 
+Show sprite comparison when pressing select on front sprite options
+
 ## Side Features (Probably will come along with other big changes in some way)
 
 Reward for completing pokedex
