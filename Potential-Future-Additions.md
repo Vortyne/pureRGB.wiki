@@ -99,6 +99,8 @@ Fix "Talk after battle" trainers like gym leaders.
 
 ## Next Version - To be implemented
 
+Check gym trainer text after beat gym leader not inconsistent
+
 Inconsistency: LT Surge trainers still talk about the locked door when you've unlocked it
 
 Route 2: door above gate needs 2 coords of entrances
@@ -110,8 +112,6 @@ Delay when trying to buy something from TM pirate printing price
 Box choose menu needs to allow wrapping and button holding
 
 battle in celadon back alley repeated?
-
-Check gym trainer text after beat gym leader not inconsistent
 
 Mr Psychic gives psychic again - but you must defeat the fighting dojo first
 
