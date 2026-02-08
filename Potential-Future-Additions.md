@@ -2,28 +2,6 @@
 
 Create more Cheats
 
-BUG: Wrong name printed when starting TORCHED battle with burn on opponent
-
-BUG: Moves not logged in movedex due to animations turned off?
-
-BUG: transformed opponent ditto has no pp
-
-BUG: DIG TM Rocket faces wrong direction after fight occasionally
-
-BUG: In seafoam one rock in the upper rock wall isn't shown in some situation
-
-Inconsistency: LT Surge trainers still talk about the locked door when you've unlocked it
-
-Route 2: door above gate needs 2 coords of entrances
-
-Bookcases in game corner need to be something
-
-Delay when trying to buy something from TM pirate printing price
-
-Box choose menu needs to allow wrapping and button holding
-
-battle in celadon back alley repeated?
-
 ## Next Version - Already implemented
 
 Learnsets in pokedex (UI portion)
@@ -121,6 +99,18 @@ Fix "Talk after battle" trainers like gym leaders.
 
 ## Next Version - To be implemented
 
+Inconsistency: LT Surge trainers still talk about the locked door when you've unlocked it
+
+Route 2: door above gate needs 2 coords of entrances
+
+Bookcases in game corner need to be something
+
+Delay when trying to buy something from TM pirate printing price
+
+Box choose menu needs to allow wrapping and button holding
+
+battle in celadon back alley repeated?
+
 Check gym trainer text after beat gym leader not inconsistent
 
 Mr Psychic gives psychic again - but you must defeat the fighting dojo first
@@ -166,6 +156,16 @@ Filthy slam better animation when 130 damage?
 Show sprite comparison when pressing select on front sprite options
 
 Can carry over movedex / learnsets progress to new game
+
+BUG: Wrong name printed when starting TORCHED battle with burn on opponent
+
+BUG: Moves not logged in movedex due to animations turned off?
+
+BUG: transformed opponent ditto has no pp
+
+BUG: DIG TM Rocket faces wrong direction after fight occasionally
+
+BUG: In seafoam one rock in the upper rock wall isn't shown in some situation
 
 ## Side Features (Probably will come along with other big changes in some way)
 
