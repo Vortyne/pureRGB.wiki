@@ -252,6 +252,8 @@ Music unique to volcano area
 
 Optionally play "won battle" music when caught pokemon?
 
+"cool enemy encounter" music? (Rockers, bikers, etc.)
+
 ## Notes
 
 Places with empty houses:
