@@ -165,6 +165,8 @@ Fossil pokemon by fishing in lower floor of cerulean cave
 
 Show sprite comparison when pressing select on front sprite options
 
+Check gym trainer text after beat gym leader not inconsistent
+
 ## Side Features (Probably will come along with other big changes in some way)
 
 Reward for completing pokedex
