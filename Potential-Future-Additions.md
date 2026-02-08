@@ -12,8 +12,6 @@ BUG: DIG TM Rocket faces wrong direction after fight occasionally
 
 BUG: In seafoam one rock in the upper rock wall isn't shown in some situation
 
-BUG: Fast pokemon center nurse can wait for fade out
-
 Inconsistency: LT Surge trainers still talk about the locked door when you've unlocked it
 
 Route 2: door above gate needs 2 coords of entrances
@@ -41,6 +39,8 @@ Learnsets in pokedex (UI portion)
 Learnsets - Locations for all 82 unlocks. Only unlockable after getting movedex. Turn on/off in options. Cheat to unlock all. 
 
 Option: Metric or Imperial
+
+BUG: Fast pokemon center nurse can wait for fade out
 
 BUG: Event flag sprite options values don't stay set properly when starting a new game from previous values
 
