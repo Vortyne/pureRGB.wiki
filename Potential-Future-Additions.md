@@ -18,14 +18,6 @@ Route 2: door above gate needs 2 coords of entrances
 
 Bookcases in game corner need to be something
 
-Mr Psychic gives psychic again - but you must defeat the fighting dojo first
-
-Psybeam TM no longer necessary -> change to razor wind?
-
-Sabrina TM -> Meditate
-
-Old Man in Celadon TM -> ???
-
 Delay when trying to buy something from TM pirate printing price
 
 Box choose menu needs to allow wrapping and button holding
@@ -125,9 +117,23 @@ Unlockable town map function: what pokemon are in each area - new aide in gate w
 
 Improve/Lengthen Safari Zone Music
 
+Fix "Talk after battle" trainers like gym leaders.
+
 ## Next Version - To be implemented
 
-Fix "Talk after battle" trainers like gym leaders. End of battle instead of "reset facing directions" function, call another function that loads "face the player" in. In their "talk to player script", at the end call "reset facing directions" function.
+Check gym trainer text after beat gym leader not inconsistent
+
+Mr Psychic gives psychic again - but you must defeat the fighting dojo first
+
+Psybeam TM no longer necessary -> change to razor wind?
+
+Sabrina TM -> Meditate
+
+Old Man in Celadon TM -> ???
+
+Fossil pokemon by fishing in lower floor of cerulean cave
+
+Guy in Saffron can teach alakazam one of the elemental punches if you do something specific, can only choose one of them
 
 Bring back Razor Wind, and Mega Punch TMs?
 
@@ -135,11 +141,7 @@ Bring back Razor Wind, and Mega Punch TMs?
 - better lovely kiss sound effect?
 - reinstate razor wind with different effect?
 
-Can carry over movedex / learnsets progress to new game
-
 Increase lava flow intervals by a couple frames
-
-Guy in Saffron can teach alakazam one of the elemental punches if you do something specific, can only choose one of them
 
 Softboiled to Arbok instead of Withdraw?
 
@@ -161,11 +163,9 @@ Option to make crits increase with lower speed instead of higher?
 
 Filthy slam better animation when 130 damage?
 
-Fossil pokemon by fishing in lower floor of cerulean cave
-
 Show sprite comparison when pressing select on front sprite options
 
-Check gym trainer text after beat gym leader not inconsistent
+Can carry over movedex / learnsets progress to new game
 
 ## Side Features (Probably will come along with other big changes in some way)
 
