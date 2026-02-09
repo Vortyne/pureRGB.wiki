@@ -104,9 +104,9 @@ Fix some gym trainers who comment on stuff that doesn't make sense after beating
 
 Route 2: door above gate needs 2 coords of entrances
 
-## Next Version - To be implemented
-
 Delay when trying to buy something from TM pirate printing price
+
+## Next Version - To be implemented
 
 Box choose menu needs to allow wrapping and button holding
 
