@@ -97,11 +97,12 @@ Improve/Lengthen Safari Zone Music
 
 Fix "Talk after battle" trainers like gym leaders.
 
+Fix some gym trainers who comment on stuff that doesn't make sense after beating the gym leader
+- Vermilion gym trainers still telling you how to get through the gate (make them react to your win or comment on how you opened the gate instead)
+- Girl saying she hopes erika stomps you (comments how she's amazed you won after beating erika)
+- Guy explaining how to navigate the invisible walls in koga's gym (comments on how you beat a ninja master after defeating koga instead)
+
 ## Next Version - To be implemented
-
-Check gym trainer text after beat gym leader not inconsistent
-
-Inconsistency: LT Surge trainers still talk about the locked door when you've unlocked it
 
 Route 2: door above gate needs 2 coords of entrances
 
