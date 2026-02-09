@@ -106,8 +106,6 @@ Route 2: door above gate needs 2 coords of entrances
 
 ## Next Version - To be implemented
 
-Bookcases in game corner need to be something
-
 Delay when trying to buy something from TM pirate printing price
 
 Box choose menu needs to allow wrapping and button holding
@@ -185,6 +183,8 @@ Grandma outside of gym 4 after beating erika?
 Add in cut beta content: Ribbon/Bow
 
 ## Later version planned possible features
+
+Bookcases in game corner need to be something
 
 Remove sprite compression?
 
