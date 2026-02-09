@@ -168,6 +168,8 @@ BUG: DIG TM Rocket faces wrong direction after fight occasionally
 
 BUG: In seafoam one rock in the upper rock wall isn't shown in some situation
 
+Check TODOs
+
 ## Side Features (Probably will come along with other big changes in some way)
 
 Reward for completing pokedex
