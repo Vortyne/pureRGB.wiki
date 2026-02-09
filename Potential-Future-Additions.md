@@ -106,9 +106,9 @@ Route 2: door above gate needs 2 coords of entrances
 
 Delay when trying to buy something from TM pirate printing price
 
-## Next Version - To be implemented
-
 Fossil pokemon by fishing in lower floor of cerulean cave
+
+## Next Version - To be implemented
 
 Remove roof tiles to warp to ss anne
 
