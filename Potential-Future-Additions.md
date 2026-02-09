@@ -102,9 +102,9 @@ Fix some gym trainers who comment on stuff that doesn't make sense after beating
 - Girl saying she hopes erika stomps you (comments how she's amazed you won after beating erika)
 - Guy explaining how to navigate the invisible walls in koga's gym (comments on how you beat a ninja master after defeating koga instead)
 
-## Next Version - To be implemented
-
 Route 2: door above gate needs 2 coords of entrances
+
+## Next Version - To be implemented
 
 Bookcases in game corner need to be something
 
