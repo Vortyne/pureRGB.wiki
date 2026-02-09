@@ -108,6 +108,10 @@ Delay when trying to buy something from TM pirate printing price
 
 ## Next Version - To be implemented
 
+Fossil pokemon by fishing in lower floor of cerulean cave
+
+Remove roof tiles to warp to ss anne
+
 Box choose menu needs to allow wrapping and button holding
 
 battle in celadon back alley repeated?
@@ -120,19 +124,19 @@ Sabrina TM -> Meditate
 
 Old Man in Celadon TM -> ???
 
-Fossil pokemon by fishing in lower floor of cerulean cave
-
 Guy in Saffron can teach alakazam one of the elemental punches if you do something specific, can only choose one of them
 
 Bring back Razor Wind, and Mega Punch TMs?
 
-- screech?
-- better lovely kiss sound effect?
-- reinstate razor wind with different effect?
+Softboiled to Arbok instead of Withdraw?
+
+reinstate razor wind with different effect?
+
+new effect for screech?
+
+better lovely kiss sound effect?
 
 Increase lava flow intervals by a couple frames
-
-Softboiled to Arbok instead of Withdraw?
 
 Signatures moves optional
 
@@ -143,8 +147,6 @@ Remove/change learnset papers if feature is turned off
 Optional title screen visual change to say PureRGB (default: off)
 
 BUG: status readings (PSN, PAR, etc.) not being shown immediately sometimes (irradiated)
-
-Remove roof tiles to warp to ss anne
 
 Replace semicolon in font with more useful character? Heart character?
 
