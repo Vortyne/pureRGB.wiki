@@ -283,6 +283,18 @@ Route 15
 
 Route 18 sort of
 
+Places that are still kind of pointless:
+
+Celadon Hotel
+
+Celadon Chief's House
+
+Fuchsia Meeting Room
+
+Saffron Pidgey House
+
+Fuchsia Bill's Uncle's House
+
 ## Known issues
 
 When loading a save, if you load a save into a map that has togglable overworld sprites togglable with the ICONS option in the options, if you change this option, the game won't reload them dynamically until you load another map first. In other situations they will be reloaded properly.
