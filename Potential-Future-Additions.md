@@ -108,9 +108,9 @@ Delay when trying to buy something from TM pirate printing price
 
 Fossil pokemon by fishing in lower floor of cerulean cave
 
-## Next Version - To be implemented
-
 Remove roof tiles to warp to ss anne
+
+## Next Version - To be implemented
 
 Box choose menu needs to allow wrapping and button holding
 
