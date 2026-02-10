@@ -110,21 +110,19 @@ Fossil pokemon by fishing in lower floor of cerulean cave
 
 Remove roof tiles to warp to ss anne
 
-## Next Version - To be implemented
-
 Box choose menu needs to allow wrapping and button holding
 
-battle in celadon back alley repeated?
+## Next Version - To be implemented
 
 Mr Psychic gives psychic again - but you must defeat the fighting dojo first
 
-Psybeam TM no longer necessary -> change to razor wind?
+Guy in Saffron can teach alakazam one of the elemental punches if you do something specific, can only choose one of them
 
 Sabrina TM -> Meditate
 
 Old Man in Celadon TM -> ???
 
-Guy in Saffron can teach alakazam one of the elemental punches if you do something specific, can only choose one of them
+Psybeam TM no longer necessary -> change to razor wind?
 
 Bring back Razor Wind, and Mega Punch TMs?
 
@@ -167,6 +165,8 @@ BUG: transformed opponent ditto has no pp
 BUG: DIG TM Rocket faces wrong direction after fight occasionally
 
 BUG: In seafoam one rock in the upper rock wall isn't shown in some situation
+
+battle in celadon back alley repeated?
 
 Check TODOs
 
