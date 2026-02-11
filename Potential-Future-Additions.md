@@ -112,27 +112,35 @@ Remove roof tiles to warp to ss anne
 
 Box choose menu needs to allow wrapping and button holding
 
-## Next Version - To be implemented
-
 Mr Psychic gives psychic again - but you must defeat the fighting dojo first
 
-Guy in Saffron can teach alakazam one of the elemental punches if you do something specific, can only choose one of them
+## Next Version - To be implemented
 
 Sabrina TM -> Meditate
 
-Old Man in Celadon TM -> ???
+"Fighting Bros" - a house with two fighting dojo members in saffron
+- they want you to beat sabrina in retaliation for their dojo's gym status being lost
+- will tutor your pokemon with some moves if you do so
+- Right bro can tutor your pokemon these moves that used to be TMs (for a fee)
+- Mega Punch
+- Mega Kick
+- Whirlwind
+- Egg Bomb
+- Left bro can tutor your Alakazam an elemental punch, but only ONCE, and only ONE of them
 
-Psybeam TM no longer necessary -> change to razor wind?
-
-Bring back Razor Wind, and Mega Punch TMs?
-
-Softboiled to Arbok instead of Withdraw?
-
-reinstate razor wind with different effect?
-
-new effect for screech?
+Old Man in Celadon TM -> tutors some moves that used to be TMs
+- Selfdestruct
+- Explosion
+- Rest
+- Tri Attack
+- Dream Eater
+- Pay Day
+- Softboiled (Let arbok learn it)
+- (If added later) Razor wind
 
 better lovely kiss sound effect?
+
+new effect for screech?
 
 Increase lava flow intervals by a couple frames
 
