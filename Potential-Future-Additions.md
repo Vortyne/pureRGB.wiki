@@ -136,9 +136,10 @@ Old Man in Celadon TM -> tutors some moves that used to be TMs
 - Dream Eater
 - Pay Day
 - Softboiled (Let arbok learn it)
-- (If added later) Razor wind
 
 better lovely kiss sound effect?
+
+Filthy slam better animation when 130 damage?
 
 new effect for screech?
 
@@ -157,8 +158,6 @@ BUG: status readings (PSN, PAR, etc.) not being shown immediately sometimes (irr
 Replace semicolon in font with more useful character? Heart character?
 
 Option to make crits increase with lower speed instead of higher?
-
-Filthy slam better animation when 130 damage?
 
 Show sprite comparison when pressing select on front sprite options
 
@@ -193,6 +192,10 @@ Grandma outside of gym 4 after beating erika?
 Add in cut beta content: Ribbon/Bow
 
 ## Later version planned possible features
+
+Make wiki site via github pages?
+
+Bring back razor wind
 
 Bookcases in game corner need to be something
 
