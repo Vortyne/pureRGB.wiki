@@ -114,8 +114,6 @@ Box choose menu needs to allow wrapping and button holding
 
 Mr Psychic gives psychic again - but you must defeat the fighting dojo first
 
-## Next Version - To be implemented
-
 Sabrina TM -> Meditate
 
 "Fighting Bros" - a house with two fighting dojo members in saffron
@@ -126,7 +124,6 @@ Sabrina TM -> Meditate
 - Mega Kick
 - Whirlwind
 - Egg Bomb
-- Left bro can tutor your Alakazam an elemental punch, but only ONCE, and only ONE of them
 
 Old Man in Celadon TM -> tutors some moves that used to be TMs
 - Selfdestruct
@@ -136,6 +133,12 @@ Old Man in Celadon TM -> tutors some moves that used to be TMs
 - Dream Eater
 - Pay Day
 - Softboiled (Let arbok learn it)
+
+## Next Version - To be implemented
+
+Left bro can tutor your Alakazam an elemental punch, but only ONCE, and only ONE of them
+
+Old man in celadon's house
 
 better lovely kiss sound effect?
 
