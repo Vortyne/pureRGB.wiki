@@ -158,10 +158,6 @@ Optional title screen visual change to say PureRGB (default: off)
 
 BUG: status readings (PSN, PAR, etc.) not being shown immediately sometimes (irradiated)
 
-Replace semicolon in font with more useful character? Heart character?
-
-Option to make crits increase with lower speed instead of higher?
-
 Show sprite comparison when pressing select on front sprite options
 
 Can carry over movedex / learnsets progress to new game
@@ -199,6 +195,10 @@ Add in cut beta content: Ribbon/Bow
 Make wiki site via github pages?
 
 Bring back razor wind
+
+Replace semicolon in font with more useful character? Heart character?
+
+Option to make crits increase with lower speed instead of higher?
 
 Bookcases in game corner need to be something
 
