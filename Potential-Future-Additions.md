@@ -134,11 +134,11 @@ Old Man in Celadon TM -> tutors some moves that used to be TMs
 - Pay Day
 - Softboiled (Let arbok learn it)
 
-## Next Version - To be implemented
-
 Left bro can tutor your Alakazam an elemental punch, but only ONCE, and only ONE of them
 
 Old man in celadon's house
+
+## Next Version - To be implemented
 
 better lovely kiss sound effect?
 
@@ -191,6 +191,8 @@ Grandma outside of gym 4 after beating erika?
 Add in cut beta content: Ribbon/Bow
 
 ## Later version planned possible features
+
+Update champ arena movesets with tutor moves
 
 Make wiki site via github pages?
 
