@@ -174,6 +174,8 @@ BUG: In seafoam one rock in the upper rock wall isn't shown in some situation
 
 battle in celadon back alley repeated?
 
+Save file updater
+
 Check TODOs
 
 ## Side Features (Probably will come along with other big changes in some way)
