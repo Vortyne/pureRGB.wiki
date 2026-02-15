@@ -285,7 +285,7 @@ Vermilion City (1)
 
 Celadon City (9 accessible, 1 inaccessible)
 
-Saffron City (14 accessible, 9 inaccessible)
+Saffron City (13 accessible, 9 inaccessible)
 
 Routes with not much in them of interest:
 
