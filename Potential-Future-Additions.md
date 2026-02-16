@@ -138,13 +138,17 @@ Left bro can tutor your Alakazam an elemental punch, but only ONCE, and only ONE
 
 Old man in celadon's house
 
+Added additional Effect for Screech
+- Never misses
+- Causes "screeches to echo" for the rest of battle. These echoing screeches prevent pokemon from falling asleep and wake up Pokemon that already are automatically on switch-in.
+- The move is used automatically if the pokemon that has it is hit by a sleep-inducing move.
+- Still also lowers defense as it always did.
+
 ## Next Version - To be implemented
 
 better lovely kiss sound effect?
 
 Filthy slam better animation when 130 damage?
-
-new effect for screech?
 
 Increase lava flow intervals by a couple frames
 
