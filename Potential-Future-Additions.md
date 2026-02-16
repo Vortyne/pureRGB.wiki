@@ -144,13 +144,11 @@ Added additional Effect for Screech
 - The move is used automatically if the pokemon that has it is hit by a sleep-inducing move.
 - Still also lowers defense as it always did.
 
+better lovely kiss sound effect
+
 ## Next Version - To be implemented
 
-better lovely kiss sound effect?
-
 Filthy slam better animation when 130 damage?
-
-Increase lava flow intervals by a couple frames
 
 Signatures moves optional
 
@@ -159,6 +157,8 @@ Volcanic Magmar + Winter Dragonair original back sprites?
 Remove/change learnset papers if feature is turned off
 
 Optional title screen visual change to say PureRGB (default: off)
+
+Increase lava flow intervals by a couple frames
 
 BUG: status readings (PSN, PAR, etc.) not being shown immediately sometimes (irradiated)
 
