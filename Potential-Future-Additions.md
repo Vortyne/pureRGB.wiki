@@ -146,9 +146,9 @@ Added additional Effect for Screech
 
 better lovely kiss sound effect
 
-## Next Version - To be implemented
-
 Signatures moves optional
+
+## Next Version - To be implemented
 
 Volcanic Magmar + Winter Dragonair original back sprites?
 
