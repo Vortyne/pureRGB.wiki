@@ -148,9 +148,9 @@ better lovely kiss sound effect
 
 Signatures moves optional
 
-## Next Version - To be implemented
+Volcanic Magmar + Winter Dragonair original back sprites
 
-Volcanic Magmar + Winter Dragonair original back sprites?
+## Next Version - To be implemented
 
 Remove/change learnset papers if feature is turned off
 
