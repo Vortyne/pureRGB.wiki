@@ -180,6 +180,8 @@ battle in celadon back alley repeated?
 
 Trainer AI update
 
+Update champ arena movesets with tutor moves
+
 Save file updater
 
 Check TODOs
@@ -199,8 +201,6 @@ Grandma outside of gym 4 after beating erika?
 Add in cut beta content: Ribbon/Bow
 
 ## Later version planned possible features
-
-Update champ arena movesets with tutor moves
 
 Make wiki site via github pages?
 
