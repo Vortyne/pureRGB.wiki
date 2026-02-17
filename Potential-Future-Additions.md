@@ -152,15 +152,13 @@ Volcanic Magmar + Winter Dragonair original back sprites
 
 ## Next Version - To be implemented
 
-Remove/change learnset papers if feature is turned off
+Show sprite comparison when pressing select on front sprite options
 
 Optional title screen visual change to say PureRGB (default: off)
 
 Increase lava flow intervals by a couple frames
 
 BUG: status readings (PSN, PAR, etc.) not being shown immediately sometimes (irradiated)
-
-Show sprite comparison when pressing select on front sprite options
 
 Can carry over movedex / learnsets progress to new game
 
