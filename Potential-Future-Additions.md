@@ -148,8 +148,6 @@ better lovely kiss sound effect
 
 ## Next Version - To be implemented
 
-Filthy slam better animation when 130 damage?
-
 Signatures moves optional
 
 Volcanic Magmar + Winter Dragonair original back sprites?
@@ -201,6 +199,8 @@ Grandma outside of gym 4 after beating erika?
 Add in cut beta content: Ribbon/Bow
 
 ## Later version planned possible features
+
+Filthy slam better animation when 130 damage?
 
 Make wiki site via github pages?
 
