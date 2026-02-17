@@ -150,9 +150,9 @@ Signatures moves optional
 
 Volcanic Magmar + Winter Dragonair original back sprites
 
-## Next Version - To be implemented
-
 Show sprite comparison when pressing select on front sprite options
+
+## Next Version - To be implemented
 
 Optional title screen visual change to say PureRGB (default: off)
 
