@@ -248,6 +248,8 @@ Additional game corner games other than slots (ones that are actually fun)
 
 Option: encounter rate increase
 
+Interesting Data on trainer card?
+
 Sound test?
 
 "Trainer archives"? - in one of the bigger buildings in saffron - sort of "library" with an archive of the trainer types the player has fought - includes fan club of trainers - can give trainers pointers?
