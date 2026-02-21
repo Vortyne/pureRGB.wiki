@@ -2,6 +2,8 @@
 
 Create more Cheats
 
+BUG: Wrong name printed when starting TORCHED battle with burn on opponent (Fixed already possibly?)
+
 BUG: Moves not logged in movedex due to animations turned off?
 
 ## Next Version - Already implemented
@@ -156,11 +158,9 @@ Show sprite comparison when pressing select on front sprite options
 
 Optional title screen visual change to say PureRGB (default: off)
 
-## Next Version - To be implemented
-
 BUG: status readings (PSN, PAR, etc.) not being shown immediately sometimes (irradiated)
 
-BUG: Wrong name printed when starting TORCHED battle with burn on opponent
+## Next Version - To be implemented
 
 BUG: transformed opponent ditto has no pp
 
@@ -174,7 +174,7 @@ battle in celadon back alley repeated?
 
 Trainer AI update
 
-Update champ arena movesets with tutor moves
+Update champ arena movesets with tutor moves?
 
 Save file updater
 
