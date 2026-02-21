@@ -246,6 +246,8 @@ Additional game corner games other than slots (ones that are actually fun)
 
 Option: encounter rate increase
 
+PureRGB title screen: scrolling other pokemon with type-specific animations?
+
 Interesting Data on trainer card?
 
 Sound test?
