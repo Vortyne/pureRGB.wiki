@@ -2,6 +2,8 @@
 
 Create more Cheats
 
+BUG: Moves not logged in movedex due to animations turned off?
+
 ## Next Version - Already implemented
 
 Learnsets in pokedex (UI portion)
@@ -160,11 +162,7 @@ BUG: status readings (PSN, PAR, etc.) not being shown immediately sometimes (irr
 
 BUG: Wrong name printed when starting TORCHED battle with burn on opponent
 
-BUG: Moves not logged in movedex due to animations turned off?
-
 BUG: transformed opponent ditto has no pp
-
-BUG: DIG TM Rocket faces wrong direction after fight occasionally
 
 BUG: In seafoam one rock in the upper rock wall isn't shown in some situation
 
