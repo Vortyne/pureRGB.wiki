@@ -152,15 +152,11 @@ Volcanic Magmar + Winter Dragonair original back sprites
 
 Show sprite comparison when pressing select on front sprite options
 
-## Next Version - To be implemented
-
 Optional title screen visual change to say PureRGB (default: off)
 
-Increase lava flow intervals by a couple frames
+## Next Version - To be implemented
 
 BUG: status readings (PSN, PAR, etc.) not being shown immediately sometimes (irradiated)
-
-Can carry over movedex / learnsets progress to new game
 
 BUG: Wrong name printed when starting TORCHED battle with burn on opponent
 
@@ -171,6 +167,10 @@ BUG: transformed opponent ditto has no pp
 BUG: DIG TM Rocket faces wrong direction after fight occasionally
 
 BUG: In seafoam one rock in the upper rock wall isn't shown in some situation
+
+Can carry over movedex / learnsets progress to new game
+
+Increase lava flow intervals by a couple frames
 
 battle in celadon back alley repeated?
 
