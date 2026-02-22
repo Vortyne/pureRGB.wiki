@@ -162,19 +162,19 @@ Optional title screen visual change to say PureRGB (default: off)
 
 BUG: status readings (PSN, PAR, etc.) not being shown immediately sometimes (irradiated)
 
-## Next Version - To be implemented
-
 Increase lava flow intervals by a couple frames
 
-battle in celadon back alley repeated?
+Prospector in volcano can tell you info after first part
+
+## Next Version - To be implemented
+
+Save file updater
 
 Complete movedex/learnsets cheat
 
 Trainer AI update
 
-Update champ arena movesets with tutor moves?
-
-Save file updater
+battle in celadon back alley repeated?
 
 Check TODOs
 
@@ -193,6 +193,8 @@ Grandma outside of gym 4 after beating erika?
 Add in cut beta content: Ribbon/Bow
 
 ## Later version planned possible features
+
+Update champ arena movesets with tutor moves?
 
 Can carry over movedex / learnsets progress to new game
 
