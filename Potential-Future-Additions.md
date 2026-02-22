@@ -6,6 +6,8 @@ BUG: Wrong name printed when starting TORCHED battle with burn on opponent (Fixe
 
 BUG: Moves not logged in movedex due to animations turned off?
 
+BUG: transformed opponent ditto has no pp (fixed already possibly?)
+
 ## Next Version - Already implemented
 
 Learnsets in pokedex (UI portion)
@@ -161,8 +163,6 @@ Optional title screen visual change to say PureRGB (default: off)
 BUG: status readings (PSN, PAR, etc.) not being shown immediately sometimes (irradiated)
 
 ## Next Version - To be implemented
-
-BUG: transformed opponent ditto has no pp
 
 BUG: In seafoam one rock in the upper rock wall isn't shown in some situation
 
