@@ -170,8 +170,6 @@ Prospector in volcano can tell you info after first part
 
 Save file updater
 
-Complete movedex/learnsets cheat
-
 Trainer AI update
 
 battle in celadon back alley repeated?
