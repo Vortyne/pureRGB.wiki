@@ -164,13 +164,11 @@ BUG: status readings (PSN, PAR, etc.) not being shown immediately sometimes (irr
 
 ## Next Version - To be implemented
 
-BUG: In seafoam one rock in the upper rock wall isn't shown in some situation
-
-Can carry over movedex / learnsets progress to new game
-
 Increase lava flow intervals by a couple frames
 
 battle in celadon back alley repeated?
+
+Complete movedex/learnsets cheat
 
 Trainer AI update
 
@@ -195,6 +193,8 @@ Grandma outside of gym 4 after beating erika?
 Add in cut beta content: Ribbon/Bow
 
 ## Later version planned possible features
+
+Can carry over movedex / learnsets progress to new game
 
 Filthy slam better animation when 130 damage?
 
