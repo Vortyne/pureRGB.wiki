@@ -172,7 +172,9 @@ Save file updater
 
 ## Next Version - To be implemented
 
-retest leech seed damage
+Update debug files
+
+Test playthrough
 
 ## Side Features (Probably will come along with other big changes in some way)
 
