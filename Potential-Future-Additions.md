@@ -174,8 +174,6 @@ Save file updater
 
 ## Next Version - To be implemented
 
-Update debug files
-
 Test playthrough
 
 ## Side Features (Probably will come along with other big changes in some way)
