@@ -8,6 +8,8 @@ BUG: Moves not logged in movedex due to animations turned off?
 
 BUG: transformed opponent ditto has no pp (fixed already possibly?)
 
+battle in celadon back alley repeated?
+
 ## Next Version - Already implemented
 
 Learnsets in pokedex (UI portion)
@@ -169,8 +171,6 @@ Prospector in volcano can tell you info after first part
 Save file updater
 
 ## Next Version - To be implemented
-
-battle in celadon back alley repeated?
 
 retest leech seed damage
 
