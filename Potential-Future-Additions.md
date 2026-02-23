@@ -174,6 +174,8 @@ Trainer AI update
 
 battle in celadon back alley repeated?
 
+retest leech seed damage
+
 ## Side Features (Probably will come along with other big changes in some way)
 
 Reward for completing pokedex
