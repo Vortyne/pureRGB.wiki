@@ -10,6 +10,8 @@ BUG: transformed opponent ditto has no pp (fixed already possibly?)
 
 battle in celadon back alley repeated?
 
+test link battles / link trades
+
 ## Next Version - Already implemented
 
 Learnsets in pokedex (UI portion)
