@@ -170,8 +170,6 @@ Save file updater
 
 ## Next Version - To be implemented
 
-Trainer AI update
-
 battle in celadon back alley repeated?
 
 retest leech seed damage
