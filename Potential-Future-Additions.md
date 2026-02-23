@@ -166,15 +166,13 @@ Increase lava flow intervals by a couple frames
 
 Prospector in volcano can tell you info after first part
 
-## Next Version - To be implemented
-
 Save file updater
+
+## Next Version - To be implemented
 
 Trainer AI update
 
 battle in celadon back alley repeated?
-
-Check TODOs
 
 ## Side Features (Probably will come along with other big changes in some way)
 
