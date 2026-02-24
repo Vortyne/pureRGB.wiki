@@ -192,6 +192,8 @@ Add in cut beta content: Ribbon/Bow
 
 ## Later version planned possible features
 
+Add tutor moves to learnsets (Fourth tab, sprite is now only 1 sprite that switches state depending on the tab) (yellow tab color?)
+
 Update champ arena movesets with tutor moves?
 
 Can carry over movedex / learnsets progress to new game
