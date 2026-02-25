@@ -176,6 +176,10 @@ Save file updater
 
 Test playthrough
 
+Update box art
+
+Update features pages + galleries
+
 ## Side Features (Probably will come along with other big changes in some way)
 
 Reward for completing pokedex
