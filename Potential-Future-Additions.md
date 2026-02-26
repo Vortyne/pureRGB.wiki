@@ -228,6 +228,15 @@ BUG: hp bar color not being applied immediately sometimes
 
 - Improve THRASH on primeape?
 
+Event that can buff Mr Mime
+-> lower its HP down to 70
+-> set it back to Psychic type only
+-> after event
+-> speed goes up to 135
+-> gains ghost type
+-> puts on "costume" that looks spookier
+-> "Celadon theater" left of mart
+
 NPC that can buff farfetch'd/wigglytuff/lickitung. They can get stab on every type of attack. Makes them a bit more unique.
 Cut content Island? (ocean to route 14 and vermilion city)
 -> old lady on island. messed up house. Her husband is gone. Wants you to play their music to people around the world. Uses unused trade theme. Starts with only one channel of it playing at low tempo. As you help her in multiple ways plays other channels of the track.
