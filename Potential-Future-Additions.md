@@ -282,6 +282,17 @@ WARP - ghost type move - HM alternative to FLY?
 
 Level 100 trainer at very end.
 
+New title screen scrolling other pokemon with type-specific animations?
+
+"Not possible to raise higher with vitamins" reshow pokemon selection instead of exiting menu
+
+dying from recoil damage before burn/poison damage still shows the burn/poison damage animation before fainting happens
+
+pay day tutor -> someone in celadon
+
+razor wind tutor -> gramps?
+
+
 ### Audio stuff
 
 Add new seafoam islands music? -> incorporates pinball seel theme "ocean wave drum sounds"
