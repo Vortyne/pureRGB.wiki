@@ -174,8 +174,6 @@ Save file updater
 
 ## Next Version - To be implemented
 
-Test playthrough
-
 Update box art
 
 Update features pages + galleries
