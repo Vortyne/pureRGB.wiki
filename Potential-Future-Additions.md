@@ -174,7 +174,7 @@ Save file updater
 
 ## Next Version - To be implemented
 
-Update box art
+Update box art reverse arts
 
 Update features pages + galleries
 
