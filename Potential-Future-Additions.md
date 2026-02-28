@@ -196,6 +196,8 @@ Add in cut beta content: Ribbon/Bow
 
 ## Later version planned possible features
 
+Crabhammer kingler signature move extra base power
+
 Add tutor moves to learnsets (Fourth tab, sprite is now only 1 sprite that switches state depending on the tab) (yellow tab color?)
 
 Update champ arena movesets with tutor moves?
