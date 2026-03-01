@@ -1,5 +1,9 @@
 ## Stuff to do before starting next version
 
+Add new title screens to readme page + combine into one image with gallery generator
+
+Update box art reverse arts
+
 Create more Cheats
 
 BUG: Wrong name printed when starting TORCHED battle with burn on opponent (Fixed already possibly?)
@@ -174,11 +178,7 @@ Save file updater
 
 ## Next Version - To be implemented
 
-Add new title screens to readme page + combine into one image
-Add box arts links to features page
-Update galleries
-
-Update box art reverse arts
+Link to box art page in wiki
 
 ## Side Features (Probably will come along with other big changes in some way)
 
