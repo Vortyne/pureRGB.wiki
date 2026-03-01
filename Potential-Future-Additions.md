@@ -174,9 +174,13 @@ Save file updater
 
 ## Next Version - To be implemented
 
-Update box art reverse arts
+Add box arts to readme page
+Add new title screens to readme page + combine into one image
+Add box arts to features page
 
-Update features pages + galleries
+Update galleries
+
+Update box art reverse arts
 
 ## Side Features (Probably will come along with other big changes in some way)
 
