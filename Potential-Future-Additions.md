@@ -20,10 +20,6 @@ test link battles / link trades
 
 Next version was just released!
 
-## Next Version - To be implemented
-
-Link to box art page in wiki
-
 ## Side Features (Probably will come along with other big changes in some way)
 
 Reward for completing pokedex
