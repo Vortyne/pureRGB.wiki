@@ -174,10 +174,8 @@ Save file updater
 
 ## Next Version - To be implemented
 
-Add box arts to readme page
 Add new title screens to readme page + combine into one image
-Add box arts to features page
-
+Add box arts links to features page
 Update galleries
 
 Update box art reverse arts
