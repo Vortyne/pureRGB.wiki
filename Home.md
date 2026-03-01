@@ -6,6 +6,8 @@
 
 [**Read Player Reviews of PureRGB**](https://github.com/Vortyne/pureRGB/blob/master/REVIEWS.md)
 
+[**Box Art/Label Art**](https://github.com/Vortyne/pureRGB/blob/master/gfx/BOX_ART.md)
+
 [**List of TMs**](https://github.com/Vortyne/pureRGB/blob/master/constants/item_constants.asm#L168) 
 
 [**Locations of each TM**](https://github.com/Vortyne/pureRGB/blob/master/data/maps/items/tm_location_assignments.asm)
@@ -17,6 +19,8 @@
 [**Pokemon Base Stats Comparison to Original**](https://docs.google.com/spreadsheets/d/1d7rXMKMQbmX_OV3Xz230vJZRo9O3Eq-e/edit?usp=sharing&ouid=101758891070768755158&rtpof=true&sd=true)
 
 [**Level Learnsets and Evolution Levels**](https://github.com/Vortyne/pureRGB/blob/master/data/pokemon/evos_moves.asm#L207) (search the name of the pokemon you want in the file)
+
+[**Tutor Move Learnsets**](https://github.com/Vortyne/pureRGB/tree/master/data/pokemon/tutor_moves) (click the move you wish to see the learnset for)
 
 [**Move data**](https://github.com/Vortyne/pureRGB/blob/master/data/moves/moves.asm) (power, hit rate, effects, etc.)
 
