@@ -2,10 +2,6 @@
 
 Add new title screens to readme page + combine into one image with gallery generator
 
-Make update video
-
-Update the various sites
-
 Update box art reverse arts
 
 Create more Cheats
