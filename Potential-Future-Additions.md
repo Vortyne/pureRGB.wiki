@@ -1,5 +1,7 @@
 ## Stuff to do before starting next version
 
+Play intro of safari zone music only once per entry of safari zone
+
 Add new title screens to readme page + combine into one image with gallery generator
 
 Update box art reverse arts
