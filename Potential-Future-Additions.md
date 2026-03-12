@@ -1,5 +1,7 @@
 ## Stuff to do before starting next version
 
+Increase safari encounter rate to original in classic mode
+
 Expand viridian schoolhouse down 1 block so it's more obvious there are 2 classrooms
 
 Play intro of safari zone music only once per entry of safari zone
