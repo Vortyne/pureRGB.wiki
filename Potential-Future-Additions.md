@@ -42,6 +42,8 @@ Add in cut beta content: Ribbon/Bow
 
 ## Later version planned possible features
 
+Resume route/city music after a battle? Back up to GBC wram? Only on GBC feature? (Optional)
+
 Allow renaming of pocket abra
 
 Crabhammer kingler signature move extra base power
