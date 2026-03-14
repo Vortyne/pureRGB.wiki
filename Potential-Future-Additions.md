@@ -1,5 +1,7 @@
 ## Stuff to do before starting next version
 
+Sign on power plant roof says nothing
+
 Increase safari encounter rate to original in classic mode
 
 Expand viridian schoolhouse down 1 block so it's more obvious there are 2 classrooms
