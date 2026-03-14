@@ -4,7 +4,7 @@
 
 [**List of PureRGB Features / Bugfixes**](https://github.com/Vortyne/pureRGB/blob/master/FEATURES.md)
 
-[**Read Player Reviews of PureRGB**](https://github.com/Vortyne/pureRGB/blob/master/REVIEWS.md)
+[**Read Player Reviews of PureRGB (or submit your own!)**](https://github.com/Vortyne/pureRGB/blob/master/REVIEWS.md)
 
 [**Box Art/Label Art**](https://github.com/Vortyne/pureRGB/blob/master/gfx/BOX_ART.md)
 
