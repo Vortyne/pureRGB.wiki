@@ -46,6 +46,8 @@ Resume route/city music after a battle? Back up to GBC wram? Only on GBC feature
 
 Allow renaming of pocket abra
 
+Reshow item usage screen after "vitamins cant raise this further" or rare candy usage
+
 Crabhammer kingler signature move extra base power
 
 Add tutor moves to learnsets (Fourth tab, sprite is now only 1 sprite that switches state depending on the tab) (yellow tab color?)
