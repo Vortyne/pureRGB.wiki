@@ -2,12 +2,6 @@
 
 Sign on power plant roof says nothing
 
-Increase safari encounter rate to original in classic mode
-
-Expand viridian schoolhouse down 1 block so it's more obvious there are 2 classrooms
-
-Play intro of safari zone music only once per entry of safari zone
-
 Add new title screens to readme page + combine into one image with gallery generator
 
 Update box art reverse arts
