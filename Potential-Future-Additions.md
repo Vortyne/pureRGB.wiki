@@ -42,7 +42,7 @@ Add in cut beta content: Ribbon/Bow
 
 Resume route/city music after a battle? Back up to GBC wram? Only on GBC feature? (Optional)
 
-Poke Flute can play a song to attract pokemon and increases encounter rate
+Poke Flute can play a song to attract pokemon and increases encounter rate (use unused fanfare but with pokeflute effect)
 
 Allow renaming of pocket abra
 
