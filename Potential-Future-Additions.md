@@ -42,6 +42,8 @@ Add in cut beta content: Ribbon/Bow
 
 Resume route/city music after a battle? Back up to GBC wram? Only on GBC feature? (Optional)
 
+Poke Flute can play a song to attract pokemon and increases encounter rate
+
 Allow renaming of pocket abra
 
 Reshow item usage screen after "vitamins cant raise this further" or rare candy usage
