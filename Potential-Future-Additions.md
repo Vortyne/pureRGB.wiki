@@ -22,7 +22,7 @@ test link battles / link trades
 
 ## Next Version - Already implemented
 
-Next version was just released!
+Panning sound effects to left / right based on attack animations during battle
 
 ## Side Features (Probably will come along with other big changes in some way)
 
@@ -152,8 +152,6 @@ razor wind tutor -> gramps?
 Add new seafoam islands music? -> incorporates pinball seel theme "ocean wave drum sounds"
 
 Finish beta diglett's cave music
-
-Panning sound effects to left / right based on attack animations during battle
 
 Music unique to volcano area
 
