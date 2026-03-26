@@ -40,6 +40,8 @@ Add in cut beta content: Ribbon/Bow
 
 ## Later version planned possible features
 
+Ignore resume city music setting after important battles
+
 Resume route/city music after a battle? Back up to GBC wram? Only on GBC feature? (Optional)
 
 Poke Flute can play a song to attract pokemon and increases encounter rate (use unused fanfare but with pokeflute effect)
