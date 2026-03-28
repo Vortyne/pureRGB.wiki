@@ -151,7 +151,9 @@ razor wind tutor -> gramps?
 
 ### Audio stuff
 
-Add new seafoam islands music? -> incorporates pinball seel theme "ocean wave drum sounds"
+Add new seafoam islands music? 
+-> incorporates pinball seel theme "ocean wave drum sounds"
+-> whole scale to make it sound mysterious
 
 Finish beta diglett's cave music
 
