@@ -148,6 +148,8 @@ pay day tutor -> someone in celadon
 
 razor wind tutor -> gramps?
 
+upgrade to victreebel instead of making it dragon
+
 
 ### Audio stuff
 
