@@ -148,7 +148,7 @@ pay day tutor -> someone in celadon
 
 razor wind tutor -> gramps?
 
-upgrade to victreebel instead of making it dragon 
+upgrade to victreebel instead of making it dragon. overflow victreebel
 
 -> filled to the max with acidic nectar 
 
