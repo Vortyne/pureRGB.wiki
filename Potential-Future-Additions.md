@@ -168,17 +168,19 @@ Clefable? -> star freeze?
 
 Poliwrath? -> better dizzy punch confusion rate?
 
-Wigglytuff - ???
-
-Farfetch'd - stab on everything "tool user"
-
-Lickitung - draining moves get 100% hp, hungry lickitung
-
-Victreebel - overflow victreebel, can use water moves and extra resistances
-
-tangela - ???
+tangela -> bind becomes grass type, and gets a lot of extra power
 
 Venomoth -> poison/psychic?
+
+Wigglytuff - ???
+
+Farfetch'd - stab on everything "tool user" upgrade
+
+Lickitung - draining moves get 100% hp, hungry lickitung upgrade
+
+Victreebel - overflow victreebel, can use water moves and extra resistances upgrade
+
+
 
 ### Audio stuff
 
