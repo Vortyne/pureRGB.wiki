@@ -164,6 +164,21 @@ fighting (1/4), water (1/4), grass (1/4), fire (1/2), poison (1/2), bug (1/4) (g
 
 and it can learn HYDRO PUMP and SURF. Tries to learn WATERFALL on changing? Bioflow type
 
+Clefable? -> star freeze?
+
+Poliwrath? -> better dizzy punch confusion rate?
+
+Wigglytuff - ???
+
+Farfetch'd - stab on everything "tool user"
+
+Lickitung - draining moves get 100% hp, hungry lickitung
+
+Victreebel - overflow victreebel, can use water moves and extra resistances
+
+tangela - ???
+
+Venomoth -> poison/psychic?
 
 ### Audio stuff
 
