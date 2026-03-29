@@ -148,7 +148,7 @@ pay day tutor -> someone in celadon
 
 razor wind tutor -> gramps?
 
-upgrade to victreebel instead of making it dragon. overflow victreebel
+upgrade to victreebel instead of making it dragon. overflow victreebel, obtained in safari zone jungle accessed from vermilion seaway south
 
 -> filled to the max with acidic nectar 
 
