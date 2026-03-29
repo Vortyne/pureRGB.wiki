@@ -148,7 +148,19 @@ pay day tutor -> someone in celadon
 
 razor wind tutor -> gramps?
 
-upgrade to victreebel instead of making it dragon
+upgrade to victreebel instead of making it dragon 
+
+-> filled to the max with acidic nectar 
+
+-> type matchup modifications
+
+normal (1x), ground (1x), rock (1x), ghost (1x), dragon (1x), electric (1x), bug (1x) (gen 1)
+
+weak to:
+flying (2x), psychic (2x)
+
+resistant to:
+fighting (1/4), water (1/4), grass (1/4), fire (1/2), poison (1/2), bug (1/2) (gen 2), ice (1/2)
 
 
 ### Audio stuff
