@@ -1,5 +1,7 @@
 ## Stuff to do before starting next version
 
+Make it impossible to encounter marowak event spirits as wild pokemon outside of pokemon tower b1f
+
 Update features page with 2.7.1 stuff
 
 Sign on power plant roof says nothing
