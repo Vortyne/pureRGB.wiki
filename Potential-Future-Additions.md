@@ -1,6 +1,10 @@
 ## Stuff to do before starting next version
 
+Resume route/city music after a battle? Back up to GBC wram? Only on GBC feature? (Optional) (document on features page)
+
 Make it impossible to encounter marowak event spirits as wild pokemon outside of pokemon tower b1f
+
+Make wiki site via github pages?
 
 Update features page with 2.7.1 stuff
 
@@ -26,25 +30,16 @@ test link battles / link trades
 
 Panning sound effects to left / right based on attack animations during battle
 
-## Side Features (Probably will come along with other big changes in some way)
+## Next Version - To be implemented
 
-Reward for completing pokedex
 
-Reward for completing movedex
+Add new seafoam islands music? 
+-> incorporates pinball seel theme "ocean wave drum sounds"
+-> whole scale to make it sound mysterious
 
-Reward for completing champ arena
-
-safari zone hq is useless - make something to make it less useless? 
-
-Grandma outside of gym 4 after beating erika?
-
-Add in cut beta content: Ribbon/Bow
-
-## Later version planned possible features
+Finish beta diglett's cave music
 
 Ignore resume city music setting after important battles
-
-Resume route/city music after a battle? Back up to GBC wram? Only on GBC feature? (Optional)
 
 Poke Flute can play a song to attract pokemon and increases encounter rate (use unused fanfare but with pokeflute effect)
 
@@ -52,21 +47,21 @@ Allow renaming of pocket abra
 
 Reshow item usage screen after "vitamins cant raise this further" or rare candy usage
 
-Crabhammer kingler signature move extra base power
+Crabhammer kingler signature move extra base power?
 
 Add tutor moves to learnsets (Fourth tab, sprite is now only 1 sprite that switches state depending on the tab) (yellow tab color?)
 
 Update champ arena movesets with tutor moves?
 
-Can carry over movedex / learnsets progress to new game
+Can carry over movedex / learnsets progress to new game?
 
-Filthy slam better animation when 130 damage?
-
-Make wiki site via github pages?
+Filthy slam better animation when 130 damage
 
 Bring back razor wind
 
 Replace semicolon in font with more useful character? Heart character?
+
+Dust Claw -> Dust Swipe to harken to Fury Swipes?
 
 Option to make crits increase with lower speed instead of higher?
 
@@ -113,28 +108,11 @@ Improve other moves
 
 Town map upgrade: info on each area / visualization (can take from pokemon pinball partially)
 
-Additional game corner games other than slots (ones that are actually fun)
-
 Option: encounter rate increase
-
-PureRGB title screen: scrolling other pokemon with type-specific animations?
 
 Interesting Data on trainer card?
 
 Sound test?
-
-"Trainer archives"? - in one of the bigger buildings in saffron - sort of "library" with an archive of the trainer types the player has fought - includes fan club of trainers - can give trainers pointers?
-- beta pigtail girl sprite (add glasses?) (archive librarian or something?)
-- girl playing gameboy sprite
-- unused beta girl sprite?
-- beta fat guy sprite
-- unused beta black hair girl sprite?
-- unused beta youngster sprite?
-- "adjusts glasses"
-- "paige"
-
-Ability to spruce up pallet town/your house/champ room? "Beautification project" or something, unlocked in vermilion, talking to specific people lets you add stuff to pallet town?
--add a mart to pallet town, TM kid and gym guide move there.
 
 WARP - ghost type move - HM alternative to FLY?
 
@@ -182,15 +160,38 @@ Lickitung - draining moves get 100% hp, hungry lickitung upgrade
 
 Victreebel - overflow victreebel, can use water moves and extra resistances upgrade
 
+## Side Features (Probably will come along with other big changes in some way)
 
+Reward for completing pokedex
+
+Reward for completing movedex
+
+Reward for completing champ arena
+
+safari zone hq is useless - make something to make it less useless? 
+
+Grandma outside of gym 4 after beating erika?
+
+Add in cut beta content: Ribbon/Bow
+
+## Later version planned possible features
+
+Additional game corner games other than slots (ones that are actually fun)
+
+"Trainer archives"? - in one of the bigger buildings in saffron - sort of "library" with an archive of the trainer types the player has fought - includes fan club of trainers - can give trainers pointers?
+- beta pigtail girl sprite (add glasses?) (archive librarian or something?)
+- girl playing gameboy sprite
+- unused beta girl sprite?
+- beta fat guy sprite
+- unused beta black hair girl sprite?
+- unused beta youngster sprite?
+- "adjusts glasses"
+- "paige"
+
+Ability to spruce up pallet town/your house/champ room? "Beautification project" or something, unlocked in vermilion, talking to specific people lets you add stuff to pallet town?
+-add a mart to pallet town, TM kid and gym guide move there.
 
 ### Audio stuff
-
-Add new seafoam islands music? 
--> incorporates pinball seel theme "ocean wave drum sounds"
--> whole scale to make it sound mysterious
-
-Finish beta diglett's cave music
 
 Music unique to volcano area
 
