@@ -6,8 +6,6 @@ Make wiki site via github pages?
 
 Update features page with 2.7.1 stuff
 
-Sign on power plant roof says nothing
-
 Add new title screens to readme page + combine into one image with gallery generator
 
 Update box art reverse arts
