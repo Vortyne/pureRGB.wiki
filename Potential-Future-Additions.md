@@ -2,8 +2,6 @@
 
 Resume route/city music after a battle? Back up to GBC wram? Only on GBC feature? (Optional) (document on features page)
 
-Make it impossible to encounter marowak event spirits as wild pokemon outside of pokemon tower b1f
-
 Make wiki site via github pages?
 
 Update features page with 2.7.1 stuff
