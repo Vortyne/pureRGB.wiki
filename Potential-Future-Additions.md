@@ -28,6 +28,7 @@ Panning sound effects to left / right based on attack animations during battle
 
 ## Next Version - To be implemented
 
+Make player stand on champ arena podium before credits
 
 Add new seafoam islands music? 
 -> incorporates pinball seel theme "ocean wave drum sounds"
