@@ -28,6 +28,8 @@ Panning sound effects to left / right based on attack animations during battle
 
 ## Next Version - To be implemented
 
+Add more "learn on evolve" moves instead of relying on evos_moves for that because it can be missed technically.
+
 Make player stand on champ arena podium before credits
 
 Add new seafoam islands music? 
