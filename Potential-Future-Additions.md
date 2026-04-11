@@ -28,6 +28,8 @@ Panning sound effects to left / right based on attack animations during battle
 
 ## Next Version - To be implemented
 
+Text explaining start menu functions -> bottom of start menu
+
 Add more "learn on evolve" moves instead of relying on evos_moves for that because it can be missed technically.
 
 Make player stand on champ arena podium before credits
