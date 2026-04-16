@@ -30,6 +30,11 @@ Panning sound effects to left / right based on attack animations during battle
 
 ## Next Version - To be implemented
 
+Poison/Burn do more damage based on weaknesses?
+resist -> 1/16th
+normal -> 1/8th
+weak -> 3/16th
+
 Text explaining start menu functions -> bottom of start menu
 
 Add more "learn on evolve" moves instead of relying on evos_moves for that because it can be missed technically.
