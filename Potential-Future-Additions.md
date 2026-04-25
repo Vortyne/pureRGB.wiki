@@ -207,6 +207,8 @@ Music unique to volcano area
 "rare pokemon" battle music?
 
 Optionally play "won battle" music when caught pokemon?
+-> play special "caught pokemon" music based on the unused fanfare: https://tcrf.net/index.php?title=File%3APokemonRB-Unused_VIC012.ogg
+-> music gets more upbeat if you enter naming screen kind of like pause menu theme of pokemon tcg
 
 "cool enemy encounter" music? (Rockers, bikers, etc.)
 
