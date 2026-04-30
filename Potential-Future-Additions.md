@@ -30,6 +30,8 @@ Panning sound effects to left / right based on attack animations during battle
 
 ## Next Version - To be implemented
 
+Solarbeam is a 2-turn move again, but gives invulnerability or immunity to special attacks or something during turn 1
+
 Poison/Burn do more damage based on weaknesses?
 resist -> 1/16th
 normal -> 1/8th
