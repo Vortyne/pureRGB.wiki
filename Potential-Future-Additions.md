@@ -30,6 +30,8 @@ Panning sound effects to left / right based on attack animations during battle
 
 ## Next Version - To be implemented
 
+Custom box item names, 5 letters max, pulled from SRAM when changing boxes, current name stored in wram save file
+
 Solarbeam is a 2-turn move again, but gives invulnerability or immunity to special attacks or something during turn 1
 
 Poison/Burn do more damage based on weaknesses?
