@@ -1,5 +1,8 @@
 ## Stuff to do before starting next version
 
+Custom box item names, 5 letters max, pulled from SRAM when changing boxes, current name stored in wram save file
+-> prompt to change box name and prompt to enter box viewer mode
+
 Resume route/city music after a battle? Back up to GBC wram? Only on GBC feature? (Optional) (document on features page)
 
 Make wiki site via github pages?
@@ -30,8 +33,7 @@ Panning sound effects to left / right based on attack animations during battle
 
 ## Next Version - To be implemented
 
-Custom box item names, 5 letters max, pulled from SRAM when changing boxes, current name stored in wram save file
--> prompt to change box name and prompt to enter box viewer mode
+Remove/change now pointless new trainer tips?
 
 Solarbeam is a 2-turn move again, but gives invulnerability or immunity to special attacks or something during turn 1
 
