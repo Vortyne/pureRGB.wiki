@@ -33,6 +33,8 @@ Panning sound effects to left / right based on attack animations during battle
 
 ## Next Version - To be implemented
 
+"19 slots left in Box 1" needs to show custom box name?
+
 Remove/change now pointless new trainer tips?
 
 Solarbeam is a 2-turn move again, but gives invulnerability or immunity to special attacks or something during turn 1
