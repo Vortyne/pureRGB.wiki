@@ -148,19 +148,15 @@ razor wind tutor -> gramps?
 
 upgrade to victreebel instead of making it dragon. overflow victreebel, obtained in safari zone jungle accessed from vermilion seaway south
 
--> filled to the max with acidic nectar 
+-> grass/water instead of grass/poison
+
+-> cannot learn growth anymore, but can get leech life instead
+
+-> filled to the max with liquid
 
 -> type matchup modifications
 
-normal (1x), ground (1x), rock (1x), ghost (1x), dragon (1x), electric (1x), bug (1x) (gen 1)
-
-weak to:
-flying (2x), psychic (2x)
-
-resistant to:
-fighting (1/4), water (1/4), grass (1/4), fire (1/2), poison (1/2), bug (1/4) (gen 2), ice (1/2)
-
-and it can learn HYDRO PUMP and SURF. Tries to learn WATERFALL on changing? Bioflow type
+and it can learn HYDRO PUMP and SURF. Tries to learn WATERFALL on changing?
 
 Clefable? -> star freeze?
 
