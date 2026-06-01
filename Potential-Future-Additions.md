@@ -13,8 +13,6 @@ Add new title screens to readme page + combine into one image with gallery gener
 
 Update box art reverse arts
 
-test link battles / link trades
-
 Comment new code from 2.7
 
 Create more Cheats
