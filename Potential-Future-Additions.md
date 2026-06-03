@@ -174,6 +174,8 @@ Lickitung - draining moves get 100% hp, hungry lickitung upgrade
 
 Victreebel - overflow victreebel, can use water moves and extra resistances upgrade
 
+QHM 00 -> unlockable later on, lets you use HMs by choosing a pokemon in your party that can use that HM without it needing to have learned it
+
 ## Side Features (Probably will come along with other big changes in some way)
 
 Reward for completing pokedex
