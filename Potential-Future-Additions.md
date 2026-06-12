@@ -4,8 +4,6 @@ Resume route/city music after a battle? Back up to GBC wram? (Optional) (documen
 
 Make wiki site via github pages?
 
-Update features page with 2.7.1 stuff
-
 Add new title screens to readme page + combine into one image with gallery generator
 
 Update box art reverse arts
