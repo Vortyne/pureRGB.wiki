@@ -1,6 +1,6 @@
 ## Stuff to do before starting next version
 
-Resume route/city music after a battle? Back up to GBC wram? Only on GBC feature? (Optional) (document on features page)
+Resume route/city music after a battle? Back up to GBC wram? (Optional) (document on features page with new screenshot)
 
 Make wiki site via github pages?
 
