@@ -171,6 +171,8 @@ Victreebel - overflow victreebel, can use water moves and extra resistances upgr
 
 QHM 00 -> unlockable later on, lets you use HMs by choosing a pokemon in your party that can use that HM without it needing to have learned it
 
+When viewing a box, if the pokemon you're on has a nickname, show original name in a hoverbox?
+
 ## Side Features (Probably will come along with other big changes in some way)
 
 Reward for completing pokedex
