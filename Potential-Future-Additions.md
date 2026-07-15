@@ -173,6 +173,8 @@ QHM 00 -> unlockable later on, lets you use HMs by choosing a pokemon in your pa
 
 When viewing a box, if the pokemon you're on has a nickname, show original name in a hoverbox?
 
+Expand box sizes by putting current box struct into SRAM space
+
 ## Side Features (Probably will come along with other big changes in some way)
 
 Reward for completing pokedex
