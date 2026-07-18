@@ -175,6 +175,8 @@ When viewing a box, if the pokemon you're on has a nickname, show original name 
 
 Expand box sizes by putting current box struct into SRAM space
 
+BUG: after dex diploma displays text flashes for a moment
+
 ## Side Features (Probably will come along with other big changes in some way)
 
 Reward for completing pokedex
