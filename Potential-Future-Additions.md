@@ -26,6 +26,8 @@ Panning sound effects to left / right based on attack animations during battle
 
 ## Next Version - To be implemented
 
+Nurse bows quickly instead of restarting dialog after healing until you move from the healing coord in a pokemon center
+
 "19 slots left in Box 1" needs to show custom box name?
 
 Remove/change now pointless new trainer tips?
