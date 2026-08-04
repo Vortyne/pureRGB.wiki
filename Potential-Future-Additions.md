@@ -179,6 +179,8 @@ Expand box sizes by putting current box struct into SRAM space
 
 BUG: after dex diploma displays text flashes for a moment
 
+Faster encounter animations option (speeds up battle transition and encounter slide)
+
 ## Side Features (Probably will come along with other big changes in some way)
 
 Reward for completing pokedex
