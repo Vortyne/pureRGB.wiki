@@ -1,5 +1,7 @@
 ## Stuff to do before starting next version
 
+Text explaining start menu functions -> bottom of start menu
+
 Resume route/city music after a battle? Back up to GBC wram? (Optional) (document on features page with new screenshot)
 
 Make wiki site via github pages?
@@ -28,13 +30,18 @@ Nurse bows quickly instead of restarting dialog after healing until you move fro
 
 ---
 
+Remove/change now pointless new trainer tips?
+
+Reshow item usage screen after "vitamins cant raise this further" or rare candy usage
+
+When viewing a box, if the pokemon you're on has a nickname, show original name in a hoverbox?
+
+Faster encounter animations option (speeds up battle transition and encounter slide)
+
+
 Panning sound effects to left / right based on attack animations during battle
 
 ## Next Version - To be implemented
-
-"19 slots left in Box 1" needs to show custom box name?
-
-Remove/change now pointless new trainer tips?
 
 Add star freeze move, edit swift?
 
@@ -44,8 +51,6 @@ Poison/Burn do more damage based on weaknesses?
 resist -> 1/16th
 normal -> 1/8th
 weak -> 3/16th
-
-Text explaining start menu functions -> bottom of start menu
 
 Add more "learn on evolve" moves instead of relying on evos_moves for that because it can be missed technically.
 
@@ -63,11 +68,9 @@ Poke Flute can play a song to attract pokemon and increases encounter rate (use 
 
 Allow renaming of pocket abra
 
-Reshow item usage screen after "vitamins cant raise this further" or rare candy usage
-
 Crabhammer kingler signature move extra base power?
 
-Add tutor moves to learnsets (Fourth tab, sprite is now only 1 sprite that switches state depending on the tab) (yellow tab color?)
+Add tutor moves to learnsets pokedex (Fourth tab, sprite is now only 1 sprite that switches state depending on the tab) (yellow tab color?)
 
 Update champ arena movesets with tutor moves?
 
@@ -137,8 +140,6 @@ Level 100 trainer at very end.
 
 New title screen scrolling other pokemon with type-specific animations?
 
-"Not possible to raise higher with vitamins" reshow pokemon selection instead of exiting menu
-
 dying from recoil damage before burn/poison damage still shows the burn/poison damage animation before fainting happens
 
 pay day tutor -> someone in celadon
@@ -175,11 +176,7 @@ Victreebel - overflow victreebel, can use water moves and extra resistances upgr
 
 QHM 00 -> unlockable later on, lets you use HMs by choosing a pokemon in your party that can use that HM without it needing to have learned it
 
-When viewing a box, if the pokemon you're on has a nickname, show original name in a hoverbox?
-
 Expand box sizes by putting current box struct into SRAM space
-
-Faster encounter animations option (speeds up battle transition and encounter slide)
 
 ## Side Features (Probably will come along with other big changes in some way)
 
