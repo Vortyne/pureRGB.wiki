@@ -127,8 +127,6 @@ Improve other moves
 
 Town map upgrade: info on each area / visualization (can take from pokemon pinball partially)
 
-Option: encounter rate increase
-
 Interesting Data on trainer card?
 
 Sound test?
