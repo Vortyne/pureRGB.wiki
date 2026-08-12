@@ -28,9 +28,9 @@ BUG: after dex diploma displays text flashes for a moment
 
 Nurse bows quickly instead of restarting dialog after healing until you move from the healing coord in a pokemon center
 
----
-
 Remove/change now pointless new trainer tips?
+
+---
 
 Reshow item usage screen after "vitamins cant raise this further" or rare candy usage
 
