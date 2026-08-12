@@ -22,11 +22,15 @@ battle in celadon back alley repeated?
 
 ## Next Version - Already implemented
 
+BUG: after dex diploma displays text flashes for a moment
+
+Nurse bows quickly instead of restarting dialog after healing until you move from the healing coord in a pokemon center
+
+---
+
 Panning sound effects to left / right based on attack animations during battle
 
 ## Next Version - To be implemented
-
-Nurse bows quickly instead of restarting dialog after healing until you move from the healing coord in a pokemon center
 
 "19 slots left in Box 1" needs to show custom box name?
 
@@ -176,8 +180,6 @@ QHM 00 -> unlockable later on, lets you use HMs by choosing a pokemon in your pa
 When viewing a box, if the pokemon you're on has a nickname, show original name in a hoverbox?
 
 Expand box sizes by putting current box struct into SRAM space
-
-BUG: after dex diploma displays text flashes for a moment
 
 Faster encounter animations option (speeds up battle transition and encounter slide)
 
