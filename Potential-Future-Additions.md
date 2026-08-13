@@ -36,8 +36,6 @@ Reshow item usage screen after "vitamins cant raise this further" or rare candy 
 
 When viewing a box, if the pokemon you're on has a nickname, show original name in a hoverbox?
 
-Faster encounter animations option (speeds up battle transition and encounter slide)
-
 
 Panning sound effects to left / right based on attack animations during battle
 
@@ -177,6 +175,8 @@ Victreebel - overflow victreebel, can use water moves and extra resistances upgr
 QHM 00 -> unlockable later on, lets you use HMs by choosing a pokemon in your party that can use that HM without it needing to have learned it
 
 Expand box sizes by putting current box struct into SRAM space
+
+Faster encounter animations option (speeds up battle transition and encounter slide)
 
 ## Side Features (Probably will come along with other big changes in some way)
 
