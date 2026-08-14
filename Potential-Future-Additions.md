@@ -34,6 +34,8 @@ Reshow item usage screen after "vitamins cant raise this further" or rare candy 
 
 When viewing a box, if the pokemon you're on has a nickname, show original name in a hoverbox
 
+Copyvideodata optimizations (speeds up loading of many things)
+
 ---
 
 Panning sound effects to left / right based on attack animations during battle
