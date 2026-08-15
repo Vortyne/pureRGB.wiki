@@ -1,14 +1,10 @@
 ## Stuff to do before starting next version
 
-Text explaining start menu functions -> bottom of start menu
-
-Resume route/city music after a battle? Back up to GBC wram? (Optional) (document on features page with new screenshot)
-
-Make wiki site via github pages?
+Update box art reverse arts
 
 Add new title screens to readme page + combine into one image with gallery generator
 
-Update box art reverse arts
+Make wiki site via github pages?
 
 Comment new code from 2.7
 
@@ -23,20 +19,6 @@ BUG: transformed opponent ditto has no pp (fixed already possibly?)
 battle in celadon back alley repeated?
 
 ## Next Version - Already implemented
-
-BUG: after dex diploma displays text flashes for a moment
-
-Nurse bows quickly instead of restarting dialog after healing until you move from the healing coord in a pokemon center
-
-Remove/change now pointless new trainer tips?
-
-Reshow item usage screen after "vitamins cant raise this further" or rare candy usage
-
-When viewing a box, if the pokemon you're on has a nickname, show original name in a hoverbox
-
-Copyvideodata optimizations (speeds up loading of many things)
-
----
 
 Panning sound effects to left / right based on attack animations during battle
 
@@ -180,6 +162,8 @@ Expand box sizes by putting current box struct into SRAM space
 Faster encounter animations option (speeds up battle transition and encounter slide)
 
 Make teleport animation (when player spins going up, teleport and warp tiles, and volcano warp tiles) higher framerate
+
+Remove/change now pointless new trainer tips in Celadon?
 
 ## Side Features (Probably will come along with other big changes in some way)
 
