@@ -179,6 +179,8 @@ Expand box sizes by putting current box struct into SRAM space
 
 Faster encounter animations option (speeds up battle transition and encounter slide)
 
+Make teleport animation (when player spins going up, teleport and warp tiles, and volcano warp tiles) higher framerate
+
 ## Side Features (Probably will come along with other big changes in some way)
 
 Reward for completing pokedex
