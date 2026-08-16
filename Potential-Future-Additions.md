@@ -2,8 +2,6 @@
 
 Update box art reverse arts
 
-Add new title screens to readme page + combine into one image with gallery generator
-
 Make wiki site via github pages?
 
 Comment new code from 2.7
