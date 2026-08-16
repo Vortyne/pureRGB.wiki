@@ -1,7 +1,5 @@
 ## Stuff to do before starting next version
 
-Update box art reverse arts
-
 Make wiki site via github pages?
 
 Comment new code from 2.7
