@@ -6,14 +6,6 @@ Comment new code from 2.7
 
 Create more Cheats
 
-BUG: Wrong name printed when starting TORCHED battle with burn on opponent (Fixed already possibly?)
-
-BUG: Moves not logged in movedex due to animations turned off?
-
-BUG: transformed opponent ditto has no pp (fixed already possibly?)
-
-battle in celadon back alley repeated?
-
 ## Next Version - Already implemented
 
 Panning sound effects to left / right based on attack animations during battle
@@ -245,5 +237,3 @@ Celadon old couple house
 ## Known issues
 
 When loading a save, if you load a save into a map that has togglable overworld sprites togglable with the ICONS option in the options, if you change this option, the game won't reload them dynamically until you load another map first. In other situations they will be reloaded properly.
-
-Weird visual bug when scrolling trainers in champ arena battles
