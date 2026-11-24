@@ -1,5 +1,7 @@
 ## Stuff to do before starting next version
 
+Bug: Conversion on a ditto before it transforms crashes game (opponent only?)
+
 Make wiki site via github pages?
 
 Comment new code from 2.7
