@@ -4,6 +4,8 @@ Bug: Conversion on a ditto before it transforms crashes game (opponent only?)
 
 BUG: *name* let out a screech doesn't fit for long names
 
+PKHex version specifically for purergb.
+
 Make wiki site via github pages?
 
 Comment new code from 2.7
